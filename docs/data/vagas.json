@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-29T11:02:51Z",
+  "atualizado_em": "2026-11-29T15:02:47Z",
   "total": 563,
   "vagas": [
     {
@@ -1657,29 +1657,6 @@
       "expirada": true
     },
     {
-      "id": "14f7122f3c2e0e8bc44378aaf07532dd58385cb0",
-      "titulo": "Desenvolvedor FullStack PL (Springboot Angular)",
-      "empresa": "Union it",
-      "url": "https://www.adzuna.com.br/details/5980976872?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-27T14:16:37Z",
-      "descricao": "Buscamos um (a) Desenvolvedor Fullstack PL que será responsável pelo desenvolvimento e evolução de aplicações, atuando tanto no frontend quanto no backend. Esperamos uma pessoa proativa, colaborativa e orientada a resultados, com capacidade de analisar problemas, propor soluções e interagir com áreas de negócio e tecnologia. O que você vai fazer: Desenvolvimento Fullstack: Desenvolver e evoluir aplicações utilizando Angular 14 no frontend e Spring Boot no backend, com Java 17. Integração de Sis…",
-      "score": 60,
-      "skills_match": [
-        "Angular",
-        "Java"
-      ],
-      "lacunas": [
-        "Spring"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-14T07:00:41Z",
-      "ultima_vista": "2026-11-29",
-      "expirada": false
-    },
-    {
       "id": "070ea100bd6208c08ab5fbfda636d86145a8c577",
       "titulo": "Desenvolvedor(a) Fullstack",
       "empresa": "Avanade",
@@ -2256,6 +2233,29 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-15T19:00:42Z",
+      "ultima_vista": "2026-11-29",
+      "expirada": false
+    },
+    {
+      "id": "14f7122f3c2e0e8bc44378aaf07532dd58385cb0",
+      "titulo": "Desenvolvedor FullStack PL (Springboot Angular)",
+      "empresa": "Union IT",
+      "url": "https://www.adzuna.com.br/details/5966104451?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-14T14:02:27Z",
+      "descricao": "Buscamos um (a) Desenvolvedor Fullstack PL que será responsável pelo desenvolvimento e evolução de aplicações, atuando tanto no frontend quanto no backend. Esperamos uma pessoa proativa, colaborativa e orientada a resultados, com capacidade de analisar problemas, propor soluções e interagir com áreas de negócio e tecnologia. O que você vai fazer: Desenvolvimento Fullstack: Desenvolver e evoluir aplicações utilizando Angular 14 no frontend e Spring Boot no backend, com Java 17. Integração de Sis…",
+      "score": 60,
+      "skills_match": [
+        "Angular",
+        "Java"
+      ],
+      "lacunas": [
+        "Spring"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-14T07:00:41Z",
       "ultima_vista": "2026-11-29",
       "expirada": false
     },
