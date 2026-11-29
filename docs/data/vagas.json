@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-11-29T01:02:53Z",
-  "total": 561,
+  "atualizado_em": "2026-11-29T01:58:37Z",
+  "total": 562,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -573,7 +573,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-21T19:01:07Z",
-      "ultima_vista": "2026-11-26",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -610,7 +610,7 @@
       "local": "São Paulo, Estado de São Paulo",
       "modalidade": "remoto",
       "data_publicacao": "2026-11-18T14:35:48Z",
-      "descricao": "Descrição Contratante: Avantti Consultoria Local: 100% Remoto Contrato: PJ Buscamos um(a) Desenvolvedor(a) Full Stack Pleno com alto senso de dono, protagonismo e tempestividade para atuar na linha de frente da sustentação crítica ao negócio. Requisitos Principais responsabilidades: - Resposta a incidentes e troubleshooting: atuar com urgência e precisão na investigação de falhas em produção, analisando logs, métricas e debugando códigos para restaurar serviços e eliminar causas-raiz (não apena…",
+      "descricao": "Descrição Contratante: Avantti Consultoria Local: 100% Remoto Contrato: CLT Benefícios Buscamos um(a) Desenvolvedor(a) Full Stack Pleno com alto senso de dono, protagonismo e tempestividade para atuar na linha de frente da sustentação crítica ao negócio. Requisitos Principais responsabilidades: - Resposta a incidentes e troubleshooting: atuar com urgência e precisão na investigação de falhas em produção, analisando logs, métricas e debugando códigos para restaurar serviços e eliminar causas-ra…",
       "score": 70,
       "skills_match": [
         "Angular",
@@ -619,7 +619,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-18T18:46:12Z",
-      "ultima_vista": "2026-11-25",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -1843,6 +1843,36 @@
       "expirada": false
     },
     {
+      "id": "39ac7028b2bbc30f8fb5455eb5d23d0d37a61801",
+      "titulo": "Assistente de Desenvolvimento de Sistemas",
+      "empresa": "Importante empresa do setor",
+      "url": "https://www.adzuna.com.br/details/5974385425?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Morro dos Ingleses, Zona Sul",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-21T14:23:46Z",
+      "descricao": "• Fazer a manutenção e/ou criar sistemas utilizando uma das seguintes linguagens: C#, .NET, Angular, React, Golang, Python; • Fazer a manutenção e/ou implementar conteinerização em Docker; • Acessar, entender e modificar dados em banco de dados não relacionais Mongo DB e Redis. • Acessar, entender e modificar dados em banco de dados relacional PostgreSQL. • Documentar processos do setor e sistemas do setor. LI-Onsite",
+      "score": 60,
+      "skills_match": [
+        "React",
+        "Angular"
+      ],
+      "lacunas": [
+        "Python",
+        "C#",
+        ".NET",
+        "Go",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "Docker"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-29T01:56:47Z",
+      "ultima_vista": "2026-11-29",
+      "expirada": false
+    },
+    {
       "id": "26f7baa1393106d8db7b995eef2e9f402157c556",
       "titulo": "Desenvolvedor Fullstack (Spring Boot Angular)",
       "empresa": "Nava",
@@ -1936,7 +1966,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-20T03:00:58Z",
-      "ultima_vista": "2026-11-25",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -3311,7 +3341,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-21T05:00:53Z",
-      "ultima_vista": "2026-11-25",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -5304,6 +5334,30 @@
       "expirada": true
     },
     {
+      "id": "7e8d2103db4ddb354486d608ed5fb46a74bd8242",
+      "titulo": "Desenvolvedores Mobile - 100% Remoto",
+      "empresa": "HrSoul -",
+      "url": "https://www.adzuna.com.br/details/5982197893?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-11-28T22:10:18Z",
+      "descricao": "Escolaridade: Curso Superior - Graduação - Completo PCD: Não Contratação: CLT Benefícios: Assistência Médica, Assistência odontológica, Seguro de Vida, Vale-refeição Descrição: Experiência com análise e desenvolvimento de sistemas utilizando Android Studio e Firebase; Vivência com banco de dados SQL Server; Desejável experiência com Eclipse e React; Imprescindível Inglês Avançado; Graduação completa em TI e/ou áreas correlatas; Atuação 100% remota.",
+      "score": 50,
+      "skills_match": [
+        "React",
+        "Firebase"
+      ],
+      "lacunas": [
+        "SQL Server",
+        "Inglês"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-04T07:00:56Z",
+      "ultima_vista": "2026-11-29",
+      "expirada": false
+    },
+    {
       "id": "f4e876d4f777695793bd3ba9e394e920c5d5e285",
       "titulo": "Desenvolvedor Fullstack",
       "empresa": "",
@@ -5639,30 +5693,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-02T07:00:37Z",
       "ultima_vista": "2026-11-04",
-      "expirada": true
-    },
-    {
-      "id": "7e8d2103db4ddb354486d608ed5fb46a74bd8242",
-      "titulo": "Desenvolvedores Mobile - 100% Remoto",
-      "empresa": "HrSoul -",
-      "url": "https://www.adzuna.com.br/details/5948363018?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-10-31T22:24:45Z",
-      "descricao": "Escolaridade: Curso Superior - Graduação - Completo PCD: Não Contratação: CLT Benefícios: Assistência Médica, Assistência odontológica, Seguro de Vida, Vale-refeição Descrição: Experiência com análise e desenvolvimento de sistemas utilizando Android Studio e Firebase; Vivência com banco de dados SQL Server; Desejável experiência com Eclipse e React; Imprescindível Inglês Avançado; Graduação completa em TI e/ou áreas correlatas; Atuação 100% remota.",
-      "score": 50,
-      "skills_match": [
-        "React",
-        "Firebase"
-      ],
-      "lacunas": [
-        "SQL Server",
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-04T07:00:56Z",
-      "ultima_vista": "2026-11-02",
       "expirada": true
     },
     {
@@ -6420,7 +6450,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T18:17:03Z",
-      "ultima_vista": "2026-11-25",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -6471,7 +6501,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-19T07:00:51Z",
-      "ultima_vista": "2026-11-25",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -7898,6 +7928,28 @@
       "data_coleta": "2026-09-14T20:32:49Z",
       "ultima_vista": "2026-09-30",
       "expirada": true
+    },
+    {
+      "id": "c611bf8f0af83213fc7f5466bd0ec4264f40977e",
+      "titulo": "Pessoa Desenvolvedora Full Stack Júnior",
+      "empresa": "Digital Republic",
+      "url": "https://www.adzuna.com.br/details/5982196892?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-28T22:10:10Z",
+      "descricao": "Somos à Digital Republic, uma produtora digital especializada no desenvolvimento de soluções de Tecnologia e Marketing Digital. Somos um time de alta performance, multidisciplinar, que entrega projetos desafiadores de diferentes tamanhos e complexidades, além de desenvolvermos e sustentarmos sites e aplicações diversos, com tecnologias inovadoras. Responsabilidades: - Desenvolver e manter aplicações web responsivas utilizando React. - Construir APIs RESTful e serviços back-end utilizando Node.j…",
+      "score": 40,
+      "skills_match": [
+        "React",
+        "Node.js",
+        "APIs REST"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-04T01:00:52Z",
+      "ultima_vista": "2026-11-29",
+      "expirada": false
     },
     {
       "id": "cd1e39f67263307d4a0d19bee189dbc6115f8e9c",
@@ -9542,28 +9594,6 @@
       "expirada": true
     },
     {
-      "id": "c611bf8f0af83213fc7f5466bd0ec4264f40977e",
-      "titulo": "Pessoa Desenvolvedora Full Stack Júnior",
-      "empresa": "Digital Republic",
-      "url": "https://www.adzuna.com.br/details/5948361860?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-10-31T22:24:28Z",
-      "descricao": "Somos à Digital Republic, uma produtora digital especializada no desenvolvimento de soluções de Tecnologia e Marketing Digital. Somos um time de alta performance, multidisciplinar, que entrega projetos desafiadores de diferentes tamanhos e complexidades, além de desenvolvermos e sustentarmos sites e aplicações diversos, com tecnologias inovadoras. Responsabilidades: - Desenvolver e manter aplicações web responsivas utilizando React. - Construir APIs RESTful e serviços back-end utilizando Node.j…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "Node.js",
-        "APIs REST"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-04T01:00:52Z",
-      "ultima_vista": "2026-11-02",
-      "expirada": true
-    },
-    {
       "id": "bdc0740ffca718febb260867cd6704448f354f24",
       "titulo": "Analista De QA",
       "empresa": "PAPJR RECURSOS HUMANOS",
@@ -11197,7 +11227,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-22T17:43:57Z",
-      "ultima_vista": "2026-11-26",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -11326,7 +11356,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-08T05:00:50Z",
-      "ultima_vista": "2026-11-25",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
