@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-11-28T18:06:17Z",
-  "total": 563,
+  "atualizado_em": "2026-11-29T01:02:53Z",
+  "total": 561,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -155,7 +155,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-25T23:01:37Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -480,7 +480,7 @@
       ],
       "experiencia_exigida": 5,
       "data_coleta": "2026-09-25T21:01:32Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -552,7 +552,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-24T20:36:05Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -706,7 +706,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-14T19:00:59Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -755,7 +755,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T21:00:39Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -867,7 +867,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-10-27T15:01:29Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -1028,7 +1028,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-10-15T17:01:38Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -1136,7 +1136,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-10-08T15:01:36Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -1448,7 +1448,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-17T19:01:39Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -1527,7 +1527,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-26T21:01:28Z",
       "ultima_vista": "2026-11-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "8b99b3aa0d23cdc22eb82b117d137e95236026a3",
@@ -1788,7 +1788,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-11-23T15:01:36Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -1967,7 +1967,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-19T13:01:34Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2203,7 +2203,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-15T19:00:42Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2226,7 +2226,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-14T07:00:41Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2271,7 +2271,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T23:11:22Z",
       "ultima_vista": "2026-11-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "5925bc0043b6eddb702fdf4c9a9009f66f3ad514",
@@ -2295,7 +2295,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-12T18:06:01Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2358,7 +2358,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T19:01:31Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2379,7 +2379,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-08T19:00:39Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2698,7 +2698,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-23T13:01:04Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2724,7 +2724,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-19T11:01:20Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2751,7 +2751,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-15T11:10:58Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2779,7 +2779,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-03T01:00:57Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2800,7 +2800,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-03T07:01:03Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2821,7 +2821,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-27T17:01:02Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2845,7 +2845,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-15T11:11:09Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -2869,7 +2869,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-15T11:11:09Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -3046,7 +3046,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T13:01:38Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -3069,7 +3069,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:01:09Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -3091,7 +3091,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:01:03Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -3115,7 +3115,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:01:09Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -3135,7 +3135,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -3753,7 +3753,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-13T15:01:44Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -3776,7 +3776,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -3802,7 +3802,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T23:00:52Z",
       "ultima_vista": "2026-11-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "b3e69e9249f242ca8555f4d6d6f27e6c28c13d92",
@@ -4134,7 +4134,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-02T07:01:10Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -4314,7 +4314,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-21T21:01:34Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -4450,7 +4450,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-15T17:00:44Z",
       "ultima_vista": "2026-11-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "c4dfa14b71a2cc3441143406f975a41d237c8671",
@@ -4838,7 +4838,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-09-16T11:22:50Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -4915,37 +4915,8 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T14:47:36Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
-    },
-    {
-      "id": "adb4e0de786866263fbffc438e80ffbd482bac97",
-      "titulo": "Desenvolvedor Front-End",
-      "empresa": "Life Participações",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-front-end-em-sao-paulo__12021959.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-09-16T13:50:00Z",
-      "descricao": "Sua adequação\nVisualizar\nTotal de inscritos\nVisualizar\nDescrição das atividades:\nIntegrar nossa equipe de desenvolvimento de soluções para o mercado financeiro.\nAtuar na construção e evolução de aplicações web com React, Next.js e TypeScript, integradas a uma arquitetura baseada em microsserviços.\nBuscamos uma pessoa com boa autonomia no desenvolvimento de funcionalidades.\nQualidade de código e capacidade de colaborar nas decisões técnicas do time. ## Stack tecnológica.\n React com Hooks.\n Next.js com App Router.\n TypeScript e JavaScript moderno. \n Tailwind CSS.\nTanStack Query (React Query). \n React Hook Form.\n Git.\nDocke.\n- Requisitos necessários: \nDesenvolver e evoluir interfaces para plataformas do mercado financeiro; Implementar componentes reutilizáveis seguindo o Design System da empresa.\nIntegrar aplicações front-end com APIs REST e microsserviços.\nGarantir qualidade, legibilidade e manutenibilidade do código.\nCriar e manter testes de componentes e funcionalidades.\nParticipar de code reviews e discussões técnicas.\nInvestigar e solucionar problemas em aplicações existentes.\nTrabalhar em conjunto com desenvolvedores back-end e demais integrantes do time.\nExperiência 3+ anos profissional com React e seu ecossistema compatível com nível Pleno.\nExperiência com Next.js e App Router;aa.\nDomínio de TypeScript e JavaScript moderno.\nExperiência com componentização e gerenciamento de estado e dados assíncronos.\nExperiência com consumo e integração de APIs REST.\nConhecimento de te…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "CSS",
-        "APIs REST",
-        "Microsserviços",
-        "Git"
-      ],
-      "lacunas": [
-        "Next.js",
-        "Tailwind"
-      ],
-      "experiencia_exigida": 3,
-      "data_coleta": "2026-09-16T14:47:40Z",
-      "ultima_vista": "2026-09-29",
-      "expirada": true
     },
     {
       "id": "c759667a7c4d1dab04cd40ae00272ab6729d0973",
@@ -5103,26 +5074,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:48Z",
       "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "515f28447d3b7cf52ad2ce14d00e2e5344c6dd95",
-      "titulo": "Hitss | Desenvolvedor Front-End (Angular)",
-      "empresa": "Hitss Brasil",
-      "url": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTIxNDM0MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-17T15:09:03Z",
-      "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuiçõesDesenvolver e manter interfaces de aplicações web com foco em performance, escalabilidade e usabilidade;Traduzir layouts e protótipos de alta fidelidade em código funcional e otimizado;Trabalhar em colaboração com designers, desenvolvedores back-end e demais membros do time;Garantir a c…",
-      "score": 55,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-15T23:29:57Z",
-      "ultima_vista": "2026-09-29",
       "expirada": true
     },
     {
@@ -5370,7 +5321,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:23Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -5616,7 +5567,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T21:01:35Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -5732,7 +5683,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-31T17:00:59Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -5984,7 +5935,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:40Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -6145,7 +6096,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-14T13:00:44Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -6167,7 +6118,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-27T19:00:45Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -6371,7 +6322,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:00:52Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -6395,7 +6346,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -6780,7 +6731,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T19:01:34Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -6847,7 +6798,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-12T07:00:50Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -6950,7 +6901,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-06T19:01:47Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -7968,7 +7919,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-28T18:04:19Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -7988,7 +7939,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-19T09:00:56Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -8010,7 +7961,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-03T01:00:48Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -8033,7 +7984,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-03T01:00:48Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -8055,7 +8006,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-27T03:00:49Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -8075,7 +8026,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-26T19:01:00Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -8157,7 +8108,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:00:52Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -8177,7 +8128,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -8197,7 +8148,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -8221,7 +8172,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -8241,7 +8192,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -8316,7 +8267,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -8857,7 +8808,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-15T09:01:02Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -8880,7 +8831,7 @@
       "experiencia_exigida": 4,
       "data_coleta": "2026-09-19T09:00:56Z",
       "ultima_vista": "2026-11-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "ef21a3a34d81ea7860f2803ffe458800c5d8a3c9",
@@ -8903,7 +8854,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T23:00:52Z",
       "ultima_vista": "2026-11-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "4e32af4900bd0577a32ecfc9aed64d4042cd9be4",
@@ -9025,7 +8976,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T13:01:43Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -9371,7 +9322,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-31T19:01:06Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -9636,7 +9587,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-10-31T17:01:49Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -9659,7 +9610,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-30T19:01:36Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -9831,7 +9782,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-15T17:00:44Z",
       "ultima_vista": "2026-11-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "a58dfd1bc41d035d907e9239206555ad8453e68a",
@@ -10288,7 +10239,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T21:01:30Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -10592,7 +10543,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-09T15:01:45Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -10678,7 +10629,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-26T13:02:05Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -10836,7 +10787,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-28T18:04:31Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -10863,7 +10814,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-11T15:01:12Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -10883,7 +10834,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-03T01:00:48Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -10903,7 +10854,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-03T01:00:48Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -10927,7 +10878,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-26T17:00:54Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -11006,7 +10957,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-09T13:01:21Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -11029,7 +10980,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:31Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -11185,7 +11136,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:23Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -11707,7 +11658,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T17:37:14Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -11761,7 +11712,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T23:00:52Z",
       "ultima_vista": "2026-11-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "5f8d064d193cb6ba854877fbbabb0bda07005552",
@@ -11781,7 +11732,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T23:00:36Z",
       "ultima_vista": "2026-11-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "0a386b97e164e060a10c4f58b9ac24d403d6556e",
@@ -11881,7 +11832,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T17:49:42Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -12285,7 +12236,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-01T13:01:38Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
@@ -12353,7 +12304,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-30T16:38:49Z",
-      "ultima_vista": "2026-11-28",
+      "ultima_vista": "2026-11-29",
       "expirada": false
     },
     {
