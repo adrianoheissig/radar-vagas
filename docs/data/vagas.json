@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-11-29T01:58:37Z",
-  "total": 562,
+  "atualizado_em": "2026-11-29T05:02:50Z",
+  "total": 563,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -2758,6 +2758,33 @@
       "expirada": false
     },
     {
+      "id": "7295967f35d62896ca60cba63f377b904ea9a8a5",
+      "titulo": "DESENVOLVEDOR FRONTEND - ANGULAR",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/5981773725?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-11-28T10:08:44Z",
+      "descricao": "Desenvolvedor FrontEnd - Angular Nível Sênior (2 vagas) - Atuação remota Sólida experiência em desenvolvimento de software, com forte atuação em Angular 10 e versões posteriores; Experiência com gerenciamento de estado utilizando ferramentas como NgRx e/ou Akita; Experiência com versionamento de código utilizando Git e com frameworks de testes, como Jasmine, Karma, Jest e Cypress; Domínio em TypeScript, JavaScript (ES6), HTML5 e CSS3; Vivência com desenvolvimento responsivo e compatibilidade cr…",
+      "score": 55,
+      "skills_match": [
+        "Angular",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "lacunas": [
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-21T11:01:03Z",
+      "ultima_vista": "2026-11-29",
+      "expirada": false
+    },
+    {
       "id": "d7bf499e2f4a1ea016b9b9c20d7f7961340fb36b",
       "titulo": "Desenvolvedor FrontEnd - Angular - Recrutamento Aberto",
       "empresa": "",
@@ -2781,6 +2808,57 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-15T11:10:58Z",
+      "ultima_vista": "2026-11-29",
+      "expirada": false
+    },
+    {
+      "id": "441bb31861cee1fca5b362cd56a9827c3b6f0bfc",
+      "titulo": "Analista De Sistemas - Recrutamento Aberto",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/5981447184?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-28T03:59:36Z",
+      "descricao": "ATRIBUIÇÕES: Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS REQUISITOS: Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS JORNADA: Segunda a Sexta ás 9:00 a 18:00 BENEFÍCIOS: CLT V.R PLR VT ou Estacionamento Assistencia Medica e Dental Seguro de vida Gympass Incentivo com relação da avaliação anual Auxilio Creche Vaga aberta e verificada pelo portal Buscar…",
+      "score": 55,
+      "skills_match": [
+        "TypeScript",
+        "Node.js",
+        "Java"
+      ],
+      "lacunas": [
+        "NestJS",
+        "Spring",
+        "AWS"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-03T07:01:17Z",
+      "ultima_vista": "2026-11-29",
+      "expirada": false
+    },
+    {
+      "id": "4761e0c68cefdda2a6b38fa2ab61d87a2fb6040f",
+      "titulo": "Desenvolvedor UI / React - Recrutamento Aberto",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/5981445990?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-11-28T03:59:25Z",
+      "descricao": "ATRIBUIÇÕES: Atuação remota; Sólida experiência com desenvolvimento de interfaces (UI) utilizando React e TypeScript; Experiência com AG Grid para gerenciamento e apresentação de dados; Vivência com bibliotecas de gerenciamento de estado (Redux, MobX), além de conhecimento em WebSockets e sistemas de controle de versão (Git); Imprescindível inglês avançado para atuação em projeto global; Disponibilidade para eventuais reuniões presenciais. REQUISITOS: Nível Sênior JORNADA: A combinar BENEFÍCIOS…",
+      "score": 55,
+      "skills_match": [
+        "React",
+        "TypeScript",
+        "Git"
+      ],
+      "lacunas": [
+        "Redux",
+        "Inglês"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-23T07:00:55Z",
       "ultima_vista": "2026-11-29",
       "expirada": false
     },
@@ -3369,33 +3447,6 @@
       "expirada": false
     },
     {
-      "id": "7295967f35d62896ca60cba63f377b904ea9a8a5",
-      "titulo": "DESENVOLVEDOR FRONTEND - ANGULAR",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5971610859?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-19T10:05:49Z",
-      "descricao": "Desenvolvedor FrontEnd - Angular Nível Sênior (2 vagas) - Atuação remota Sólida experiência em desenvolvimento de software, com forte atuação em Angular 10 e versões posteriores; Experiência com gerenciamento de estado utilizando ferramentas como NgRx e/ou Akita; Experiência com versionamento de código utilizando Git e com frameworks de testes, como Jasmine, Karma, Jest e Cypress; Domínio em TypeScript, JavaScript (ES6), HTML5 e CSS3; Vivência com desenvolvimento responsivo e compatibilidade cr…",
-      "score": 55,
-      "skills_match": [
-        "Angular",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Git"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-21T11:01:03Z",
-      "ultima_vista": "2026-11-21",
-      "expirada": false
-    },
-    {
       "id": "914fd82c5185eeade0071def5b0e36f8105e273e",
       "titulo": "Desenvolvedor Full Stack Node.js - SP",
       "empresa": "Innolevels",
@@ -3474,57 +3525,6 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T01:00:59Z",
-      "ultima_vista": "2026-11-20",
-      "expirada": false
-    },
-    {
-      "id": "441bb31861cee1fca5b362cd56a9827c3b6f0bfc",
-      "titulo": "Analista De Sistemas - Recrutamento Aberto",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5969952327?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-18T03:55:58Z",
-      "descricao": "ATRIBUIÇÕES: Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS REQUISITOS: Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS JORNADA: Segunda a Sexta ás 9:00 a 18:00 BENEFÍCIOS: CLT V.R PLR VT ou Estacionamento Assistencia Medica e Dental Seguro de vida Gympass Incentivo com relação da avaliação anual Auxilio Creche Vaga aberta e verificada pelo portal Buscar…",
-      "score": 55,
-      "skills_match": [
-        "TypeScript",
-        "Node.js",
-        "Java"
-      ],
-      "lacunas": [
-        "NestJS",
-        "Spring",
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-03T07:01:17Z",
-      "ultima_vista": "2026-11-20",
-      "expirada": false
-    },
-    {
-      "id": "4761e0c68cefdda2a6b38fa2ab61d87a2fb6040f",
-      "titulo": "Desenvolvedor UI / React - Recrutamento Aberto",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5969951363?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-18T03:55:45Z",
-      "descricao": "ATRIBUIÇÕES: Atuação remota; Sólida experiência com desenvolvimento de interfaces (UI) utilizando React e TypeScript; Experiência com AG Grid para gerenciamento e apresentação de dados; Vivência com bibliotecas de gerenciamento de estado (Redux, MobX), além de conhecimento em WebSockets e sistemas de controle de versão (Git); Imprescindível inglês avançado para atuação em projeto global; Disponibilidade para eventuais reuniões presenciais. REQUISITOS: Nível Sênior JORNADA: A combinar BENEFÍCIOS…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "Git"
-      ],
-      "lacunas": [
-        "Redux",
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-23T07:00:55Z",
       "ultima_vista": "2026-11-20",
       "expirada": false
     },
@@ -6105,6 +6105,28 @@
       "expirada": true
     },
     {
+      "id": "ea90e17ed12b0192e8d84d54b6c9858b9936f9e6",
+      "titulo": "Desenvolvedor(a) Fullstack Snior | .Net & Angular (Presencial - SP)",
+      "empresa": "Avanade Inc.",
+      "url": "https://www.adzuna.com.br/details/5981462985?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "presencial",
+      "data_publicacao": "2026-11-28T04:08:23Z",
+      "descricao": "Estamos em busca de um(a) Desenvolvedor(a) Fullstack .Net & Angular para atuar na construção e evolução de soluções modernas, escaláveis e de alta performance, contribuindo para a transformação digital de nossos clientes. Você fará parte de equipes multidisciplinares, utilizando tecnologias de ponta para desenvolver aplicações robustas e inovadoras em ambientes cloud.Together we do what matters. Saiba mais sobre alguns dos nossos benefícios:Vale refeição ou alimentaçãoCartão Multibenefícios (at…",
+      "score": 45,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [
+        ".NET"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-29T05:00:37Z",
+      "ultima_vista": "2026-11-29",
+      "expirada": false
+    },
+    {
       "id": "25633debb2a39a42719a17dd5ae2f90e39db17ac",
       "titulo": "Desenvolvedor Fullstack",
       "empresa": "Innolevels",
@@ -7930,6 +7952,26 @@
       "expirada": true
     },
     {
+      "id": "c0ea4cf800d8a8ea5673dfaec94106b1eb7014a6",
+      "titulo": "Desenvolvedor Front End - React",
+      "empresa": "Gedanken",
+      "url": "https://www.adzuna.com.br/details/5982198493?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-11-28T22:10:22Z",
+      "descricao": "_Nossas vagas são 100% home office._ Quem somos? Somos uma startup em crescimento exponencial que revoluciona a forma como grandes empresas se relacionam com seus fornecedores. Temos muito orgulho de formar um time de profissionais com brilho nos olhos, com espírito de dono e que atuam em colaboração para cada vez mais gerar valor aos nossos clientes e parceiros. O que esperamos? Em ambiente colaborativo, ajudar a construir a nova plataforma para o produto GCertifica. Colaborar no desenvolvimen…",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-04T01:00:52Z",
+      "ultima_vista": "2026-11-29",
+      "expirada": false
+    },
+    {
       "id": "c611bf8f0af83213fc7f5466bd0ec4264f40977e",
       "titulo": "Pessoa Desenvolvedora Full Stack Júnior",
       "empresa": "Digital Republic",
@@ -9554,26 +9596,6 @@
       "expirada": true
     },
     {
-      "id": "c0ea4cf800d8a8ea5673dfaec94106b1eb7014a6",
-      "titulo": "Desenvolvedor Front End - React",
-      "empresa": "Gedanken",
-      "url": "https://www.adzuna.com.br/details/5948363687?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-10-31T22:24:54Z",
-      "descricao": "_Nossas vagas são 100% home office._ Quem somos? Somos uma startup em crescimento exponencial que revoluciona a forma como grandes empresas se relacionam com seus fornecedores. Temos muito orgulho de formar um time de profissionais com brilho nos olhos, com espírito de dono e que atuam em colaboração para cada vez mais gerar valor aos nossos clientes e parceiros. O que esperamos? Em ambiente colaborativo, ajudar a construir a nova plataforma para o produto GCertifica. Colaborar no desenvolvimen…",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-04T01:00:52Z",
-      "ultima_vista": "2026-11-02",
-      "expirada": true
-    },
-    {
       "id": "b63b9bab0bf077b9a7236ab0b14d4753b0bfeeef",
       "titulo": "Vt/ajuda de Custo.desenvolvedor React (Pj) Remoto",
       "empresa": "BuscarVagas",
@@ -10797,6 +10819,26 @@
       "data_coleta": "2026-09-14T20:32:46Z",
       "ultima_vista": "2026-09-30",
       "expirada": true
+    },
+    {
+      "id": "1abfdd066dbdcf2800e53efb1c40d9a898554152",
+      "titulo": "Desenvolvedor (a) de Frontend Junior - React.js",
+      "empresa": "ZENVIA",
+      "url": "https://www.adzuna.com.br/details/5982198385?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-28T22:10:21Z",
+      "descricao": "Sobre a equipe, você trabalhará diretamente: Sirena é a solução que ajuda as empresas a serem descobertas, se comunicarem e impulsionarem o crescimento na nova era do envio de mensagens. Somos parte de Zenvia, a principal plataforma de comunicação da América Latina! Somos uma empresa totalmente independente! Adaptamos todos os nossos processos para permitir que todos os membros de nossa equipe possam trabalhar a partir de suas casas. Seus desafios para fazer a diferença nesta equipe Auxiliar na…",
+      "score": 30,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-04T01:00:43Z",
+      "ultima_vista": "2026-11-29",
+      "expirada": false
     },
     {
       "id": "4ede7a07084afe395a0a37d78027f087f4f5ee45",
@@ -12268,26 +12310,6 @@
       "data_coleta": "2026-11-01T13:01:38Z",
       "ultima_vista": "2026-11-29",
       "expirada": false
-    },
-    {
-      "id": "1abfdd066dbdcf2800e53efb1c40d9a898554152",
-      "titulo": "Desenvolvedor (a) de Frontend Junior - React.js",
-      "empresa": "ZENVIA",
-      "url": "https://www.adzuna.com.br/details/5948363608?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-10-31T22:24:53Z",
-      "descricao": "Sobre a equipe, você trabalhará diretamente: Sirena é a solução que ajuda as empresas a serem descobertas, se comunicarem e impulsionarem o crescimento na nova era do envio de mensagens. Somos parte de Zenvia, a principal plataforma de comunicação da América Latina! Somos uma empresa totalmente independente! Adaptamos todos os nossos processos para permitir que todos os membros de nossa equipe possam trabalhar a partir de suas casas. Seus desafios para fazer a diferença nesta equipe Auxiliar na…",
-      "score": 30,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-04T01:00:43Z",
-      "ultima_vista": "2026-11-02",
-      "expirada": true
     },
     {
       "id": "b8f04d090bbffcd802cf7c66438d21131f51eb76",
