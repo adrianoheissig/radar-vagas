@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-11-29T18:40:03Z",
-  "total": 564,
+  "atualizado_em": "2026-11-30T01:02:52Z",
+  "total": 494,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -155,38 +155,8 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-25T23:01:37Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
-    },
-    {
-      "id": "6f982b39af0697f8ee33e4579512fa07145e0f12",
-      "titulo": "Desenvolvedor Fullstack Jr",
-      "empresa": "Minsait an Indra Company",
-      "url": "https://minsait.gupy.io/job/eyJqb2JJZCI6MTE4Mjk3MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-07-28T15:30:53Z",
-      "descricao": "Transforme o futuro com a MinsaitNa Minsait, acreditamos na tecnologia como força para transformar realidades e gerar impacto positivo. Desenvolvemos soluções que conectam inovação, eficiência e progresso em setores essenciais como administração pública, telecomunicações & mídia, energia & utilities, indústria & consumo, saúde e finanças.Aqui, você encontra um ambiente que valoriza a autonomia, a colaboração e o crescimento contínuo, com projetos desafiadores e oportunidades reais de desenvolvimento.Nosso jeito de serInovamos com propósitoCrescemos com responsabilidadeValorizamos a diversidade e quem transformaValoresInovação, conexão, confiança e antecipação de futuro Se você busca desafios com significado, a Minsait é o seu lugar.Responsabilidades e atribuiçõesExperiência mínima de 1 ano como Desenvolvedor JAVA Full Stack, com base técnica em desenvolvimento BackEnd e noções de FrontEnd. Capaz de atuar no desenvolvimento, testes e manutenção de aplicações Java, realizando a integração com bancos de dados e a resolução de problemas do dia a dia. Experiência em Desenvolvimento (BackEnd e FrontEnd): com conhecimento na linguagem Java e ecossistema moderno (Spring Boot, Quarkus, Maven), além de noções em tecnologias web (Angular, Node.js, JavaScript, HTML, CSS, Bootstrap) e sistemas legados/corporativos (EJB, WebLogic). Experiência em APIs e Microsserviços: Noções em desenvolvimento e integração de APIs REST e conceitos de arquitetura de microsserviços e computação distribuída…",
-      "score": 80,
-      "skills_match": [
-        "Angular",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Node.js",
-        "Java",
-        "APIs REST",
-        "Microsserviços"
-      ],
-      "lacunas": [
-        "Bootstrap",
-        "Spring"
-      ],
-      "experiencia_exigida": 1,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
     },
     {
       "id": "0b79294684e5302a4ad3188d5e185f7967f8fcb3",
@@ -225,65 +195,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-15T11:11:43Z",
       "ultima_vista": "2026-10-01",
-      "expirada": true
-    },
-    {
-      "id": "1a6adfcfcfa8452d7734aa8b07a7e3d16a4deb39",
-      "titulo": "Banco de Talentos - Desenvolvedores (Full Stack – Java / .NET / React / Node.js)",
-      "empresa": "Grupo SysMap",
-      "url": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTA5NTY0MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "São Paulo, São Paulo",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-03-09T12:59:38Z",
-      "descricao": "Você é apaixonado(a) por tecnologia e inovação? 💡 No Grupo SysMap – que reúne SysMap Solutions, TriggoLabs e triggo.ai – acreditamos que grandes resultados nascem de pessoas incríveis. Somos uma empresa brasileira de tecnologia que, desde 1999, ajuda organizações a superar desafios complexos e acelerar sua transformação digitalNossa atuação abrange diversos segmentos, como Telecom, Varejo, Educação, Financeiro, Indústria/Cosméticos e Energia, sempre com foco em soluções inovadoras e de alto impacto. 👉 Candidate-se agora e construa o futuro da tecnologia conosco!Responsabilidades e atribuiçõesDesenvolver, manter e evoluir aplicações web e APIs, contribuindo para soluções escaláveis e de alta qualidade.Implementar funcionalidades no backend utilizando tecnologias como Java, .NET, Node.js ou outras stacks utilizadas pela empresa.Desenvolver e aprimorar interfaces web modernas utilizando frameworks e linguagens como React, JavaScript, TypeScript ou tecnologias similares.Colaborar na revisão de código, seguindo boas práticas de desenvolvimento, padrões de arquitetura e qualidade de software.Trabalhar em conjunto com times multidisciplinares, como produto, design e engenharia, contribuindo para a entrega de soluções digitais eficientes.Apoiar iniciativas de melhoria contínua relacionadas à arquitetura, performance, segurança e manutenção das aplicações.Participar de cerimônias e práticas de metodologias ágeis, colaborando com o planejamento e evolução das entregas.Requisitos e qua…",
-      "score": 80,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "Java",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        ".NET"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:48Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "4fbf8717bcf011621eedd4223476c79ffaa62817",
-      "titulo": "Banco de Talentos WK Technology - Fullstack PHP - ANGULAR",
-      "empresa": "WK Technology",
-      "url": "https://wktechnology&103300&inactive.gupy.io/job/eyJqb2JJZCI6NDA5OTAyMywic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2023-02-15T16:42:03Z",
-      "descricao": "Banco de Talentos WK Technology - Desenvolvedor PHP - ANGULAR.A WK Technology, está vivendo um momento muito importante de crescimento e expansão, e por isso criamos esse banco de talentos para profissionais Desenvolvedores em PHP/Angular, ainda não temos essa vaga, mas logo surgirá a oportunidade e entraremos em contato pra dar continuidade e finalizar o processo seletivo.A WK Technology, é uma Empresa inovadora que está em crescimento e tem como base a qualidade com seus serviços e seus parceiros.Faz parte do nosso DNA:Acolhimento com empatia e respeito aos nossos colaboradores e parceiros;Perseverança, porque não desistimos até alcançar nossos objetivos;Qualificação, valorizamos o conhecimento e aprendizado continuo;Versatilidade, adaptamos de maneira ágil as mudanças, atento ao cenário presente e o futuro;Visionário, adeptos a inovação, aqui boas ideias são ouvidas e bem-vindas.Responsabilidades e atribuiçõesAtuar no desenvolvimento de diversos projetos.Requisitos e qualificaçõesPara o bom desempenho do seu trabalho é importante que você tenha:Experiência em PHP (Laravel ou Lumen)Experiência com Angular e TypeScriptExperiência com HTML5, CSS, Styled-components, Single File ComponentsConsumo de API Restful e manipulação de dadosExperiência com aplicações multiplataforma, PWA e micro front-endsSerá um diferencial:Source control e branches (GIT)Outras linguagens ou frameworks (Node, React, React Native, Vue.JS)Experiência com análise de sistemasCriação de arquitetura de sis…",
-      "score": 80,
-      "skills_match": [
-        "React",
-        "Angular",
-        "HTML",
-        "CSS",
-        "Node.js",
-        "APIs REST",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "React Native",
-        "Vue.js",
-        "PHP",
-        "Laravel"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:49Z",
-      "ultima_vista": "2026-09-30",
       "expirada": true
     },
     {
@@ -480,7 +391,7 @@
       ],
       "experiencia_exigida": 5,
       "data_coleta": "2026-09-25T21:01:32Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -552,7 +463,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-24T20:36:05Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -573,7 +484,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-21T19:01:07Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -619,7 +530,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-18T18:46:12Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -706,7 +617,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-14T19:00:59Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -735,7 +646,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T07:00:50Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "31105de6c5d1578d6a92f675cff30060fd3536fc",
@@ -755,7 +666,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T21:00:39Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -867,7 +778,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-10-27T15:01:29Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -1028,7 +939,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-10-15T17:01:38Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -1136,7 +1047,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-10-08T15:01:36Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -1235,147 +1146,6 @@
       "expirada": true
     },
     {
-      "id": "26c7c5e024e2684c0bda35648294218359cd764e",
-      "titulo": "Desenvolvedor Fullstack | Python + Java ou .NET + Angular ou React (SP ou DF)",
-      "empresa": "Keggo Tech",
-      "url": "https://keeggotech.gupy.io/job/eyJqb2JJZCI6MTI1NDU3NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "São Paulo, São Paulo",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-09-21T19:43:38Z",
-      "descricao": "Você é uma pessoa que atua em Desenvolvimento de Software que não se limita e busca sempre ir além? Então, queremos você!Aqui na keeggo, estamos em busca de pessoas que têm a coragem de enfrentar desafios e subir a régua.Colocamos as pessoas no centro de tudo que fazemos, possuímos um ambiente colaborativo e somos comprometidos com a diversidade. Imagine fazer parte de um time que tem sede de conhecimento, onde a tecnologia e a inovação fazem parte da nossa essência. Juntos, vamos além em uma jornada de evolução contínua!Se você está pronto para fazer parte de uma equipe que está sempre em busca de novas conquistas, então esta vaga é para você. Responsabilidades e atribuições Desenvolvimento e manutenção/sustentação de código seguindo as especificações, normas, padrões e prazos estabelecidos, utilizando linguagem de programação de baixa plataforma. Requisitos e qualificaçõesPythonJava ou .NETAngular ou ReactIntegração por APIs RESTBanco SQLGit e práticas CI/CDFastAPI / Spring BootJUnitScrum / KanbanFramerworks de automação de testes como Robot, Playwright, Appium, Selenium, etcConhecimento DesejávelIA Generativa, LLMs e Engenharia de Prompt;Arquiteturas RAG e recuperação semântica de informações.Embeddings e Bancos vetoriais.Ferramentas de gestão de testes RQM, Test Plans Informações adicionais🍽️ Cartão Flex para suas Refeições: Use o Cartão Flex para comer onde quiser, sem preocupações.🏥 Saúde Completa, Sorriso em Dia: Tenha cobertura completa para saúde e dentes, sem dores…",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "Java"
-      ],
-      "lacunas": [
-        "Spring",
-        "Python",
-        ".NET"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-21T21:01:18Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "f6b70274a181859cc4e2cee0620322c939e0dc87",
-      "titulo": "Desenvolvedor(a) FullStack - Java",
-      "empresa": "Recrutamento para área de tecnologia com Fit Cultural e Aderência Técnica.",
-      "url": "https://werecruiter.gupy.io/job/eyJqb2JJZCI6MTI0NDU3MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-09T17:04:10Z",
-      "descricao": "Estamos em busca de um profissional para atuar como Desenvolvedor FullStack Java/Angular, para empresa de Software que há mais de 30 anos, desenvolvem soluções que ajudam organizações públicas e privadas que são referência no Brasil a atingir seus objetivos melhorando a performance da gestão. Tendo um time de especialistas em educação, gestão de pessoas, saúde e tecnologia para garantir a transformação digital do seu negócio.Se você tem interesse em atuar com as tecnologias mais avançadas, confirme sua participação no processo se inscrevendo no link a baixo.Responsabilidades e atribuiçõesDesenvolver e manter funcionalidades utilizando Java, Spring e AngularAtuar na evolução, sustentação e modernização do ERP LyceumDesenvolver e consumir APIs RESTAnalisar e implementar regras de negócioCorrigir incidentes e realizar manutenções evolutivas e corretivasEscrever testes automatizados e apoiar estratégias de qualidadeParticipar de refinamentos técnicos e funcionaisContribuir com estimativas de desenvolvimentoRealizar revisões de código e compartilhar boas práticasParticipar de entregas incrementais em ambiente ágilApoiar iniciativas de redução de dívida técnicaContribuir para melhorias de arquitetura, performance e estabilidadeUtilizar ferramentas de IA generativa para apoio ao desenvolvimento, documentação e entendimento de sistemas legadosRequisitos e qualificaçõesEsperamos que você tenhaFormação superior em Ciências da Computação, Engenharia da Computação/de Software, Análise e…",
-      "score": 70,
-      "skills_match": [
-        "Angular",
-        "Java"
-      ],
-      "lacunas": [
-        "Spring",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "b3694be1df74442e452de82bdd6dfc17e52c8758",
-      "titulo": "DESENVOLVEDOR FULLSTACK .NET PL",
-      "empresa": "Stefanini Group",
-      "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTIzMTk4MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Curitiba, Paraná",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-09-01T12:39:10Z",
-      "descricao": "Experiência profissional consistente em desenvolvimento de software. Capacidade de atuar no desenvolvimento, manutenção e evolução de sistemas corporativos. Conhecimento de APIs REST, bancos de dados relacionais, SQL, Git e testes automatizados. Familiaridade com metodologias ágeis, como Scrum ou Kanban. Dependendo da equipe, experiência com tecnologias como Java, .NET, Node.js, React, Angular, cloud e microsserviços transformar requisitos de negócio em soluções técnicas. Investigar e corrigir problemas em produção. Participar de decisões de arquitetura e estimativas. Qualidade e segurança; Escrever código legível, reutilizável e documentado. Aplicar boas práticas de engenharia de software. Preocupar-se com desempenho, disponibilidade, segurança e proteção de dados. Ter atenção à LGPD, especialmente em sistemas que lidam com dados de clientes, contratos, veículos e pagamentos. Responsabilidades e atribuiçõesRequisitos e qualificaçõesInformações adicionais🍛 Vale-alimentação ou vale-refeição;👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;🗣 Mentoring;💉 Clube de vantagens para consultas e exames;🏥 Assistência médica;🦷 Assistência odontológica;💰 Clube de vantagens e descontos nos melhores estabelecimentos;🛫 Clube de viagens;🐶 Convênio para pets.",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "Node.js",
-        "Java",
-        "APIs REST",
-        "Microsserviços",
-        "SQL",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        ".NET",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "175e6db36fd430316f0b9de15806331c09e078b8",
-      "titulo": "Pessoa Desenvolvedora - Fullstack Java + Angular",
-      "empresa": "BIP Brasil",
-      "url": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTE0OTY1MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-06-16T13:57:04Z",
-      "descricao": "Buscamos um profissional com sólida trajetória em desenvolvimento Java para atuar em sistemas críticos e de alta complexidade. Este perfil exige domínio em arquiteturas robustas, envolvendo desde o legado sólido (EJB, WebSphere) até as tendências modernas de Front-end modular. O candidato ideal deve possuir alta capacidade analítica para otimização de dados e resolução de problemas complexos de forma autônoma.Responsabilidades e atribuiçõesResponsabilidades: Desenvolva soluções backend robustas utilizando Java, EJB e JPA, garantindo a sustentabilidade e escalabilidade do código.Crie e mantenha APIs REST seguras, performáticas e devidamente padronizadas.Faça a modelagem de bancos de dados relacionais e a otimização de consultas, incluindo o desenvolvimento de queries nativas para cenários de alta performance.Participe ativamente dos ritos de metodologias ágeis (Scrum e Kanban), colaborando com o time na evolução das entregas.Auxilie na tomada de decisões técnicas e na aplicação de Design Patterns para garantir arquiteturas escaláveis.Implemente e sustente componentes de integração utilizando filas JMS.Desenvolva interfaces modulares utilizando Angular 2+ sob a arquitetura de Microfrontend.Garanta a qualidade do software através da criação e manutenção rigorosa de testes unitários.Gerencie builds e dependências utilizando Maven e o controle de versão via Git.Monitore o comportamento das aplicações e analise logs através do Graylog para rápida resolução de incidentes.Configure…",
-      "score": 70,
-      "skills_match": [
-        "Angular",
-        "Java",
-        "APIs REST",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "2a32858ebcdec28d1d4f017639f58c7e40901c2d",
-      "titulo": "Desenvolvedor FullStack",
-      "empresa": "Koode",
-      "url": "https://koode.gupy.io/job/eyJqb2JJZCI6Njg2NDQyOCwic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2024-03-12T15:33:56Z",
-      "descricao": "Oportunidade surgindo na Koode Tecnologia para Desenvolvedor Fullstack. Como um profissional Koode, em um mundo em transformação e inovação constante, entendemos a importância de apresentar as melhores estratégias de ação para que nossos clientes alcancem os melhores resultados.Para isso, buscamos por um profissional com ampla experiência e que tenha habilidade para entender uma demanda, definir e executar. Se você gosta de desafios e se identifica com a gente, inscreva-se!Responsabilidades e atribuiçõesPrincipais Atividades:Desenvolvimento de Aplicações: Desenvolver e manter aplicações utilizando tecnologias como ASP.NET, Web Forms, .NET Core, REST, Javascript, AJAX, JQuery, HTML, CSS e C#.Conhecimento em Banco de Dados SQL Server, Transact e Modelagem;Single Page Application – SPA: Ter trabalhado com algum framework Javascript como ReactJS ou Angular.Colaboração em Projetos Scrum: Participar ativamente de projeto Scrum, contribuindo em reuniões e seguindo práticas ágeis.Implementação e Otimização de Store Procedures: Criar e otimizar store procedures em banco de dados, preferencialmente utilizando SQL Server.Controle de Versão com Azure DevOps: Utilizar Azure DevOps para controle de versão, integração contínua e entrega contínua.me; Requisitos e qualificaçõesRequisito Técnico: C# (.net Framework e .net Core), Aplicações Web MVC e Forms, HTML/CSS/JS (JavaScript) Bootstrap, SQL, Azure Devops Qualificação:Excelentes habilidades em comunicação (oratória e escrita) para entende…",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "SQL",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Bootstrap",
-        "jQuery",
-        "C#",
-        ".NET",
-        "SQL Server",
-        "Azure"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "6726963124bf3335e414a9b1ffe6575457eb40ea",
       "titulo": "DESENVOLVEDOR .NET",
       "empresa": "",
@@ -1448,7 +1218,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-17T19:01:39Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -1576,38 +1346,6 @@
       "expirada": true
     },
     {
-      "id": "d7b09cdce1b5652ce0e0415bba86abc5975bd040",
-      "titulo": "PDI SW - Pessoa Desenvolvedora Fullstack II (React / NodeJS)",
-      "empresa": "Inatel",
-      "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTIyNjE3NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-24T13:26:44Z",
-      "descricao": "O Inatel está recrutando Pessoa Desenvolvedora Fullstack (foco em backend e infraestrutura em cloud), para atuar em projetos de desenvolvimento de software, no ICC PDI SW. Responsabilidades e atribuições Desenvolver e manter aplicações web e APIs robustas utilizando Node.js/NestJS;Projetar e implementar arquiteturas escaláveis e distribuídas em ambientes de cloud (AWS, Azure ou GCP);Desenvolver e otimizar webservices de alto desempenho e segurança, incluindo APIs RESTful e GraphQL;Trabalhar com bancos de dados relacionais e não relacionais para modelagem e otimização de queries;Implementar práticas de DevOps para automação de infraestrutura, CI/CD e monitoramento de serviços;Desenvolver testes automatizados para garantir a qualidade e confiabilidade do software;Especificar e documentar APIs e serviços;Revisar código e atuar em correções/ajustes das soluções desenvolvidas;Apoiar tecnicamente o time do projeto e contribuir para boas práticas de engenharia de software. Requisitos e qualificaçõesEnsino Superior Completo em cursos da área de tecnologia, como Engenharia de Computação, Sistemas de Informação ou Ciência da Computação; Vivência prévia em: Backend Node.js/NestJS,Cloud (AWS, Azure ou GCP), incluindo deploys, gerenciamento de serviços e escalabilidade,Arquitetura de microserviços e mensageria (RabbitMQ, Kafka, etc.),Implementação de CI/CD e práticas de DevOps,Testes automatizados e qualidade de código,Metodologias ágeis (Scrum ou Kanban);Conhecimentos em: Bancos de dado…",
-      "score": 65,
-      "skills_match": [
-        "React",
-        "Node.js",
-        "APIs REST",
-        "Microsserviços",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "NestJS",
-        "GraphQL",
-        "AWS",
-        "Azure",
-        "Google Cloud",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "c7d84ae400303ebd3f5de3b5212ad5dc8ee7b4fd",
       "titulo": "Desenvolvedor(A) Typescript · Fullstack",
       "empresa": "Kikos Fitness",
@@ -1630,30 +1368,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:56Z",
       "ultima_vista": "2026-10-08",
-      "expirada": true
-    },
-    {
-      "id": "ec4802d408522d5ecd11080b812da525707df456",
-      "titulo": "Desenvolvedor Fullstack PHP c/ Angular",
-      "empresa": "Taking",
-      "url": "https://taking-people&91359&inactive.gupy.io/job/eyJqb2JJZCI6NDgyMzA5Nywic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Belo Horizonte, Minas Gerais",
-      "modalidade": "remoto",
-      "data_publicacao": "2023-05-18T18:44:40Z",
-      "descricao": "Desenvolvedor Fullstack PHP c/ Angular - REF: 16245Descrição:Ficará responsável por evoluir as telas do cellcard tanto na perspectiva de Backend e Frontend (PHP 5.3, MySQL 5.6, HTML/AngularJS 1.6)Perfil de analista é fundamental para:Entendimento de como funciona a governança de perfis no cellcardEntrevista com usuários sêniors do cellcardNão PODE depender da área de produtos definir o que querCriar sugestões de melhoria na perspectiva de segurança e fraudeModalidade: PJ. (Determinado 7 meses, com possibilidade de prorrogação).Local: Home Office.Ao enviar seu currículo você confere pleno consentimento ao tratamento de dados pessoais nos termos da nossa Política de Privacidade https://www.taking.com.br/politica-de-privacidade/",
-      "score": 65,
-      "skills_match": [
-        "Angular",
-        "HTML",
-        "MySQL"
-      ],
-      "lacunas": [
-        "PHP"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
       "expirada": true
     },
     {
@@ -1788,7 +1502,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-11-23T15:01:36Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -1869,7 +1583,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-29T01:56:47Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -1966,7 +1680,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-20T03:00:58Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -1997,7 +1711,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-19T13:01:34Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -2233,7 +1947,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-15T19:00:42Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -2256,7 +1970,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-14T07:00:41Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -2325,7 +2039,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-12T18:06:01Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -2351,7 +2065,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-12T18:06:18Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "c4f2bf1babeec178b920477b3aecd45392cc7255",
@@ -2388,7 +2102,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T19:01:31Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -2409,7 +2123,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-08T19:00:39Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -2605,108 +2319,6 @@
       "expirada": true
     },
     {
-      "id": "9f0d1fe699f229943372a55dd1c741d9efdacefc",
-      "titulo": "ANALISTA DESENVOLVEDOR PL (Java+Angular)",
-      "empresa": "Stefanini Group",
-      "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTIzOTY1OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Brasília, Distrito Federal",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-09-03T19:27:13Z",
-      "descricao": "No Grupo Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global.Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui!Junte-se a nós e seja parte da mudança!#LI-ONSITE#LI-AR1Responsabilidades e atribuiçõesRequisitos e qualificaçõesVersionamento de Codigo: Git, GitflowMetodologias Ágeis: Scrum e KanbanDesenvolvimento Front-end: HTML + CSSAngular (8+): JavaScript/TypeScript, conceitos do Angular, configuração do ambiente de desenvolvimento, componentes e templates, serviços e injeção de dependência, roteamento, comunicação com servidor, gerenciamento de estado, testes, ciclo de vida, código limpo, JSON, diretivas e KarmaArquitetura e APIs: MVC, RESTful APIs e microserviçosDesenvolvimento Back-end: Java (sintaxe, tipos de dados, operadores, estruturas de controle, tratamento de exceções, entrada e saída, coleções, threads, interfaces e enums, Quarkus, JUnit, Kotlin, Spring MVC)Programação Orientada a Objetos (POO)Design PatternsDocker e DevOpsInform…",
-      "score": 60,
-      "skills_match": [
-        "Angular",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "Java",
-        "APIs REST",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Spring",
-        "Kotlin",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-15T18:52:45Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "d27c4dd0eb9dba57b55e054eaad2ab48abb0a513",
-      "titulo": "Pessoa Desenvolvedora Fullstack",
-      "empresa": "Instituto de Pesquisas ELDORADO",
-      "url": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTIzMjM1NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Campinas, São Paulo",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-09-03T10:51:48Z",
-      "descricao": "PcDs são sempre bem-vindas.Buscamos pessoas apaixonadas por tecnologia. Alguém que se motive por desafios e atue com autonomia. Precisa gostar de trabalhar em equipe e possuir espírito colaborativo.Responsabilidades e atribuiçõesAtuar no desenvolvimento front-end e back-end de uma solução web, utilizando Angular e Java Spring Boot; Executar atividades em conformidade com os processos do parceiro;Participar de reuniões técnicas e de requisitos com o parceiro.Requisitos e qualificaçõesFormação superior completa em Engenharia/Ciência da Computação, Sistemas de Informação ou cursos similares; Experiência em desenvolvimento front-end e back-end de aplicações web, utilizando Angular e Java Spring Boot; Experiência em projetos internacionais;Inglês avançado/fluente para conversação, escrita e leitura.Informações adicionais“O Instituto de Pesquisas Eldorado valoriza um ambiente diversificado e se orgulha de ser uma organização que oferece oportunidades de forma igualitária. Todos que se candidatarem serão avaliados, independentemente de raça, deficiência, cor, religião, sexo, identidade ou expressão de gênero, orientação sexual, nacionalidade ou idade”.",
-      "score": 60,
-      "skills_match": [
-        "Angular",
-        "Java"
-      ],
-      "lacunas": [
-        "Spring",
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "88d6d9803d83849f622e8ba8add4cfc1ec52c3a5",
-      "titulo": "DESENVOLVEDOR FULL STACK JR (JAVA/ANGULAR)",
-      "empresa": "Stefanini Group",
-      "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTIzMTUxOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Brasília, Distrito Federal",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-09-01T18:59:02Z",
-      "descricao": "No Grupo Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global.Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui!Junte-se a nós e seja parte da mudança!#LI-AN1#LI-ONSITEResponsabilidades e atribuiçõesEstamos em busca de uma pessoa Desenvolvedora Full Stack Júnior para apoiar a digitalização e a automação de processos, contribuindo para o desenvolvimento, manutenção e evolução de sistemas e soluções tecnológicas. A posição exige boa base em programação, capacidade de aprendizado e interesse em atuar em diferentes etapas do desenvolvimento de software. s e atribuiçõesAnalisar e diagnosticar necessidades dos usuários e clientes;Participar do levantamento e da especificação de requisitos;Desenvolver, manter e evoluir sistemas e aplicações;Criar novas telas, funcionalidades, integrações e automações;Implementar e consumir APIs;Desenvolver soluções utilizando plataformas Low Code e ferramentas de workflow;Realizar manutenções corretivas, preventiv…",
-      "score": 60,
-      "skills_match": [
-        "Angular",
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:49Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "1a4b75e58e444702db10f110f23d5d6a380b6167",
-      "titulo": "Desenvolvedor Cloud - Frontend",
-      "empresa": "SiDi",
-      "url": "https://sidi.gupy.io/job/eyJqb2JJZCI6OTAzODA2LCJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Campinas, São Paulo",
-      "modalidade": "presencial",
-      "data_publicacao": "2021-05-19T20:16:38Z",
-      "descricao": "Quer trabalhar em um dos maiores institutos de ciência e tecnologia do Brasil?Nós valorizamos o conceito de aprendizado contínuo (o candidato ideal não é aquele que sabe tudo mas sim aquele que tem a habilidade de aprender rapidamente o que não sabe, de praticar e de compartilhar com outros o que aprendeu).Você é questionador, atuante e pró-ativo, conhece diferentes tecnologias e tem interesse em descobrir novas abordagens? Identifica pontos de melhoria e automação de processos já existentes?Se você gosta de trabalhar de forma colaborativa e integrada com os demais membros da equipe, então venha conhecer o SiDi, e saiba mais sobre esta oportunidade.Responsabilidades e atribuiçõesDesenvolvimento de aplicações webManutenção de sistemas para correção de falhas/errosImplementação de melhoriasAtuar como parte da equipe ágilArquitetar, projetar, desenvolver, implantar e operar aplicações na cultura DevOpsDesenvolver as funcionalidades de contato com o usuárioOtimizar a aplicação para melhor velocidade e escalabilidadeGarantir a validação dos dados fornecidos pelos usuáriosCriar código e bibliotecas reutilizáveis para uso futuroColaborar com outros membros da equipe para resolver os desafios existentesRequisitos e qualificaçõesExperiência em desenvolvimento Frontend com algum framework (Angular, Angular.js, React.js ou Vue.js)Preocupação com fidelidade das telas em relação aos protótiposBoa modularização e reuso de códigoExperiência de HTML5, CSS3, Javascript, ES6Experiência com de…",
-      "score": 60,
-      "skills_match": [
-        "React",
-        "Angular",
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ],
-      "lacunas": [
-        "Vue.js"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:44Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "53f9b9634fd0e6f9851114481620f74f16f5aa5a",
       "titulo": "DESENVOLVEDOR UI / REACT",
       "empresa": "",
@@ -2834,7 +2446,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-03T07:01:17Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -2859,7 +2471,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-23T07:00:55Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -2929,7 +2541,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-27T17:01:02Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -3154,7 +2766,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T13:01:38Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -3177,7 +2789,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:01:09Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -3199,7 +2811,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:01:03Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -3223,7 +2835,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:01:09Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -3752,7 +3364,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T07:01:01Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "f0289df6ca8b979e20446197bace5a611bcfe2a5",
@@ -3783,7 +3395,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-13T15:01:44Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -3806,7 +3418,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -4164,7 +3776,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-02T07:01:10Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -4344,7 +3956,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-21T21:01:34Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -4786,30 +4398,6 @@
       "expirada": true
     },
     {
-      "id": "311259a4986cad0573824572727bca6570f18c42",
-      "titulo": "Analista de Tecnologia - Desenvolvedor(a) Mobile React Native",
-      "empresa": "VEM SER #GENTEALGAR",
-      "url": "https://algar.gupy.io/job/eyJqb2JJZCI6MTI2Mjc0MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-29T12:48:30Z",
-      "descricao": "Buscamos um(a) Analista de Tecnologia com expertise em React Native para atuar na Gerência de Experiências Digitais da Algar. Nosso time é responsável pelas jornadas digitais dos clientes Algar, do aplicativo e portal de autoatendimento ao e-commerce e aos canais conversacionais. Integramos front-end, back-end e sistemas corporativos em um ecossistema cloud, trabalhando com metodologias ágeis, cultura de qualidade, observabilidade e squads multidisciplinares. Você atuará no desenvolvimento, evolução e sustentação do aplicativo Algar, que possui milhares de usuários ativos, equilibrando a entrega de valor para o negócio com a modernização da base tecnológica. Você também contribuirá para a definição da arquitetura mobile e dos padrões de engenharia, de acordo com sua experiência e nível de atuação. Aqui, as decisões técnicas são tomadas considerando o contexto do negócio, e cada entrega é pensada pelo impacto em engajamento, autoatendimento e satisfação do cliente. Responsabilidades e atribuições Desenvolver e evoluir funcionalidades do aplicativo utilizando React Native e TypeScript para Android e iOS.Participar da definição e evolução da arquitetura mobile, incluindo organização de módulos, componentização, gerenciamento de estado e estratégias de cache e dados remotos.Contribuir com a modernização técnica do aplicativo, incluindo atualização de versões e dependências, migração de bibliotecas descontinuadas e evolução para TypeScript.Integrar o aplicativo com APIs REST, tra…",
-      "score": 55,
-      "skills_match": [
-        "TypeScript",
-        "APIs REST",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-29T15:01:25Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "e8b771696f08ef7bb30864626e42024ca1749219",
       "titulo": "Desenvolvedor(a) Front-end React Pleno",
       "empresa": "BRQ",
@@ -4868,56 +4456,8 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-09-16T11:22:50Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
-    },
-    {
-      "id": "fe6c636143bec39d70236801e9499c5d56c5a3dc",
-      "titulo": "Desenvolvedor Full Stack — React, Next.js, Node.js e IA",
-      "empresa": "Empresa Confidencial",
-      "url": "https://vaga-ja.com/vagas/c/JNF6N9QNC3?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Curitiba, Paraná",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-09-22T00:00:00Z",
-      "descricao": "Faixa salarial: R$ 4.000,00 a R$ 5.000,00 Sobre a vaga A empresa está em busca de uma pessoa Desenvolvedora Full Stack para transformar ideias e requisitos em aplicações funcionais, rápidas e escaláveis. Essa posição participará de ponta a ponta do ciclo de desenvolvimento, atuando desde o planejamento técnico até a publicação e manutenção das soluções. Procuramos alguém com autonomia, visão de produto e capacidade de usar Inteligência Artificial de forma estruturada para elevar a qualidade e a velocidade das entregas. Principais responsabilidades Desenvolver novas plataformas, landing pages, dashboards e funcionalidades. Manter e evoluir aplicações já existentes. Atuar no front-end e no back-end, da modelagem de dados à interface. Implementar autenticação, autorização, regras de negócio e integrações entre serviços. Transformar layouts e protótipos em interfaces responsivas e fiéis ao design. Desenvolver com foco em performance, SEO, acessibilidade e conversão. Criar e manter aplicações com React, Next.js, Node.js e TypeScript. Trabalhar com bancos de dados relacionais, não relacionais e soluções BaaS. Desenvolver, consumir e documentar APIs. Implementar Google Tag Manager, pixels de conversão e outras ferramentas de mensuração. Escrever código limpo, seguro, testável e preparado para crescer. Participar de code reviews, testes automatizados e processos de CI/CD. Utilizar IA em etapas como análise, especificação, arquitetura, implementação, testes, documentação e manutenção…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "Node.js"
-      ],
-      "lacunas": [
-        "Next.js",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T13:01:25Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "5147ba15fa4dfd83ad062f30866a7348e6483d01",
-      "titulo": "Dev Full Stack Jr. - PHP/Symfony + Angular - Florianópolis -SC",
-      "empresa": "Stefanini Group",
-      "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI1MzIyODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-18T19:19:06Z",
-      "descricao": "No Grupo Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global.Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui!Junte-se a nós e seja parte da mudança!(Modelo de trabalho)(Código do recrutador LinkedIn)Responsabilidades e atribuiçõesO que esperamos que você realize: Descreva atividades, importância da operação/projeto e jornada.Requisitos e qualificaçõesO que precisamos que você tenha de conhecimento:Diferenciais:Informações adicionais🍛 Vale-alimentação ou vale-refeição;👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;🗣 Mentoring;💉 Clube de vantagens para consultas e exames;🏥 Assistência médica;🦷 Assistência odontológica;💰 Clube de vantagens e descontos nos melhores estabelecimentos;🛫 Clube de viagens;🐶 Convênio para pets.",
-      "score": 55,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [
-        "PHP"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:49Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
     },
     {
       "id": "1268455f0e36907f3e50bea4dfcd9eb9e6bcf3dc",
@@ -4945,29 +4485,8 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T14:47:36Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
-    },
-    {
-      "id": "c759667a7c4d1dab04cd40ae00272ab6729d0973",
-      "titulo": "Desenvolvedor de Sistemas Fullstack | Java e React | Crédito 1 | CSC (remoto)",
-      "empresa": "Cresol Oficial",
-      "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTI0MjU0OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-08T18:53:36Z",
-      "descricao": "Venha fazer a diferença com a gente! 🧡Estamos em busca de um(a) Desenvolvedor de Sistemas para fortalecer ainda mais o nosso time!Se você acredita no poder do trabalho em equipe, na construção de um ambiente colaborativo e no impacto positivo que pode gerar na comunidade, essa oportunidade é para você!Aqui na Cresol, crescimento é sobre desenvolver talentos, fortalecer conexões e criar um ambiente onde cada pessoa se sinta valorizada. Se você está pronto(a) para esse desafio e quer fazer parte de algo grandioso, vem para a Cresol e embarque na onda laranja! 🧡✨ Juntos, vamos mais longe! 🚀Responsabilidades e atribuiçõesO que se espera do profissional?Mentor entusiasta da cultura da qualidade e cuidado Visão estratégica em desenvolvimento de software (incluindo automação)Boa comunicação escrita e oralParticipação das cerimônias do time/squadResponsabilidades do cargo:Desenvolver e evoluir funcionalidades dos sistemasParticipar da definição e revisão de soluções técnicasRealizar revisão de código e compartilhar boas práticasGarantir a qualidade e a estabilidade das entregasPreparar e acompanhar implantações de sistemasAcompanhar a saúde dos sistemas em produção por meio de ferramentas de observabilidadeAnalisar métricas, logs e traces para identificar falhas e oportunidades de melhoriaRequisitos e qualificaçõesRequisitos e qualificaçõesFormado em Análise de Sistemas, informática, ciências da computação ou alguma outra faculdade relacionada à Tecnologia da Informação;Experiência…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
     },
     {
       "id": "cfeb31d3cd56b63c3b22e38b293e1fadb6bc9c61",
@@ -4997,189 +4516,6 @@
       "expirada": true
     },
     {
-      "id": "629d19bd180964e3724eaf1e5ee2cf889b938905",
-      "titulo": "Pessoa Desenvolvedora Java/React Pl (Remoto) - 6210",
-      "empresa": "Starian",
-      "url": "https://starian.gupy.io/job/eyJqb2JJZCI6MTIxNDYyMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-24T12:16:54Z",
-      "descricao": "Somos um grupo que desenvolve e incorpora soluções SaaS (Software as a Service) como motor de crescimento e habilitador de novas linhas de negócio para as verticais em que atuamos: Indústria da Construção, Inteligência Legal, Eficiência Operacional e Governança e Compliance. Acreditamos que o futuro é construído no agora. Somos AI First e aplicamos inteligência artificial em nossos processos seletivos. Faça parte de equipes que transformam desafios em soluções reais e ajudam a guiar negócios rumo ao futuro. Essa vaga é para atuar no produto Sienge.Responsabilidades e atribuiçõesResponsabilidades e atribuições: Contribuir com soluções robustas, sustentáveis e orientadas a resultado;Atuar com autonomia técnica, colaborando no planejamento e mentorando desenvolvedores mais juniores;Participar da construção de um ambiente de engenharia de software pautado por qualidade, performance e melhoria contínua;Utilizar ferramentas de IA (como Windsurf, Copilot, Jetbrains AI, Anthropic) para acelerar desenvolvimento e automação de testes;Entre as tecnologias que compõem a nossa stack estão: Java, Spring, React, JUnit, Mockito, Git, Hibernate e outros.Mentalidade digital, curiosidade por novas tecnologias e interesse em entender como a Inteligência Artificial pode transformar processos, experiências e resultados.Requisitos e qualificaçõesRequisitos e qualificações: Experiência com Java 11+ e Spring Framework;Experiência com React.js, incluindo hooks, componentização e integração com APIs R…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "Java",
-        "Git"
-      ],
-      "lacunas": [
-        "Spring",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-30T19:01:29Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "d17b23975e6290340e0cc3d539df0badd1f3fada",
-      "titulo": "Pessoa Desenvolvedora Java/React Pl (Remoto) - 7755",
-      "empresa": "Starian",
-      "url": "https://starian.gupy.io/job/eyJqb2JJZCI6MTIwMzc3NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-24T12:06:28Z",
-      "descricao": "Somos um grupo que desenvolve e incorpora soluções SaaS (Software as a Service) como motor de crescimento e habilitador de novas linhas de negócio para as verticais em que atuamos: Indústria da Construção, Inteligência Legal, Eficiência Operacional e Governança e Compliance. Acreditamos que o futuro é construído no agora. Somos AI First e aplicamos inteligência artificial em nossos processos seletivos. Faça parte de equipes que transformam desafios em soluções reais e ajudam a guiar negócios rumo ao futuro. Essa vaga é para atuar no produto Sienge Obra Hub.Responsabilidades e atribuiçõesResponsabilidades e atribuições: Contribuir com soluções robustas, sustentáveis e orientadas a resultado;Atuar com autonomia técnica, colaborando no planejamento e mentorando desenvolvedores mais juniores;Participar da construção de um ambiente de engenharia de software pautado por qualidade, performance e melhoria contínua;Utilizar ferramentas de IA (como Windsurf, Copilot, Jetbrains AI, Anthropic) para acelerar desenvolvimento e automação de testes;Entre as tecnologias que compõem a nossa stack estão: Java, Spring, React, JUnit, Mockito, Git, Hibernate e outros.Mentalidade digital, curiosidade por novas tecnologias e interesse em entender como a Inteligência Artificial pode transformar processos, experiências e resultados.Requisitos e qualificaçõesExperiência com Java 11+ e Spring Framework;Experiência com React.js, incluindo hooks, componentização e integração com APIs REST.Experiência com…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "Java",
-        "APIs REST",
-        "Git"
-      ],
-      "lacunas": [
-        "Spring",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "c06927f418397ab570dd7854bc6d9b68b0ce2d01",
-      "titulo": "PDI SW - Pessoa Desenvolvedora Fullstack I (React/ Node)",
-      "empresa": "Inatel",
-      "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTIwNDQ4NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Santa Rita do Sapucaí, Minas Gerais",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-08-20T19:32:40Z",
-      "descricao": "O Inatel está recrutando especialista para atuar em projetos de desenvolvimento de software, no PDI SW. Responsabilidades e atribuiçõesDesenvolver e manter aplicações web e APIs utilizando Node.js/NestJS, com apoio do time técnico;Apoiar o desenvolvimento e a evolução de soluções em ambientes de cloud (AWS, Azure ou GCP);Desenvolver e realizar ajustes em webservices e APIs RESTful e GraphQL;Trabalhar com bancos de dados relacionais e não relacionais, realizando consultas e operações de persistência de dados;Apoiar atividades relacionadas a DevOps, como CI/CD, configuração de ambientes e monitoramento de serviços;Desenvolver e executar testes automatizados, contribuindo para a qualidade e confiabilidade do software;Documentar APIs, serviços e funcionalidades desenvolvidas;Realizar correções, ajustes e melhorias nas soluções, seguindo orientações e padrões definidos pelo time;Participar de revisões de código e contribuir para a adoção de boas práticas de desenvolvimento e engenharia de software. Requisitos e qualificaçõesEnsino Superior Completo na área de Tecnologia, preferencialmente em Engenharia de Computação, Sistemas de Informação, Ciência da Computação ou correlatos;Conhecimentos em: Backend Node.js/NestJS,Frontend React;Cloud (AWS, Azure ou GCP), incluindo deploys, gerenciamento de serviços e escalabilidade,Arquitetura de microserviços e mensageria (RabbitMQ, Kafka, etc.),Implementação de CI/CD e práticas de DevOps,Testes automatizados e qualidade de código,Metodologia…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "Node.js",
-        "APIs REST",
-        "Microsserviços"
-      ],
-      "lacunas": [
-        "NestJS",
-        "GraphQL",
-        "AWS",
-        "Azure",
-        "Google Cloud",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-17T23:29:48Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "67b69435309ca402a189178c1b4cbd612add5c2f",
-      "titulo": "Desenvolvedor React",
-      "empresa": "Neohype Digital - Innovations",
-      "url": "https://neohypedigital.gupy.io/job/eyJqb2JJZCI6MTIxODQwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Curitiba, Paraná",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-08-19T17:21:06Z",
-      "descricao": "🚀 A Neohype faz parte de um grupo focado em acelerar a transformação digital no Brasil. Ao nosso lado, você atua com autonomia, impacto real e visibilidade direta na construção da nossa jornada de crescimento. Quer construir o futuro da tecnologia com a gente? Buscamos uma Pessoa para ser Desenvolvedor(a) Full Stack para atuar no desenvolvimento, evolução e sustentação de aplicações web modernas, contribuindo com soluções escaláveis, seguras e de alta performance. Essa Pessoa terá uma atuação abrangente em todas as camadas da aplicação, desde a construção da interface com o usuário até o desenvolvimento de APIs, microsserviços e integração com serviços em nuvem Microsoft Azure. Responsabilidades e atribuições💡Responsabilidades e atribuições • Atuar diretamente na construção e evolução de aplicações web modernas utilizando React e TypeScript. • Construir, manter e otimizar APIs RESTful e microsserviços utilizando Node.js. • Investigar e solucionar problemas técnicos complexos em aplicações, integrações, APIs e bancos de dados.• Projetar e otimizar bancos de dados relacionais e não relacionais (SQL / NoSQL). • Implementar soluções e integrações utilizando serviços da Microsoft Azure para hospedagem, monitoramento e escalabilidade.• Desenvolver integrações entre sistemas internos e externos, além de contribuir para a automação de processos via CI/CD. • Criar documentação técnica, participar de definições arquiteturais, revisões de código e conduzir compartilhamento de conhecime…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "Node.js",
-        "APIs REST",
-        "Microsserviços",
-        "SQL"
-      ],
-      "lacunas": [
-        "Azure",
-        "CI/CD"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:48Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "4e151c8fc32b1ff98f56a5e5512b6f8bba939ccc",
-      "titulo": "Full Stack Mobile Developer - React Native/Expo (Pleno)",
-      "empresa": "SolarGrid",
-      "url": "https://solargrid.gupy.io/job/eyJqb2JJZCI6MTIxNDE5ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Rio de Janeiro, Rio de Janeiro",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-08-17T14:32:50Z",
-      "descricao": "Venha fazer parte do time de Mobile da empresa!Responsabilidades e atribuições • Implementar as telas do aplicativo SolarGrid a partir de protótipo de alta fidelidade e design system já produzidos internamente, com fidelidade visual e de interação.• Integrar as telas às APIs e ao backend, seguindo os padrões de engenharia e as diretrizes de plataforma definidos pela equipe.• Trabalhar com revisão de código obrigatória em todos os Pull Requests, como parte do processo de qualidade da equipe.• Participar da fase de testes e estabilização pré-lançamento, incluindo validação em dispositivos reais, correções e ajustes finais.• Evoluir o aplicativo após a publicação, em conjunto com a equipe de desenvolvimento.Requisitos e qualificações • Graduação completa em Ciência da Computação, Engenharia de Software, Engenharia da Computação, Sistemas de Informação, Análise e Desenvolvimento de Sistemas ou demais Engenharias; • Vivência com Expo e EAS, Supabase, testes automatizados (Jest, Detox, similares).• Vivência com publicação nas lojas de ponta a ponta, fidelidade de implementação a protótipos de interface; • Git/GitHub. Noções de CI/CD;• Vivência com React Native com aplicativo publicado (Play Store, App Store, TestFlight ou repositório Expo executável). TypeScript, consumo de APIs REST, Git no fluxo de branches e Pull Requests; • Vivência mínima de 3 anos com desenvolvimento Mobile ou Full Stack.• Vivência com Figma (leitura de protótipo e design system);",
-      "score": 55,
-      "skills_match": [
-        "TypeScript",
-        "Figma",
-        "APIs REST",
-        "Git"
-      ],
-      "lacunas": [
-        "React Native",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:48Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "f659157481ef68c1d8ee4ddfa1acab0a4903a724",
-      "titulo": "Desenvolvedor de Sistemas | Fullstack | Java e React | Sistemas 4 | Riscos de Crédito | Cresol Confederação (Remoto)",
-      "empresa": "Cresol Oficial",
-      "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTIwNzY5MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-14T11:28:27Z",
-      "descricao": "Venha fazer a diferença com a gente! 🧡Estamos em busca de um(a) Desenvolvedor de Sistemas talentoso e experiente para se juntar à nossa equipe de tecnologia!Se você acredita no poder do trabalho em equipe, na construção de um ambiente colaborativo e no impacto positivo que pode gerar na comunidade, essa oportunidade é para você!Aqui na Cresol, crescimento é sobre desenvolver talentos, fortalecer conexões e criar um ambiente onde cada pessoa se sinta valorizada. Se você está pronto(a) para esse desafio e quer fazer parte de algo grandioso, vem para a Cresol e embarque na onda laranja! 🧡✨ Juntos, vamos mais longe! 🚀Responsabilidades e atribuiçõesRealizar atividades inerentes ao desenvolvimento, implantação e monitoramento de sistemas, avaliando os requisitos funcionais e não funcionais recebidos, para desenvolver ou manter funcionalidades dos sistemas, acompanhando e monitorando a implantação e desempenho e utilizando as boas práticas de desenvolvimento.Desenvolver e manter aplicações web utilizando Java e frameworks modernos.Criar e integrar APIs para comunicação entre sistemas.Garantir a segurança e o desempenho das aplicações.Colaborar com designers e analistas para definir requisitos técnicos.Seguir as boas praticas de desenvolvimento de software adotadas pelas empresa.Participar de revisões de código e garantir a qualidade do software.Implementar testes automatizados para garantir a estabilidade do sistema.Acompanhar tendências tecnológicas e sugerir melhorias.Trabalhar e…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "Java"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "fd236120ba37983bcc16723718913f04b5b32d76",
-      "titulo": "Desenvolvedor de Sistemas | Fullstack | Java e React | Sistemas 4 |Contábil | Cresol Confederação (Remoto)",
-      "empresa": "Cresol Oficial",
-      "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTIwNzY3NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-14T11:27:15Z",
-      "descricao": "Venha fazer a diferença com a gente! 🧡Estamos em busca de um(a) Desenvolvedor de Sistemas talentoso e experiente para se juntar à nossa equipe de tecnologia!Se você acredita no poder do trabalho em equipe, na construção de um ambiente colaborativo e no impacto positivo que pode gerar na comunidade, essa oportunidade é para você!Aqui na Cresol, crescimento é sobre desenvolver talentos, fortalecer conexões e criar um ambiente onde cada pessoa se sinta valorizada. Se você está pronto(a) para esse desafio e quer fazer parte de algo grandioso, vem para a Cresol e embarque na onda laranja! 🧡✨ Juntos, vamos mais longe! 🚀Responsabilidades e atribuiçõesRealizar atividades inerentes ao desenvolvimento, implantação e monitoramento de sistemas, avaliando os requisitos funcionais e não funcionais recebidos, para desenvolver ou manter funcionalidades dos sistemas, acompanhando e monitorando a implantação e desempenho e utilizando as boas práticas de desenvolvimento.Desenvolver e manter aplicações web utilizando Java e frameworks modernos.Criar e integrar APIs para comunicação entre sistemas.Garantir a segurança e o desempenho das aplicações.Colaborar com designers e analistas para definir requisitos técnicos.Seguir as boas praticas de desenvolvimento de software adotadas pelas empresa.Participar de revisões de código e garantir a qualidade do software.Implementar testes automatizados para garantir a estabilidade do sistema.Acompanhar tendências tecnológicas e sugerir melhorias.Trabalhar e…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "Java"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "3d84e344525ac71c3518222214465b9e27c5b6d9",
       "titulo": "Desenvolvedor Full Stack #1288",
       "empresa": "RHF Valinhos /Centro-SP",
@@ -5205,135 +4541,6 @@
       "expirada": true
     },
     {
-      "id": "e66af49d1495ed85d7aafcf1844eda457f803694",
-      "titulo": "Software Engineer FullStack (Java/React)",
-      "empresa": "SoftDesign",
-      "url": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTE1MjUyOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-06-22T19:54:03Z",
-      "descricao": "Buscamos um Software Engineer FullStack (Java/React), para trabalhar em nosso parceiro.Nossa área de Gestão de Outsourcing estará próxima a você, realizando reuniões 1:1 para garantir o alinhamento estratégico, absorção da nossa cultura e a evolução da sua carreira.Responsabilidades e atribuiçõesO que você irá fazer:Desenvolver e implementar soluções de software utilizando as tecnologias Java e PL/SQL, garantindo a qualidade e a eficiência do código;Colaborar com a equipe de front-end para integrar aplicações utilizando ReactJS, assegurando uma experiência de usuário fluida;Utilizar Git para controle de versão e gerenciamento de código, promovendo boas práticas de desenvolvimento colaborativo;Participar da definição e implementação de arquiteturas orientadas a serviços (SOA), contribuindo para a escalabilidade e manutenção dos sistemas;Realizar testes e validações de funcionalidades, garantindo a entrega de produtos de alta qualidade;Colaborar com a equipe em revisões de código e na identificação de oportunidades de melhoria nos processos de desenvolvimento.Requisitos e qualificaçõesO que você precisa ter:Experiência em desenvolvimento Java (17+), com forte domínio do ecossistema Spring (Spring Boot, spring data...);Experiência e domínio em SQL e PLSQL;Experiência em desenvolvimento FrontEnd (React, micro frontend, BFF);Experiência com microsserviços e desenvolvimento de aplicações distribuídas;Experiência em trabalhar com APIs RESTful e integração de sistemas;Compreensão de…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "Java",
-        "APIs REST",
-        "Microsserviços",
-        "SQL",
-        "Git"
-      ],
-      "lacunas": [
-        "Spring",
-        "Oracle"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:48Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "739a5284aea99437dacda2aa169d149684b4bd91",
-      "titulo": "Desenvolvedor Fullstack",
-      "empresa": "AGROTIS",
-      "url": "https://agrotis.gupy.io/job/eyJqb2JJZCI6MTE0NzY5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Curitiba, Paraná",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-06-11T18:18:48Z",
-      "descricao": "O que adoraríamos ver em você:Você tem paixão por agronegócio e tecnologia? Gostaria de fazer parte de um time enérgico, dedicado à construção de soluções para levar a transformação digital ao agronegócio? Precisamos de pessoas dispostas a aprender constantemente e inovar sobre gestão do agronegócio, gestão de empresas e tecnologias. Aqui você compartilhará conhecimento e se juntará com alguns dos melhores profissionais do agronegócio do time Desenvolvedores.Responsabilidades e atribuiçõesDesenvolvimento fullstack para os produtos do plataforma.Apoio na análise e descrição dos requisitos de escopo.Apoio nas conduções de refinamento técnico.Criar e ou apoiar na criação de diagramas de entidade relacionamento. Atuar no desenvolvimento N3.Execução de testes unitários.Apoio na construção de BDDs.Requisitos e qualificaçõesConhecimento nas linguagens e ferramentas utilizadas pelo time plataforma: java, React, node js, etc..Conhecimento em metodologias ágeis: sprint, story points..Familiaridade com uso de IA para melhoria de performance de desenvolvimento: ex cursorCompreender conceitos de Devops - pipeline, etcInformações adicionaisVale refeição de R$880,00 (desconto de R$176);Vale transporte (sem desconto);Plano de saúde Unimed;Plano Odontológico Dental Uni;Seguro de vida;GymPass;Clube de Descontos Gazeta do Povo;Auxílio Educação;Ótimo ambiente, espaço para refeições, sala de descompressão com games, biblioteca, tênis de mesa, sinuca, muito café e toda segunda-feira quitutes deli…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "Node.js",
-        "Java",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "cc5c7bb37bae5d77d29208de1e043c2e100e60a6",
-      "titulo": "Desenvolvedor(a) Mobile – React Native (Presencial)",
-      "empresa": "ESSENTIA GROUP",
-      "url": "https://essentiagroup.gupy.io/job/eyJqb2JJZCI6MTE0NTczNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Palhoça, Santa Catarina",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-06-10T15:00:12Z",
-      "descricao": "Estamos em busca de um(a) Desenvolvedor(a) Mobile com sólida experiência em React Native para fortalecer nosso time de tecnologia. Se você é movido(a) por desafios, valoriza a performance, a qualidade do código e a experiência do usuário, queremos te conhecer!Responsabilidades e atribuições* Desenvolver e manter aplicações móveis utilizando React Native;* Colaborar com equipes de backend, frontend, produto, UX/UI e QA para entregar soluções de alto impacto;* Garantir performance, segurança e escalabilidade das aplicações;* Participar ativamente de code reviews, testes e aplicação de boas práticas de desenvolvimento;* Identificar e resolver bugs e gargalos técnicos de forma ágil e eficaz.Requisitos e qualificações* Experiência comprovada em desenvolvimento com React Native;* Domínio em JavaScript (ES6+) e TypeScript;* Experiência com consumo de APIs REST;* Familiaridade com Git e práticas de versionamento;* Conhecimento sobre o ciclo de vida de aplicativos móveis (Android/iOS);* Experiência com integração de bibliotecas de terceiros;* Noções de boas práticas em UX/UI e publicação de apps nas lojas (Play Store / App Store).Será um diferencial:* Experiência com Firebase, Fastlane e pipelines de CI/CD;* Conhecimento em testes automatizados (Jest, Detox, etc.);* Vivência com aplicações em produção com grande volume de usuários.Informações adicionaisBenefíciosVale-Alimentação ou Refeição de R$ 30,00 por dia (sem desconto de 20%);Vale-Transporte ou Vale combustível (sem desconto de…",
-      "score": 55,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript",
-        "APIs REST",
-        "Firebase",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "React Native",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:48Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "c76b9ba10555df90187725dcd2a5698e5cf89c25",
-      "titulo": "[MJV School] Angular",
-      "empresa": "MJV Technology & Innovation",
-      "url": "https://mjvacademy.gupy.io/job/eyJqb2JJZCI6ODgzOTczNSwic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2025-03-20T13:33:52Z",
-      "descricao": "VAGAS LIMITADAS para a nossa school deANGULAR da MJV!Um curso 100% gratuito, AO VIVO e remoto, para você assistir de onde quiser!Contaremos com atividades em grupo e acompanhamento, além de direcionamentos para fixação do aprendizado!Na MJV School você aprenderá de forma prática e dinâmica tudo sobre Angular! Você não vai ficar de fora, né? 🚀💪Sobre a School💻 100% remoto🤸🏾‍♀️ Flexibilidade de horário para assistir os conteúdos gravados🕑 Mentorias ao vivo⌛ Duração de 12 semanas💸 100% gratuito🎓 Serão aceitas inscrições de todas as localidades do BrasilResponsabilidades e atribuiçõesRequisitos e qualificaçõesPra gente dar #match precisamos que você tenha conhecimentos básicos em:✅ HTML✅ CSS✅ JavascriptE também não pode faltar:✅ Autodidatismo✅ Disponibilidade de acompanhar os encontros ao vivo Calendário será divulgado em breve.INSCREVA-SE!Boa Sorte! 🚀💜",
-      "score": 55,
-      "skills_match": [
-        "Angular",
-        "HTML",
-        "CSS"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:49Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "c1df81acd1f749698adb93d24bc0f05b236bf77f",
-      "titulo": "Desenvolvedor Frontend Mobile Pleno - React Native",
-      "empresa": "Q2 bank",
-      "url": "https://q2bank&66802&inactive.gupy.io/job/eyJqb2JJZCI6NDA3MzU0Mywic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Franca, São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2023-02-09T11:48:26Z",
-      "descricao": "Para a posição de DESENVOLVEDOR FRONTEND MOBILE PL, buscamos um profissional aderente à nossa cultura e que tenha senso de dono para compor times de alta performance.Responsabilidades e atribuições- Analisar demandas, implementar o código, testar e validar as entregas;- Fazer revisões de códigos dos demais integrantes do time, visando garantir a integridade funcional dos sistemas;- Utilizar o GIT como ferramenta de versionamento, respeitando os padrões de commit e nomenclatura de branches;- Realizar tarefas e participar de cerimônias utilizando metodologias ágeis como Scrum, Kanban ou outros;- Produzir documentação e mante-la atualizada, garantindo a integridade da arquitetura do sistema;- Desenvolver aplicativos responsivos;- Consumir APIs dos Backends;- Criar testes unitários.Requisitos e qualificações- React Native- Typescript- Styled Components- Prettier/eslint- Storybook- Criação de design system- Appcenter/CodepushSeria legal você também conhecer:- Testes end-to-end- Expo- Padrões de projetos",
-      "score": 55,
-      "skills_match": [
-        "TypeScript",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "React Native",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:44Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "7e8d2103db4ddb354486d608ed5fb46a74bd8242",
       "titulo": "Desenvolvedores Mobile - 100% Remoto",
       "empresa": "HrSoul -",
@@ -5354,7 +4561,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-04T07:00:56Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -5559,7 +4766,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T23:00:51Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "ed0a35f875da043c83aed9ed6b23bc5331d8e5b1",
@@ -5586,7 +4793,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T07:00:50Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "30d725fc07f8c1f8c9ca945acd900ba3562e6d4d",
@@ -5621,7 +4828,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T21:01:35Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -5713,7 +4920,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-31T17:00:59Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -5830,29 +5037,6 @@
       "expirada": true
     },
     {
-      "id": "2a977a158fef604c5e36cbb0fdadc97dbdf8b39b",
-      "titulo": "PESSOA DESENVOLVEDORA FULLSTACK PLENO",
-      "empresa": "YDUQS - Vagas Tech",
-      "url": "https://yduqstech.gupy.io/job/eyJqb2JJZCI6MTE1MDkyNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-30T11:55:28Z",
-      "descricao": "AQUI SUA CARREIRA COMEÇA GRANDE.VENHA SER UMA PESSOA DESENVOLVEDORA FULLSTACK PLENO NA YDUQS.Temos um projeto grandioso e que requer um time com disposição para pensar de forma original, disruptiva, e com objetivo de resolver as grandes questões de hoje na educação: acesso, tecnologia, customização e o sucesso dos nossos alunos.Somos uma companhia cheia de energia, que já nasceu gigante e com resultados extraordinários.Venha fazer parte desse time!VENHA TRANSFORMAR VIDAS. INCLUSIVE A SUA.Responsabilidades e atribuiçõesOs principais desafios como PESSOA DESENVOLVEDORA FULLSTACK PLENO são: Participar de projetos de desenvolvimento;Desenvolver e manter funcionalidades no frontend (React) e backend (Node);Testar os sistemas para assegurar capacidade de resposta e eficiência;Garantir a melhor performance e usabilidade das aplicações;Corrigir erros e realizar melhorias em sistemas existentes;Redigir documentação técnica;Criar páginas web e suas aplicações;Criar endpoints de acesso à recursos;Garantir a melhor performance e usabilidade das aplicações;Participar de code reviews e manter padrões de qualidade;Escrever testes unitários, de integração e E2E;Colaborar com o time na evolução da arquitetura e resolução de débitos técnicos;Monitorar saúde da aplicação.Requisitos e qualificaçõesBuscamos profissionais com: Superior completo em tecnologia ou áreas afins;Experiência com React, Material-UI, consumo e contribuição em Design Systems;Conhecimento em Jest + Testing Library para test…",
-      "score": 50,
-      "skills_match": [
-        "React",
-        "Node.js"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-30T13:01:19Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "f550f5b241e5bd64645355795169029a5dbc9e60",
       "titulo": "Desenvolvedor Pleno Fullstack (Node.js/React/Postgres)",
       "empresa": "Pessoalize RH",
@@ -5900,48 +5084,6 @@
       "expirada": true
     },
     {
-      "id": "20de4038e54c5e4962cea2ea951ccefaae227e29",
-      "titulo": "Pessoa Desenvolvedora Fullstack Node/React III - Venda Direta",
-      "empresa": "Grupo Boticário",
-      "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTIxODc5NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-09T12:37:26Z",
-      "descricao": "Um dos maiores grupos de beleza do mundo, o Grupo Boticário é uma empresa brasileira presente em mais de 40 países. É dono das marcas O Boticário, Eudora, Quem Disse, Berenice?, Vult, O.U.i, Dr. JONES, Tô.que.tô, TRUSS, e do marketplace Beleza na Web, além de atuar com produtos licenciados como Australian Gold, Bio Oil, Nuxe, e Pampers e sua divisão para o mercado B2B. Essa interação entre diferentes marcas, ativos, plataformas, rede de franqueados, representantes, distribuidores, varejistas, sellers e fornecedores formam o ecossistema de beleza do Grupo Boticário que oferece, ainda, soluções digitais de gestão de negócio para o varejo brasileiro por meio das suas marcas Mooz, Casa Magalhães e GAVB. São mais de 19 mil colaboradores diretos, com mais de 4 mil lojas em 1.780 cidades brasileiras.Vem fazer beleza com a gente!Responsabilidades e atribuiçõesConheça o nosso time: O time entrega valor diretamente para os usuários da VDI, especialmente assistentes comerciais dentro do Espaço do Revendedor do Grupo Boticário e de franqueados.Como será o seu dia a dia:Proponha e construa soluções contemplando as diferentes disciplinas do ciclo de desenvolvimento com foco em atender requisitos não funcionais e otimizar custos;Envolvimento em discussões técnicas, apontando fatos e dados e na execução das arquiteturas desenhadas conforme priorização do time, usando sua opinião e experiência com critério;Crie ADRs / design docs para soluções do time;Garanta monitoramento ativo do ambiente…",
-      "score": 50,
-      "skills_match": [
-        "React",
-        "Node.js"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "7b57d5fdd94ee24de5db178e4c4a6ebfa0cbdedf",
-      "titulo": "Pessoa Desenvolvedora Fullstack React/Node Analista III (Pricing/E-commerce) - Vaga Afirmativa para Talentos Diversos",
-      "empresa": "Grupo Boticário",
-      "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTIzOTMwMDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-08T23:11:21Z",
-      "descricao": "Um dos maiores grupos de beleza do mundo, o Grupo Boticário é uma empresa brasileira presente em mais de 40 países. É dono das marcas O Boticário, Eudora, Quem Disse, Berenice?, Vult, O.U.i, Dr. JONES, Tô.que.tô, TRUSS, e do marketplace Beleza na Web, além de atuar com produtos licenciados como Australian Gold, Bio Oil, Nuxe, e Pampers e sua divisão para o mercado B2B. Essa interação entre diferentes marcas, ativos, plataformas, rede de franqueados, representantes, distribuidores, varejistas, sellers e fornecedores formam o ecossistema de beleza do Grupo Boticário que oferece, ainda, soluções digitais de gestão de negócio para o varejo brasileiro por meio das suas marcas Mooz, Casa Magalhães e GAVB. São mais de 19 mil colaboradores diretos, com mais de 4 mil lojas em 1.780 cidades brasileiras.Além disso, valorizamos a diversidade e estamos comprometidos com a promoção da inclusão e equidade em nossos times. Por isso, temos vagas destinadas aos grupos minorizados priorizados em nossa estratégia. Essa vaga é afirmativa para Talentos Diversos (Mulheres, Pessoas Pretas e Pardas e Pessoas com Deficiência).Responsabilidades e atribuiçõesDesenvolvimento: Atuar no desenvolvimento em ReactJS e Node, colaborando na definição de padrões arquiteturais, componentes reutilizáveis e estratégias de implementação para funcionalidades complexas.Visão End-to-End: Capacidade de compreender e atuar em todas as camadas da aplicação, desde o Web Front-end até a infraestrutura backend.Liderança Téc…",
-      "score": 50,
-      "skills_match": [
-        "React",
-        "Node.js"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "cfdbcc5610224fe015ec3372c3f09a4d275c88bb",
       "titulo": "Desenvolvedor Full Stack Júnior",
       "empresa": "SCS - SANEAMENTO",
@@ -5965,144 +5107,8 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:40Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
-    },
-    {
-      "id": "2607f37642bcd34f0b291cb47b9042157da11a4a",
-      "titulo": "Desenvolvedor Fullstack PL (Squad Canais)",
-      "empresa": "Oportunidade para atuar na Fineasy Tech",
-      "url": "https://fineasytech.gupy.io/job/eyJqb2JJZCI6MTIzOTEyMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-01T12:07:52Z",
-      "descricao": "Estamos em busca de uma pessoa desenvolvedora com foco em desenvolvimento Backend e Frontend, na qual irá fazer parte do time de Engenharia da Fineasy Tech, empresa parceira do Banco Topázio. Em conjunto com o time e buscando a cocriação dos projetos atuais, junto com os novos desafios, essa pessoa irá ajudar a construir novos produtos, trazendo modelos atuais de mercado, tecnologia de ponta, escalabilidade e resiliência das aplicações e conectividade com diversos segmentos da corporação. Responsabilidades e atribuições Ajudar a definir as soluções técnicas junto com o time de desenvolvimento, em conjunto com a necessidade da área de negócio e produtos; Ter senso crítico para analisar, explorar e sugerir melhorias dentro do atual cenário; Apoiar o time para eventuais incidentes de produção, analisando e viabilizando a solução para correção definitiva através da causa raiz; Buscar a excelência em suas entregas, criando cenários de aceite e testes unitário; Criar documentação técnica do projeto e contratos das APIs, assim como manter elas sempre atualizadas conforme necessidade do projeto. Requisitos e qualificações Experiência com OOP, SOLID, padrões de projeto e arquiteturas de mercado; Experiência em arquitetura e desenvolvimento de sistemas distribuídos, com Microsserviços e APIs RESTful; Experiência com diferentes frameworks e plataformas, principalmente Node.js, Express.js, React; Experiência com banco de dados transacionais e não transacionais Oracle, SQL Server e Mongo…",
-      "score": 50,
-      "skills_match": [
-        "React",
-        "Node.js",
-        "APIs REST",
-        "Microsserviços",
-        "Clean Code"
-      ],
-      "lacunas": [
-        "Express",
-        "Oracle",
-        "SQL Server",
-        "MongoDB",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "fddc6841ac5d21dd96339e33f958fcab165aae5d",
-      "titulo": "Desenvolvedor FullStack Pleno",
-      "empresa": "Minsait an Indra Company",
-      "url": "https://minsait.gupy.io/job/eyJqb2JJZCI6MTIzMzQ4NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-28T16:56:11Z",
-      "descricao": "Transforme o futuro com a MinsaitNa Minsait, acreditamos na tecnologia como força para transformar realidades e gerar impacto positivo. Desenvolvemos soluções que conectam inovação, eficiência e progresso em setores essenciais como administração pública, telecomunicações & mídia, energia & utilities, indústria & consumo, saúde e finanças.Aqui, você encontra um ambiente que valoriza a autonomia, a colaboração e o crescimento contínuo, com projetos desafiadores e oportunidades reais de desenvolvimento.Nosso jeito de serInovamos com propósitoCrescemos com responsabilidadeValorizamos a diversidade e quem transformaValoresInovação, conexão, confiança e antecipação de futuro Se você busca desafios com significado, a Minsait é o seu lugar.Responsabilidades e atribuiçõesDesenvolver e manter aplicações Web e APIs REST;Atuar no desenvolvimento backend utilizando Java/Spring Boot, Node.js ou Python (Django/FastAPI);Desenvolver integrações entre sistemas e serviços;Implementar mecanismos de autenticação e segurança utilizando OAuth2 e JWT;Realizar integrações com bancos de dados relacionais e/ou NoSQL;Aplicar princípios de SOLID, Clean Architecture e Design Patterns;Garantir qualidade, organização e sustentabilidade do código;Trabalhar com versionamento de código utilizando Git;Participar e contribuir com processos de CI/CD;Trabalhar com aplicações conteinerizadas utilizando Docker;Atuar em ambientes Cloud (AWS, Azure ou GCP);Participar das cerimônias e rotinas de times ágeis utilizando…",
-      "score": 50,
-      "skills_match": [
-        "Node.js",
-        "Java",
-        "APIs REST",
-        "Git",
-        "Metodologias ágeis",
-        "Clean Code"
-      ],
-      "lacunas": [
-        "Spring",
-        "Python",
-        "Django",
-        "Docker",
-        "AWS",
-        "Azure",
-        "Google Cloud",
-        "CI/CD"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "5ed0430279c21e92cc87b78b87bfa58001bb3751",
-      "titulo": "Desenvolvedor(a) Mobile/Fullstack Pleno (React Native)",
-      "empresa": "Amais Educação",
-      "url": "https://amaiseducacao.gupy.io/job/eyJqb2JJZCI6MTIyMjE0MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-21T20:49:18Z",
-      "descricao": "Se você é um desenvolvedor que domina a criação de aplicativos com React Native e também tem facilidade em transitar pelo front-end web e bancos NoSQL, queremos te conhecer.Responsabilidades e atribuiçõesAtuar na criação de um aplicativo móvel utilizando React Native.Trabalhar com persistência de dados e consultas em MongoDB.Consumir e desenvolver API’s REST.Requisitos e qualificaçõesExperiência sólida no desenvolvimento de apps com React native.Experiência com MongoDB.Perfil proativo e residir (ou ter disponibilidade para atuar) em Blumenau/SC.Experiência com CI/CD e publicações de APP nas lojasSerá um diferencial ter conhecimento no desenvolvimento de Apps com Flutter, MySQL e VueJS.Informações adicionaisMais do que benefícios, um cuidado completo com você e sua jornada!O que você encontra por aqui:• Vale Transporte• Vale Alimentação ou Refeição (Alelo)• Plano de Saúde • Seguro de vida• Auster (Saúde e Bem-Estar)• TotalPass (Plano de Academias)Acreditamos na força da diversidade e no poder da educação para transformar realidades. Por isso, incentivamos a candidatura de pessoas de todos os perfis — com respeito, inclusão e equidade.",
-      "score": 50,
-      "skills_match": [
-        "APIs REST",
-        "MySQL"
-      ],
-      "lacunas": [
-        "React Native",
-        "Vue.js",
-        "MongoDB",
-        "CI/CD"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "33d7dde1dda505bc6ad645230fad12fb865ab4cd",
-      "titulo": "Pessoa Desenvolvedora Fullstack Node.js/React.js III (Tech Consumer) - Vaga afirmativa para pessoas com deficiência",
-      "empresa": "Grupo Boticário",
-      "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTIxNDAwOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-21T13:45:31Z",
-      "descricao": "SOBRE O GRUPO BOTICÁRIO Um dos maiores grupos de beleza do mundo, o Grupo Boticário é uma empresa brasileira presente em mais de 40 países. É dono das marcas O Boticário, Eudora, Quem Disse, Berenice?, Vult, O.U.i, Dr. JONES, Tô.que.tô, TRUSS, e do marketplace Beleza na Web, além de atuar com produtos licenciados como Australian Gold, Bio Oil, Nuxe, e Pampers e sua divisão para o mercado B2B. Essa interação entre diferentes marcas, ativos, plataformas, rede de franqueados, representantes, distribuidores, varejistas, sellers e fornecedores formam o ecossistema de beleza do Grupo Boticário que oferece, ainda, soluções digitais de gestão de negócio para o varejo brasileiro por meio das suas marcas Mooz, Casa Magalhães e GAVB. São mais de 19 mil colaboradores diretos, com mais de 4 mil lojas em 1.780 cidades brasileiras.﻿Além disso, valorizamos a diversidade e estamos comprometidos com a promoção da inclusão e equidade em nossos times. Por isso, temos vagas destinadas aos grupos minorizados priorizados em nossa estratégia. Essa vaga é afirmativa para pessoas com deficiência.Vem fazer beleza com a gente!Responsabilidades e atribuiçõesParticipar da definição dos objetivos de suas entregas, bem como planejar e organizar suas próprias atividades para o atingimento dos objetivos;Ajudar seus colegas de equipe a superar obstáculos, resolver bloqueadores e concluir tarefas de trabalho de forma proativa;Participar das decisões na implementação dos produtos, compreendendo o domínio dos pr…",
-      "score": 50,
-      "skills_match": [
-        "React",
-        "Node.js"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "626df68b7bdce152bd00c2be65da3c35af509f8d",
-      "titulo": "Desenvolvedor(a) Mobile Pleno (React Native)",
-      "empresa": "Tecsa® Group",
-      "url": "https://tecsa.gupy.io/job/eyJqb2JJZCI6MTE3MTUyNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "São Paulo, São Paulo",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-07-22T18:23:53Z",
-      "descricao": "Buscamos uma pessoa Desenvolvedora Mobile Pleno para atuar na evolução de produtos digitais mobile com foco exclusivo na plataforma voltada para o nutricionista (App do Nutri). Você atuará no desenvolvimento prático, na arquitetura mobile e na manutenção de ferramentas essenciais de trabalho de nossos nutricionistas parceiros. Essa pessoa terá um papel ativo e de execução direta no código com React Native, garantindo a entrega de telas ágeis, desempenho fluido e um sistema estável para uso corporativo diário dos profissionais.Responsabilidades e atribuiçõesDesenvolver de forma prática novas telas e funcionalidades dentro do aplicativo móvel do nutricionista utilizando React Native;Apoiar no desenho técnico de arquitetura, estruturação de estados, fluxos de navegação e integração limpa com serviços externos;Garantir alta performance, estabilidade de telas e excelente legibilidade de código em ambientes de desenvolvimento Android e iOS;Auxiliar na modernização e sustentação de funcionalidades que possuem conexão de dados com servidores baseados em PHP, Laravel e banco de dados MySQL;Realizar revisões sistemáticas de código e apoiar o desenvolvimento técnico dos desenvolvedores da equipe;Apoiar a estruturação de esteiras de compilação automática, geração de pacotes de testes e publicação nas lojas de aplicativos;Analisar erros em produção, relatórios de falhas técnicas e logs do aplicativo de forma a promover correções eficientes e pragmáticas.Requisitos e qualificaçõesExperiên…",
-      "score": 50,
-      "skills_match": [
-        "MySQL",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "React Native",
-        "PHP",
-        "Laravel"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:48Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
     },
     {
       "id": "ea90e17ed12b0192e8d84d54b6c9858b9936f9e6",
@@ -6123,7 +5129,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-29T05:00:37Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -6148,7 +5154,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-14T13:00:44Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -6170,7 +5176,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-27T19:00:45Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -6374,7 +5380,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:00:52Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -6472,7 +5478,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T18:17:03Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -6733,7 +5739,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T07:01:01Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "f874bcb22b428ea9cff9dc301585b95786c41363",
@@ -6763,7 +5769,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T07:01:01Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
@@ -6783,7 +5789,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T19:01:34Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -6850,7 +5856,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-12T07:00:50Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -6953,7 +5959,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-06T19:01:47Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -7707,95 +6713,6 @@
       "expirada": true
     },
     {
-      "id": "589208f3a521485ff75df67dd29b6a48ba8c4cbe",
-      "titulo": "Desenvolvedor Full Stack (Python / Angular) - Rio de Janeiro, RJ",
-      "empresa": "BAGAGGIO",
-      "url": "https://bagaggio.gupy.io/job/eyJqb2JJZCI6MTI1Njk5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Rio de Janeiro, Rio de Janeiro",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-09-23T14:19:25Z",
-      "descricao": "Se você está buscando uma oportunidade para ingressar no time Bagaggio, chegou sua hora!Buscamos profissionais versáteis, ambiciosos por conhecimento e inovação! A Bagaggio age para contribuir efetivamente com o seu crescimento, queremos que você seja protagonista do seu desenvolvimento e da sua carreira. Incentivamos ideias novas e a sua participação direta e ativa no nosso processo de expansão e mudança. Temos paixão em quem busca fazer a diferença!Entregaremos a melhor estrutura possível para agregar valor a sua carreira, com iniciativas sustentáveis e inovadoras para, juntos, começarmos a escrever seu futuro.Queremos crescer, ir cada vez mais longe e você pode e deve nos acompanhar neste caminho! E aí, acha que a vaga é para você? Não perca tempo e se candidate logo. Venha participar do nosso time e seja um integrante da nossa história! :)Responsabilidades e atribuiçõesDesenvolver e manter aplicações web utilizadas por áreas internas e parceiros da empresa;Criar, evoluir e manter APIs e serviços backend (principalmente em Python com FastAPI);Desenvolver interfaces web modernas;Implementar regras de negócio, integrações entre sistemas e automações de processos;Garantir qualidade de código, documentação, versionamento e outras boas práticas de desenvolvimento;Participar da definição de arquitetura de soluções e melhorias técnicas nos sistemas existentes;Trabalhar em conjunto com times de inteligência para entender necessidades e transformar demandas em soluções tecnológica…",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [
-        "Python"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-23T14:51:54Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "8b2f8215062edca65ec129f09109b773f0803014",
-      "titulo": "Engenharia de Software - Angular",
-      "empresa": "Itaú Unibanco",
-      "url": "https://www.adzuna.com.br/details/5892956410?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-09-21T13:13:27Z",
-      "descricao": "Description O Itaú é a marca mais valiosa do Brasil, a melhor empresa para trabalhar segundo o Great Place to Work e o maior banco da América Latina. Nós impactamos diariamente mais de 98 milhões de clientes em 18 países. Somos feitos de pessoas e acreditamos que ter um time com pluralidade de origens, culturas, crenças, experiências, raças, deficiências, gêneros, orientações afetivo-sexuais e gerações ampliam as perspectivas e contribuem para um clima de respeito e valorização das diferenças. …",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-21T19:01:27Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "260819340d104ed95652f9fd84c03f91e72b8060",
-      "titulo": "Full Stack Developer | .NET & Angular (English required)",
-      "empresa": "Avanade Inc.",
-      "url": "https://www.adzuna.com.br/details/5892396891?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-09-21T02:49:30Z",
-      "descricao": "As a Full Stack Developer, you will join international projects, collaborating with global teams to develop and enhance modern enterprise applications. This role is essential for building end-to-end solutions, contributing to both back-end and front-end development, as well as API integrations and automation initiatives that support our clients' digital transformation journeys.We are looking for professionals with a strong software engineering background, a passion for technology, and an intere…",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [
-        ".NET",
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-21T07:01:12Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "32bf2c2005e20c2653552c43876789b2fc14016c",
-      "titulo": "Desenvolvedor .NET Pleno",
-      "empresa": "RHF Talentos Matriz",
-      "url": "https://www.adzuna.com.br/details/5890752533?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-09-19T12:39:13Z",
-      "descricao": "Desenvolvedor .NET Pleno 1147 Atividades: O profissional participará diretamente da evolução da plataforma da empresa, ajudando no desenvolvimento, sustentação e contribuindo para o desenvolvimento de soluções utilizadas em operações estratégicas de mercado com elevados requisitos de segurança, performance e escalabilidade. Segmento: Plataforma modelo SaaS para área de Inteligência de Mercado Tecnologias Obrigatórias C# .NET 10 http://ASP.NET Core Angular SPA v20 SQL Server Modelagem de Banco d…",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "SQL Server"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-19T17:55:04Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "a8a6b2b6ff9935a6ab21e893a6d68d09aa71354e",
       "titulo": "Desenvolvedor .NET Pleno",
       "empresa": "Região Sudeste - PM",
@@ -7852,56 +6769,6 @@
       "expirada": false
     },
     {
-      "id": "2b35c0c6be9919310eddbd0db8e45ce29e9add36",
-      "titulo": "Pessoa Desenvolvedora Frontend",
-      "empresa": "Instituto de Pesquisas ELDORADO",
-      "url": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTI0MzU4MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Campinas, São Paulo",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-09-15T17:40:34Z",
-      "descricao": "PcDs são sempre bem-vindas.Buscamos pessoas apaixonadas por tecnologia. Alguém que se motive por desafios e atue com autonomia. Precisa gostar de trabalhar em equipe e possuir espírito colaborativo.Responsabilidades e atribuiçõesAtuar no entendimento dos problemas e desafios junto ao usuário e propor soluções eficazes Desenvolver interfaces web para portais internos de apoio à plataforma de dados. Colaborar com o(a) especialista de Power BI na integração de dashboards embutidos (embedded analytics). Construir componentes de interface reutilizáveis, seguindo boas práticas de usabilidade. Trabalhar próximo ao backend para consumir APIs REST. Construir testes automatizados das soluções desenvolvidas com base em ferramentas existentes. Contribuir para a experiência de usuário de páginas de apoio (ex.: portal de status de integrações, páginas de treinamento de usuários).Requisitos e qualificaçõesFormação superior em Engenharia/Ciência da Computação, Sistemas de Informação ou similar; Experiência com desenvolvimento frontend em React; Experiência com ferramentas de teste automatizado; Conhecimento de HTML, CSS, JavaScript/TypeScript. Experiência consumindo APIs REST. Boa noção de usabilidade e boas práticas de design de interface Experiência com CI/CD com Jenkins; Git; etc. Diferencial: experiência com Power BI Embedded ou incorporação de relatórios de BI em telas customizadas.Diferencial: interesse ou experiência prévia em projetos de dados/analytics. Inglês técnico.Informações a…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "Git"
-      ],
-      "lacunas": [
-        "CI/CD",
-        "Testes automatizados",
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-15T18:52:42Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "9abfb21c321a1832890235e8ec06fe156c33b1e7",
-      "titulo": "Front End Developer (Angular)",
-      "empresa": "Stefanini Latam",
-      "url": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTIzMjI3MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Lima",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-08-27T21:59:20Z",
-      "descricao": "¡Sé parte de Stefanini!​En Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.Responsabilidades y atribucionesDesarrollar, mantener y evolucionar aplicaciones frontend utilizando Angular, trabajando con diferentes versiones del framework.Participar en proyectos de migración tecnológica de aplicaciones Angular desde versiones 6, 7, 8, 14 y 15 hacia Angular 21, asegurando compatibilidad, estabilidad y buenas prácticas de desarrollo.Implementar y participar en el desacoplamiento de aplicaciones monolíticas hacia arquitecturas de Microfrontends, contribuyendo al diseño y desarrollo de módulos independientes.Desarrollar y mantener componentes reutilizables, servicios y librerías compartidas dentro de los ecosistemas frontend.Integrar aplicaciones frontend con APIs y servicios backend garantizando eficiencia, seguridad y calidad en la comunicación.Participar en revisiones de código, pruebas técnicas y actividades de mejora continua dentro del equipo de desarrollo.Colaborar con arquitectos, líderes técnicos y otros desarrolladores para asegurar el cumplimiento de estándares de arquitectura y buenas prácticas.Documentar desarrollos, configuraciones y procesos asociados a las migraciones y evolución de las aplicaciones.Requisitos y calificacionesIndispensablesExperiencia de 2 a 3 años en desarrollo frontend.Experiencia sólida trabajando con Angular en diferentes versiones.Experiencia participando en proyectos de…",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:49Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "ff68714ca36f5c16ac7f58e0ccba09aade9c64a7",
       "titulo": "Desenvolvedor Front End",
       "empresa": "RDC VIAGENS",
@@ -7926,32 +6793,6 @@
       "expirada": true
     },
     {
-      "id": "d7fc5a999dd7e7a47337c51b51056b65ee24b8c8",
-      "titulo": "Pessoa Desenvolvedora Front-end (Angular)",
-      "empresa": "MJV Technology & Innovation",
-      "url": "https://mjvcarreiras.gupy.io/job/eyJqb2JJZCI6NDgyOTI1OSwic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "São Paulo, São Paulo",
-      "modalidade": "presencial",
-      "data_publicacao": "2023-06-30T20:02:37Z",
-      "descricao": "Ser MJVer 🤝 é estar em um dos melhores lugares para trabalhar.Nós sabemos que na construção de uma sociedade mais forte a evolução deve vir de dentro para fora. Por isso, um ambiente acolhedor e com o sentimento constante de pertencimento é fundamental para o crescimento individual e coletivo.O esforço é de todos nós, e as conquistas também. Porque ser um MJVer é bem mais do que ser um colaborador: é sobre fazer parte. Somos colaborativos, ágeis, plurais, criativos e inovadores. Somos MJV! Saiba mais em Quem Somos: https://www.mjvinnovation.com/pt-br/quem-somos/Responsabilidades e atribuiçõesResponsável por criar a interface de utilização de um site ou aplicação web.Criar a camada visual das aplicações web, na qual os usuários interagemMontar a estrutura da página, colocando o cabeçalho, rodapé, colunas e imagens em seus devidos lugares.Cuidar da estilização da página cuidando da sua aparência, adicionando as devidas cores e fontes, por exemplo. Garantir o fluxo de navegação entre as páginas, de forma que o usuário consiga navegar pela aplicação com boa fluidez.Requisitos e qualificaçõesRequisitos necessários:Experiência com framework JavaScript Angular; mínimo de 04 anosHTML5; CSS3; JavaScript VanillaJS(ES6); Jquery; - Wordpress; Experiência com Pré-processadores CSS ( SASS, SCSS, LESS ou Stylus); Familiaridade com algum \"task runner\" (Gulp, Grunt).Desejável:Experiência com Hubspot (Desenvolvimento de módulos, componentes e temas); Google Analytics; Google Tag Manager; Goog…",
-      "score": 45,
-      "skills_match": [
-        "Angular",
-        "JavaScript",
-        "CSS",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Sass",
-        "jQuery"
-      ],
-      "experiencia_exigida": 4,
-      "data_coleta": "2026-09-14T20:32:49Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "c0ea4cf800d8a8ea5673dfaec94106b1eb7014a6",
       "titulo": "Desenvolvedor Front End - React",
       "empresa": "Gedanken",
@@ -7968,7 +6809,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-04T01:00:52Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -7988,7 +6829,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-04T01:00:58Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -8010,7 +6851,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-04T01:00:52Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -8053,7 +6894,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-19T09:00:56Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -8120,7 +6961,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-27T03:00:49Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -8140,7 +6981,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-26T19:01:00Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -8222,7 +7063,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:00:52Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -8881,7 +7722,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T23:00:51Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "cc797f2c17d05f5aed2900fe73495d9d838385f9",
@@ -8922,7 +7763,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-15T09:01:02Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -8992,7 +7833,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T05:00:51Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "c1b3f8dd288dd900851d4a490c25c1a5b9073cf6",
@@ -9090,7 +7931,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T13:01:43Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -9436,7 +8277,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-31T19:01:06Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -9639,7 +8480,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-10-31T17:01:49Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -9662,7 +8503,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-30T19:01:36Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -9986,29 +8827,6 @@
       "expirada": true
     },
     {
-      "id": "daa59bb0f874b2cfd0eabbed783cfa4a5c9c94f3",
-      "titulo": "Pessoa Desenvolvedora Fullstack \"IA\"",
-      "empresa": "Volkswagen do Brasil",
-      "url": "https://vwbrasil.gupy.io/job/eyJqb2JJZCI6MTI2NDMxMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "São Bernardo do Campo, São Paulo",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-09-30T14:39:39Z",
-      "descricao": "Chegou a oportunidade de impactar a indústria automobilística usando tecnologia. Se você é um(a) dev fullstack com experiência criar e manter aplicações com IA generativa, queremos conhecer você! Você terá a chance de trabalhar na indústria 4.0 de ponta a ponta: da integração com LLMs no backend até a interface usada pelas áreas de negócio junto das ferramentas de AI. Nosso time é multidisciplinar e você trabalhará junto com produto, dados e segurança da informação. Responsabilidades e atribuiçõesCriar e manter APIs e serviços de backend que integram modelos de linguagem (LLMs) com os sistemas corporativos.Implementar pipelines de RAG (Retrieval-Augmented Generation), incluindo ingestão, chunking, embeddings e busca vetorial.Criar agentes e fluxos de tool use / function calling que se conectam com APIs internas e bases de dados.Criar interfaces web que funcionem bem para interações com IA: streaming de respostas, feedback do usuário e tratamento de erros.Definir e aplicar práticas de avaliação de modelos (evals), observabilidade, controle de recursos e latência.Garantir segurança e conformidade: proteção de dados (LGPD), prevenção de prompt injection, controle de acesso e trilhas de auditoria.Desenvolver os testes necessários para cada caso.Documentar soluções e compartilhar conhecimento com o time.Requisitos e qualificaçõesExperiência com desenvolvimento de software com atuação comprovada.Domínio de Python e/ou TypeScript/Node.js no backend.Experiência com frameworks fronte…",
-      "score": 40,
-      "skills_match": [
-        "TypeScript",
-        "Node.js"
-      ],
-      "lacunas": [
-        "Python"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-30T15:01:27Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "e4b4cfb0c98faa3608695461283b6855cbb064ae",
       "titulo": "Desenvolvedor(A) Front-End - Vue.Js",
       "empresa": "Empresa confidencial",
@@ -10043,56 +8861,6 @@
       "expirada": true
     },
     {
-      "id": "35071070e7c96e3a04fa50179d1fc1183741a15f",
-      "titulo": "Desenvolvedor FullStack React/Node.js - Foco em Segurança (Vaga Híbrida)",
-      "empresa": "Deliver IT",
-      "url": "https://deliverit.gupy.io/job/eyJqb2JJZCI6MTI2Mjg5NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Porto Alegre, Rio Grande do Sul",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-09-29T14:28:06Z",
-      "descricao": "Você gosta de tecnologia, curte desafios complexos e tem aquele olhar atento para encontrar e resolver vulnerabilidades? Então essa oportunidade pode ser o próximo grande desafio da sua carreira! Estamos buscando um(a) Engenheiro(a) Sênior com forte experiência em React e Node.js e sólida atuação em segurança de aplicações, capaz de analisar código-fonte, identificar vulnerabilidades, compreender caminhos de ataque, desenvolver código, operar ferramentas de desenvolvimento e executar tarefas complexas de cibersegurança. Essa pessoa será responsável por conduzir a correção de vulnerabilidades de segurança em aplicações web front-end, desde a identificação e validação do problema até o encerramento comprovado da vulnerabilidade no código-fonte armazenado no Bitbucket. O profissional deverá analisar vulnerabilidades que afetam aplicações React e Node.js, determinar sua possibilidade de exploração e impacto para o negócio, implementar correções seguras, adicionar testes de regressão de segurança, validar as alterações por meio de scans no processo de CI/CD e fornecer evidências claras de que a vulnerabilidade foi corrigida e devidamente encerrada. A vaga exige interação com equipes internacionais, sendo necessário inglês avançado para comunicação diária.VAGA HÍBRIDA EM PORTO ALEGRE - RS (O profissional deverá comparecer ao escritório 1 vez ao mês) Responsabilidades e atribuiçõesNa sua rotina de trabalho, você vai se deparar com as seguintes atividades: Revisar e validar vulnerab…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "Node.js",
-        "Git"
-      ],
-      "lacunas": [
-        "CI/CD",
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-29T15:01:22Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "26acfe79db2ac65ee6a881766f92bbe130a8bed7",
-      "titulo": "Desenvolvedor(a) Full Stack Júnior (PHP/React)",
-      "empresa": "Carreiras SoftExpert",
-      "url": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI2MjgwOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-29T13:59:20Z",
-      "descricao": "A SoftExpert é a empresa líder de mercado em soluções de software para a gestão integrada da conformidade, inovação e transformação digital de processos. E uma grande empresa possui grandes números: são mais de 900 colaboradores, mais de 3 mil clientes e 3 milhões de usuários, em mais de 50 países ao redor do mundo! Completamos 30 anos e nosso sonho é atingir todos os países do globo com nossas soluções. Por isso o nosso lema é #WeAreExpertsAndGlobal.A Oportunidade Estamos em busca de uma pessoa Desenvolvedora Full Stack Júnior (PHP/React) para contribuir com o desenvolvimento, manutenção e evolução das nossas soluções. Essa posição terá um papel importante na construção de novas funcionalidades e melhoria dos sistemas, trabalhando em parceria com diferentes equipes e contribuindo para a qualidade e evolução contínua dos produtos. Responsabilidades e atribuições Desenvolver, manter e evoluir sistemas e funcionalidades utilizando PHP, React e SQL;Desenvolver e executar testes unitários, contribuindo para a qualidade das soluções;Investigar, identificar e corrigir problemas durante o desenvolvimento;Participar de code reviews e discussões técnicas, contribuindo com melhorias e otimização do código;Aplicar boas práticas de programação, segurança e qualidade no desenvolvimento;Utilizar Git e ferramentas de Inteligência Artificial como apoio às atividades de desenvolvimento;Colaborar com diferentes equipes na construção e evolução das soluções. Requisitos e qualificaçõesConhecime…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "SQL",
-        "Git"
-      ],
-      "lacunas": [
-        "PHP",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-29T15:01:25Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "f0f98cee2e12a10c5937d919cc6620d9ba0d583e",
       "titulo": "Desenvolvedor(a) Front-end React/React Native Junior/Pleno (Híbrido)",
       "empresa": "Sioux digital 1:1",
@@ -10112,34 +8880,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-26T17:01:23Z",
       "ultima_vista": "2026-10-01",
-      "expirada": true
-    },
-    {
-      "id": "e34650721d25817a961dad0fbb29d2bc1555a0af",
-      "titulo": "Desenvolvedor Fullstack .NET - Pleno",
-      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-      "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI2MDE0OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "São Paulo, São Paulo",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-09-25T21:23:29Z",
-      "descricao": "A FCamara está em busca de um Desenvolvedor Fullstack - Pleno, para atuar em parceria com o maior Banco de Investimentos da América Latina, especializado em capital de investimento, de risco, além de gerenciamento de patrimônio e ativos globais. Responsabilidades e atribuiçõesParticipar ativamente da concepção e estruturação de novos produtos em parceria direta com a área de negócios de Capital Markets.Desenvolver e sustentar a plataforma de pós-negociação de renda variável, criando soluções de integração robustas.Trabalhar em um ambiente colaborativo e democrático, com autonomia para propor ideias que impactem a evolução dos produtos.Desenvolver sistemas utilizando tecnologias de ponta, garantindo excelência técnica e alinhamento com a Clearing e o mercado de renda variável brasileiro.Contribuir para a transformação digital do maior banco de investimentos da América Latina através de soluções escaláveis.Requisitos e qualificações Requisitos e qualificações:Essenciais:Sólida experiência com a linguagem C# (.NET Core).Domínio em desenvolvimento front-end utilizando React.Experiência prática com o framework Next.js.Conhecimento em boas práticas de programação (Clean Code, SOLID).Formação superior completa em TI ou áreas correlatas.Conhecimento em banco de dados SQL.Experiência com mensageria (RabbitMQ).Vivência com cache distribuído (Redis).Experiência com Cloud (AWS).Vivência no setor de Mercado de Capitais ou Renda Variável.Soft Skills:Raciocínio lógico e capacidade analític…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "SQL",
-        "Clean Code"
-      ],
-      "lacunas": [
-        "Next.js",
-        "C#",
-        ".NET",
-        "Redis",
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-25T23:01:15Z",
-      "ultima_vista": "2026-09-30",
       "expirada": true
     },
     {
@@ -10164,33 +8904,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T18:59:49Z",
       "ultima_vista": "2026-10-21",
-      "expirada": true
-    },
-    {
-      "id": "506ee98619759642db5d10163d48a7374968890d",
-      "titulo": "Software Engineer FrontEnd (React)",
-      "empresa": "SoftDesign",
-      "url": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTI1Nzc3NTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-23T22:15:07Z",
-      "descricao": "O que buscamos? Buscamos uma Software Engineer FrontEnd (React) para trabalhar em nosso parceiro. Nossa área de Gestão de Outsourcing estará próxima a você, realizando reuniões 1:1 para garantir o alinhamento estratégico, absorção da nossa cultura e a evolução da sua carreira. Responsabilidades e atribuiçõesO que você irá fazer: Desenvolver aplicações web responsivas e de alta performance utilizando Angular4+ e ReactJS;Colaborar com equipes multidisciplinares para definir, projetar e implementar novas funcionalidades;Realizar a manutenção e otimização de sistemas existentes, garantindo a melhor experiência para o usuário;Participar ativamente de revisões de código e promover boas práticas de desenvolvimento;Contribuir para a documentação técnica dos projetos e processos;Auxiliar na identificação e resolução de problemas técnicos, propondo soluções eficazes. Requisitos e qualificaçõesO que você precisa ter: Experiência sólida em desenvolvimento FrontEnd com Angular4+ e ReactJS;Conhecimento em HTML, CSS e JavaScript;Familiaridade com ferramentas de controle de versão, como Git;Capacidade de trabalhar em equipe, com boa comunicação e colaboração;Proatividade e interesse em aprender novas tecnologias e metodologias. Experiências desejáveis: Vivência em metodologias ágeis de desenvolvimento, como Scrum ou Kanban.Conhecimento em testes automatizados e práticas de integração contínua.Experiência com design responsivo e acessibilidade em aplicações web. Formação e engajamento desejá…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:48Z",
-      "ultima_vista": "2026-09-30",
       "expirada": true
     },
     {
@@ -10238,32 +8951,6 @@
       "expirada": true
     },
     {
-      "id": "2f47780af40b06f3a996948b615ad8066f9f479f",
-      "titulo": "Pessoa desenvolvedora Desenvolvedor .NET / React - Pleno",
-      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-      "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI1NjE2OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "São Paulo, São Paulo",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-09-22T20:15:34Z",
-      "descricao": "A FCamara está em busca de uma Pessoa Desenvolvedora .NET - Pleno, para atuar em parceria com o maior Banco de Investimentos da América Latina, especializado em capital de investimento, de risco, além de gerenciamento de patrimônio e ativos globais. Responsabilidades e atribuiçõesModelar arquiteturas de software em nuvem;Ter conhecimento das tecnologias utilizadas pela equipe;Ter capacidade de medir esforços e definir prazos de implementação;Saber lidar com pressão de prazos;Solucionar problemas que surgem durante os projetos;Habilidade de gerenciar conflitos e expectativas;Proatividade.Requisitos e qualificações Hard Skills:Conhecimentos em Cloud (AWS)Conhecimentos em Mensageria (Fila e tópico)Orientação a objetoInjeção de dependência .NETReact e TypeScriptDesign PatternsBanco de dados relacional (PostgreSQL e SQL Server)Micro serviços RabbitMQCapacidade de escrever código robusto, testável e validado;Conhecimento em aplicações que precisem responder em alta disponibilidade e alta performance.Soft Skills:Boa comunicação Raciocínio lógico e capacidade analítica;Autonomia, resolução de problemas. Espírito de equipe e capacidade de resolução de conflitos;Criatividade e Proatividade para imaginar diferentes cenários de uso das aplicações;Organização e Protagonismo. Atua de forma efetiva para cumprir prazos.",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "Microsserviços"
-      ],
-      "lacunas": [
-        ".NET",
-        "PostgreSQL",
-        "SQL Server",
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T21:01:09Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "a268dadcb1d526ea41e36ca4020350ee3f7feee2",
       "titulo": "Desenvolvedor(A) Full Stack JÚNIOR",
       "empresa": "B2FINANCE BPO E TECNOLOGIA LTDA.",
@@ -10291,7 +8978,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T21:01:30Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -10312,58 +8999,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T17:00:57Z",
       "ultima_vista": "2026-10-20",
-      "expirada": true
-    },
-    {
-      "id": "b3f1bb9fa0936383033a193a9cd7a2067430fd07",
-      "titulo": "Software Engineer FullStack (.NET CORE/React)",
-      "empresa": "SoftDesign",
-      "url": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTI0Nzg3NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-15T13:53:12Z",
-      "descricao": "O que buscamos?Buscamos Software Fullstack Engineer .NET Core/React, que goste de trabalhar em ambiente de cooperação e tecnologia de ponta.Esta oportunidade é para um projeto internacional, de longa duração e o inglês avançado ou fluente é essencial.Responsabilidades e atribuiçõesO que você irá fazer:Desenvolver, evoluir e manter aplicações utilizando .NET Core, seguindo boas práticas de desenvolvimento e arquitetura;Implementar e manter APIs REST, garantindo performance, segurança e qualidade das integrações;Desenvolver aplicações em React;Desenvolver funcionalidades e melhorias alinhadas às necessidades do produto e às histórias de usuário da Sprint;Participar da análise técnica, refinamento e estimativa de demandas junto ao time;Utilizar Git para versionamento de código seguindo os padrões e processos definidos pela equipe;Documentar APIs e serviços utilizando Swagger;Realizar modelagem, consultas e manutenção de dados em SQL Server ou PostgreSQL;Colaborar com Product Owner, Designer e demais integrantes do time na construção de soluções aderentes aos requisitos de negócio;Participar ativamente das cerimônias ágeis (planning, refinamento, review e retrospectiva);Realizar code reviews e contribuir para disseminação de boas práticas entre os membros da equipe;Identificar oportunidades de melhoria técnica, refatoração e redução de débito técnico;Desenvolver e manter testes automatizados, contribuindo para a qualidade e estabilidade do produto;Trabalhar com integrações em se…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "APIs REST",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        ".NET",
-        "PostgreSQL",
-        "SQL Server",
-        "Testes automatizados",
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-15T14:50:16Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "8414ee68ef07b3ba372e107ed2514cb34dfb33c7",
-      "titulo": "Desenvolvedor FullStack Java",
-      "empresa": "Techne",
-      "url": "https://techne.gupy.io/job/eyJqb2JJZCI6MTI0NDk4NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-14T13:55:54Z",
-      "descricao": "Transforme a Gestão Educacional com a Techne!O Lyceum é o Sistema de Gestão Educacional líder no mercado brasileiro.\"Somos apaixonados pela inovação e promovemos a conexão entre os times para que juntos possamos trabalhar com maior sinergia. Nosso compromisso é gerar valor aos nossos clientes e criar experiências, para que as pessoas possam tornar as rotinas mais simples e fluidas com a utilização das nossas soluções e serviços.\"Confirme sua participação no processo se inscrevendo no link a baixo.Responsabilidades e atribuiçõesDesenvolver e manter funcionalidades utilizando Java, Spring e AngularAtuar na evolução, sustentação e modernização do ERP LyceumDesenvolver e consumir APIs RESTAnalisar e implementar regras de negócioCorrigir incidentes e realizar manutenções evolutivas e corretivasEscrever testes automatizados e apoiar estratégias de qualidadeParticipar de refinamentos técnicos e funcionaisContribuir com estimativas de desenvolvimentoRealizar revisões de código e compartilhar boas práticasParticipar de entregas incrementais em ambiente ágilApoiar iniciativas de redução de dívida técnicaContribuir para melhorias de arquitetura, performance e estabilidadeUtilizar ferramentas de IA generativa para apoio ao desenvolvimento, documentação e entendimento de sistemas legadosRequisitos e qualificaçõesEsperamos que você tenhaFormação superior em Ciências da Computação, Engenharia da Computação/de Software, Análise e Desenvolvimento de Sistemas, SistemasExperiência com desenvol…",
-      "score": 40,
-      "skills_match": [
-        "Java"
-      ],
-      "lacunas": [
-        "Spring",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
       "expirada": true
     },
     {
@@ -10388,128 +9023,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:57Z",
       "ultima_vista": "2026-10-20",
-      "expirada": true
-    },
-    {
-      "id": "b21aecf26cd302b592714615a4f3752fde134700",
-      "titulo": "PDI SW - Líder Técnico III (.Net / Angular)",
-      "empresa": "Inatel",
-      "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTIzNzk2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-02T11:20:12Z",
-      "descricao": "O Inatel está recrutando Especialista para atuar na liderança técnica de projetos de software, no Inatel Competence Center - ICC.Responsabilidades e atribuiçõesLiderar tecnicamente times e projetos de desenvolvimento de software;Propor soluções que atendam ao negócio e sejam performáticas e flexíveis, considerando requisitos de escalabilidade, confiabilidade e desempenho das soluções integradas;Elaborar documentação técnica do projeto, operacionais e de apoio à gerência;Definir e documentar arquitetura lógica e executável de sistemas;Realizar a especificação funcional de projetos;Prover solução e suporte para o desenvolvimento de funcionalidades de soluções web;Desenvolver aplicações de alto nível;Prover suporte ao time de QA; Revisar código desenvolvido conforme boas práticas da tecnologia;Projetar software para integração e entrega contínua;Prover capacitação, orientação e suporte técnico aos desenvolvedores;Realizar o planejamento e o monitoramento das atividades técnicas dos projetos.Requisitos e qualificaçõesEnsino superior completo em cursos da área de tecnologia como Engenharia, Sistemas de Informação ou Ciência da Computação;Experiência em:Desenvolvimento de soluções com C#, .Net Core e Angular,Cultura DevOps,Metodologias de desenvolvimento ágeis;Domínio em:Desenvolvimento e design de arquitetura de soluções web,Banco de dados não relacional/relacional,Webservices, APIs, Design patterns,Modelagem de projetos,Containerização de aplicação (Docker/Kubernetes),Ferramenta…",
-      "score": 40,
-      "skills_match": [
-        "Angular",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "Docker",
-        "Kubernetes"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-15T11:11:25Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "349c8fe37c7f81b164862fc2c08abb636a26ba7b",
-      "titulo": "Desenvolvedor(a) Full Stack Pleno (PHP/React)",
-      "empresa": "Carreiras SoftExpert",
-      "url": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTIyNzAzNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-24T20:59:17Z",
-      "descricao": "A SoftExpert é a empresa líder de mercado em soluções de software para a gestão integrada da conformidade, inovação e transformação digital de processos. E uma grande empresa possui grandes números: são mais de 900 colaboradores, mais de 3 mil clientes e 3 milhões de usuários, em mais de 50 países ao redor do mundo! Completamos 30 anos e nosso sonho é atingir todos os países do globo com nossas soluções. Por isso o nosso lema é #WeAreExpertsAndGlobalA Oportunidade Estamos em busca de um(a) Desenvolvedor(a) Full Stack Pleno (PHP/React) para integrar nosso time de Tecnologia, atuando no desenvolvimento e evolução de soluções relacionadas à gestão de documentos. Essa posição terá um papel importante na construção e aprimoramento de funcionalidades, contribuindo para a evolução da plataforma e para a criação de soluções de qualidade e impacto para o negócio Responsabilidades e atribuiçõesDesenvolver e manter funcionalidades em PHP, atuando tanto em arquitetura legada quanto em componentes modernos.Implementar e evoluir soluções utilizando React para interfaces web.Analisar, desenvolver e otimizar consultas SQL para bancos de dados relacionais.Trabalhar na evolução de funcionalidades existentes, garantindo compatibilidade e estabilidade da plataforma.Participar de code reviews, refinamentos técnicos e discussões de arquitetura.Investigar problemas em uma base de código extensa e identificar oportunidades de melhoria.Colaborar com equipes multidisciplinares durante todo o ciclo de…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "SQL"
-      ],
-      "lacunas": [
-        "PHP"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:48Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "98dc521cce67b41d0b6401796badce9bd9878135",
-      "titulo": "Desenvolvedor(a) Full Stack Pleno (JavaScript/PHP/React)",
-      "empresa": "Carreiras SoftExpert",
-      "url": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTIwODA3MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-13T21:12:28Z",
-      "descricao": "A SoftExpert é a empresa líder de mercado em soluções de software para a gestão integrada da conformidade, inovação e transformação digital de processos. E uma grande empresa possui grandes números: são mais de 900 colaboradores, mais de 3 mil clientes e 3 milhões de usuários, em mais de 50 países ao redor do mundo! Completamos 30 anos e nosso sonho é atingir todos os países do globo com nossas soluções.Por isso o nosso lema é #WeAreExpertsAndGlobalA Oportunidade Estamos em busca de um(a) Desenvolvedor(a) Full Stack Pleno para integrar o time de desenvolvimento da SoftExpert. Nesta posição, você atuará no desenvolvimento e evolução de soluções, utilizando tecnologias como PHP, JavaScript e React, além de contribuir com melhorias, novas ideias e iniciativas relacionadas à Inteligência Artificial. Responsabilidades e atribuições Desenvolver e evoluir aplicações Full Stack utilizando PHP, JavaScript e React. Implementar novas funcionalidades e realizar manutenção nas soluções existentes. Escrever e manter testes no código, incluindo testes unitários. Participar de code reviews e contribuir para a qualidade das entregas. Participar das cerimônias ágeis, como daily, planning e retrospectivas. Identificar oportunidades de melhoria e propor novas soluções técnicas. Contribuir com a exploração e implementação de soluções envolvendo Inteligência Artificial e MCP. Colaborar com o time no desenvolvimento de soluções e compartilhamento de conhecimento.Requisitos e qualificações Conhecim…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "PHP",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:48Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "61e0ddb389cd8a9651245f581f1845238010acf7",
-      "titulo": "Desenvolvedor(a) Backend ou Frontend (Vaga afirmativa para Pessoa com Deficiência - PCD)",
-      "empresa": "Clicksign",
-      "url": "https://clicksign.gupy.io/job/eyJqb2JJZCI6MTE0MTU0NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-06-02T14:14:10Z",
-      "descricao": "Sobre a ClicksignSomos uma empresa brasileira líder em assinaturas eletrônicas. Em essência, facilitamos relações entre pessoas e empresas no ambiente digital. Por trás da nossa tecnologia de ponta e foco em segurança, temos a missão de fazer o mundo crescer, tornando as relações digitais cada vez mais inteligentes.Como trabalhamos:Nossa essência é o Trust. Trabalhamos com foco, ritmo, comunicação clara e dados para nos apoiar. Trabalhamos com capricho; colocamos cuidado e qualidade em tudo que fazemos. Empatia e respeito são pilares da nossa equipe.Descrição da vagaEstamos com vagas exclusivas para PCD (Pessoa com Deficiência) como Desenvolvedor(a) Backend Ruby on Rails ou Frontend, que será responsável por garantir que nossos clientes tenham uma experiência de usuário fluida, intuitiva e agradável. Essa posição faz parte do Time de Engenharia, que tem como missão prover as melhores soluções tecnológicas para nosso produto e na gestão interna da Clicksign. Se você curte atuar de forma colaborativa e remota, com protagonismo técnico e alinhamento estratégico, essa é sua chance.Responsabilidades e atribuiçõesNo front: Desenvolver e manter aplicações web usando Vue.js, Nuxt.js ;e TypeScript;Colaborar com designers e desenvolvedores back-end para criar interfaces de usuário dinâmicas e responsivas;Escrever código limpo, escalável e bem documentado;Garantir a compatibilidade entre diferentes navegadores e dispositivos;No back: Evoluir o produto principal da Clicksign, integrando…",
-      "score": 40,
-      "skills_match": [
-        "TypeScript"
-      ],
-      "lacunas": [
-        "Vue.js",
-        "Nuxt",
-        "Ruby"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:44Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "b82f186005373158c00f9e544fe5a6658db763fd",
-      "titulo": "Desenvolvedor Full Stack (Phyton & React)",
-      "empresa": "PipeImob",
-      "url": "https://pipeimob.gupy.io/job/eyJqb2JJZCI6MTA5MzkyMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "São Paulo, São Paulo",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-03-04T19:11:23Z",
-      "descricao": "Estamos em busca de um Desenvolvedor Full Stack que tenha forte domínio em arquitetura de banco de dados e experiência no desenvolvimento de aplicações modernas utilizando React no frontend e Python no backend.Procuramos alguém que vá além da implementação básica de código: um profissional capaz de pensar a estrutura dos dados, projetar sistemas escaláveis e utilizar ferramentas de IA para aumentar a produtividade no desenvolvimento.Aqui, processos existem, mas não são engessados: eles evoluem conforme a empresa cresce. Valorizamos pessoas que se adaptam bem a mudanças, aprendem rápido e têm disposição para construir, testar, errar e melhorar continuamente.Responsabilidades e atribuiçõesNosso Desenvolvedor Full Stack será responsável por projetar e evoluir a arquitetura de bancos de dados da plataforma, garantindo organização, escalabilidade e alta performance no armazenamento e processamento de dados. Atuará no desenvolvimento de aplicações modernas, trabalhando tanto no frontend com React quanto no backend com Python, contribuindo para a construção e evolução contínua das funcionalidades do produto.Também será responsável por modelar, implementar e manter bancos de dados PostgreSQL e MongoDB, assegurando consistência, eficiência e boas práticas na estrutura dos dados. No dia a dia, desenvolverá e manterá APIs robustas e escaláveis, apoiando a integração entre diferentes serviços e garantindo a estabilidade da aplicação.Além disso, participará ativamente da evolução da arqu…",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [
-        "Python",
-        "PostgreSQL",
-        "MongoDB"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:48Z",
-      "ultima_vista": "2026-09-30",
       "expirada": true
     },
     {
@@ -10595,7 +9108,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-09T15:01:45Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -10681,7 +9194,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-26T13:02:05Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -10723,28 +9236,6 @@
       "expirada": true
     },
     {
-      "id": "73c92893fc9a7b3b1a91783ca03b46995bca22fa",
-      "titulo": "Pessoa Desenvolvedora Fullstack IA II (Franquias)",
-      "empresa": "Grupo Boticário",
-      "url": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI2Mjc2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-29T13:30:13Z",
-      "descricao": "O Grupo Boticário é líder de Beleza no Brasil. Unimos tecnologia, varejo, logística e soluções digitais (com A Mooz) para transformar dados em desejo e conectar toda a nossa cadeia de valor. Somos uma rede de talentos que impulsiona resultados exponenciais com responsabilidade, cuidado e espírito de colaboração.Acreditamos que a beleza pode e deve inspirar mudanças.Construa o futuro da beleza com a gente. Vamos juntos?Responsabilidades e atribuições Como Pessoa Desenvolvedora Fullstack IA II, você atuará no ecossistema de Backoffice de Franquias, sendo ponto focal no desenvolvimento e evolução de soluções tecnológicas da nossa plataforma de Gestão Integrada (GI). Nosso objetivo é simplificar a alta complexidade que franqueados enfrentam na análise e tomada de decisões baseadas em dados (como metas PEF, programa IAF, vendas diretas e estoque), aumentando o engajamento diário da plataforma para impulsionar o faturamento e GMV dos franqueados: Desenvolvimento Backend: Atuação principal e forte com scripts e soluções em Node.js para sustentar o ecossistema e fornecer integrações necessárias; Integração com Inteligência Artificial: Dedicação de aproximadamente 30% do tempo ao desenvolvimento em Python voltado à nossa plataforma de Inteligência Artificial (GenAI); Engenharia Orientada a IA (SDD): Aplicação de metodologias como Spec-Driven Development (SDD) e uso de ferramentas assistidas por IA (como Cursor e Cloud Code), garantindo eficiência, baixo custo operacional e código lim…",
-      "score": 35,
-      "skills_match": [
-        "Node.js"
-      ],
-      "lacunas": [
-        "Python"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-30T13:01:19Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "77e7e6d5cf5b419f362e474ce2c25a2495e05dbc",
       "titulo": "Operador de Maquinas Terraplanagem",
       "empresa": "Comdarpe",
@@ -10760,64 +9251,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:36Z",
       "ultima_vista": "2026-10-06",
-      "expirada": true
-    },
-    {
-      "id": "43487719b6458ed40a8260f21c59951986f71e7d",
-      "titulo": "PDI SW - Líder Técnico III (React / NodeJS)",
-      "empresa": "Inatel",
-      "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTIyNjI1MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-24T13:36:55Z",
-      "descricao": "O Inatel está recrutando Especialista para atuar com liderança técnica de software no PDI SW.Responsabilidades e atribuições Liderar tecnicamente projetos de desenvolvimento de software, propondo soluções que atendam ao negócio e sejam performáticas e flexíveis, considerando requisitos de escalabilidade, confiabilidade e desempenho das soluções integradas;Desenvolver aplicações de alto nível, resolver problemas técnicos complexos e fornecer suporte técnico à equipe;Realizar a especificação funcional de projetos, definindo e documentando arquitetura lógica e executável de sistemas;Projetar software para integração e entrega contínua;Prover solução e suporte para o desenvolvimento de funcionalidades de aplicações móveis, web e servidora;Realizar o planejamento e o monitoramento das atividades técnicas dos projetos;Prover capacitação, orientação e suporte técnico ao time;Revisar código desenvolvido conforme boas práticas da tecnologia;Garantir a qualidade e integridade dos artefatos técnicos desenvolvidos, desenvolvendo e mantendo padrões de codificação e documentação técnica, promovendo a adoção de novas tecnologias e metodologias. Requisitos e qualificaçõesEnsino superior completo em cursos da área de tecnologia como Engenharia, Sistemas de Informação ou Ciência da Computação;Experiência em práticas de DevOps, incluindo Docker, Kubernetes, CI/CD e monitoramento;Proficiência em desenvolvimento de soluções web utilizando frameworks como React e Node.js, aplicações móveis utiliz…",
-      "score": 35,
-      "skills_match": [
-        "React",
-        "Node.js"
-      ],
-      "lacunas": [
-        "Docker",
-        "Kubernetes",
-        "CI/CD"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:48Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "b86a34e59f3902bef9cbd17872ff68ae92d49bde",
-      "titulo": "Desenvolvedor(a) Fullstack Pleno (PHP e VueJS)",
-      "empresa": "Amais Educação",
-      "url": "https://amaiseducacao.gupy.io/job/eyJqb2JJZCI6MTIyMjEyOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-08-21T20:46:21Z",
-      "descricao": "Estamos contratando! Se você é um desenvolvedor que já tem experiência com desenvolvimento com PHP e VueJS, queremos te conhecer.Responsabilidades e atribuiçõesDesenvolver e manter aplicações web em PHP seguindo boas práticas;Trabalhar em equipe para implementar novas funcionalidades e melhorias;Escrever código limpo e bem estruturado, garantindo a qualidade do software;Consumir e desenvolver API’s REST;Participar de code reviews e aprender com outros profissionais;Manter documentações atualizadas.Requisitos e qualificaçõesMínimo de 2 anos de experiência com desenvolvimento em PHP;Conhecimento em HTML, CSS, JavaScript e VueJS 3;Experiência com banco de dados MySQL;Familiaridade com versionamento de código (Git);Noções básicas de arquitetura e boas práticas de desenvolvimento;Vontade de aprender e se desenvolver profissionalmente;Será um diferencial ter experiência com frameworks PHP, especialmente Slim Framework;Será um diferencial ter noções de testes unitários e TDD;Será um diferencial Interesse em Cloud (AWS, Azure, GCP) e DevOps e CI/CD.Informações adicionaisMais do que benefícios, um cuidado completo com você e sua jornada!O que você encontra por aqui:• Vale Transporte• Vale Alimentação ou Refeição (Alelo)• Plano de Saúde • Seguro de vida• Auster (Saúde e Bem-Estar)• TotalPass (Plano de Academias)Acreditamos na força da diversidade e no poder da educação para transformar realidades. Por isso, incentivamos a candidatura de pessoas de todos os perfis — com respeito, inclu…",
-      "score": 35,
-      "skills_match": [
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "MySQL",
-        "Git"
-      ],
-      "lacunas": [
-        "Vue.js",
-        "PHP",
-        "AWS",
-        "Azure",
-        "Google Cloud",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": 2,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
       "expirada": true
     },
     {
@@ -10843,7 +9276,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-29T18:38:10Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -10863,7 +9296,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-04T01:00:43Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -10885,7 +9318,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-28T18:04:31Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -10912,7 +9345,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-11T15:01:12Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -10976,7 +9409,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-26T17:00:54Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -11055,7 +9488,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-09T13:01:21Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -11295,7 +9728,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-22T17:43:57Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -11675,7 +10108,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T07:00:56Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "d5a4b1e0d17d7b2081878c78ef15e2c4babcb2ce",
@@ -11717,7 +10150,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T07:00:50Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "d61708b05f945a23666f45b7fb95928ab9c8dc49",
@@ -11737,7 +10170,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-19T22:51:47Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "326232ebd75da4a1a8e12487aeca69129b3afdaf",
@@ -11756,7 +10189,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T17:37:14Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -11903,7 +10336,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T17:49:53Z",
       "ultima_vista": "2026-11-15",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "ce4e105a4524c663e8e082d1d2d32308f59766d5",
@@ -11930,7 +10363,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T17:49:42Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -12334,7 +10767,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-01T13:01:38Z",
-      "ultima_vista": "2026-11-29",
+      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -13198,29 +11631,6 @@
       "expirada": true
     },
     {
-      "id": "54c58f22fdcc1498409ed6df3197a42ca688e655",
-      "titulo": "DESENVOLVIDOR FULLSTACK REACT | São Paulo - SP",
-      "empresa": "Teltex Tecnologia",
-      "url": "https://teltex.gupy.io/job/eyJqb2JJZCI6MTI2MDQwNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "São Paulo, São Paulo",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-09-29T14:28:56Z",
-      "descricao": "Estamos à procura de um profissional de Desenvolvimento Web para desenvolver aplicações web, integrar back-end e front-end, criar protótipos, realizar testes, desenvolver soluções escaláveis, monitorar ferramentas de segurança e manter contato com os clientes.Se você tem experiência comprovada em desenvolvimento web, conhecimento em JavaScript, HTML, CSS e frameworks front-end, experiência em back-end, conhecimento em arquitetura de aplicações web, experiência em bancos de dados, ferramentas de automação, habilidades de comunicação e colaboração, capacidade de trabalhar em projetos complexos e proatividade para lidar com problemas, junte-se à nossa equipe!﻿Estamos entusiasmados em lhe apresentar uma oportunidade única de fazer parte de uma empresa de tecnologia inovadora e em constante crescimento. Aqui, na nossa empresa, estamos em busca de profissionais apaixonados por tecnologia e que desejam fazer a diferença no mundo de integradores de tecnologia.Nossa empresa tem uma visão clara e ousada de transformar a maneira como as pessoas vivem, trabalham e se conectam. Estamos comprometidos em instalar soluções tecnológicas de ponta que impactam positivamente a vida das pessoas e impulsionam o progresso em diversas áreas.Ao se juntar a nós, você fará parte de uma equipe talentosa e especialista, composta por mentes brilhantes e criativas. Nossa cultura é pautada na colaboração, no respeito mútuo e na busca incessante pela excelência. Acreditamos que, juntos, podemos enfrentar de…",
-      "score": 30,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-29T15:01:25Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "16dd4c3b3818747029dc38fc51a366d76e024be2",
       "titulo": "IT Engineer Spec IV (Java)",
       "empresa": "Banco Santander",
@@ -13303,121 +11713,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-02T23:01:25Z",
       "ultima_vista": "2026-11-03",
-      "expirada": true
-    },
-    {
-      "id": "b4fa2242facbaaf30cc0dbef5da266d473b3c367",
-      "titulo": "Desenvolvedor Fullstack .NET / BackEnd - Pleno",
-      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-      "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI0OTE0NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-15T20:35:06Z",
-      "descricao": "A FCamara está em busca de um Desenvolvedor Fullstack | IT Capital Markets - Pleno, para atuar em parceria com o maior Banco de Investimentos da América Latina, especializado em capital de investimento, de risco, além de gerenciamento de patrimônio e ativos globais.Responsabilidades e atribuiçõesParticipar ativamente da concepção e estruturação de novos produtos em parceria direta com a área de negócios de Capital Markets.Desenvolver e sustentar a plataforma de pós-negociação de renda variável, criando soluções de integração robustas.Trabalhar em um ambiente colaborativo e democrático, com autonomia para propor ideias que impactem a evolução dos produtos.Desenvolver sistemas utilizando tecnologias de ponta, garantindo excelência técnica e alinhamento com a Clearing e o mercado de renda variável brasileiro.Contribuir para a transformação digital do maior banco de investimentos da América Latina através de soluções escaláveis.Requisitos e qualificaçõesBackend* Experiência sólida com: • C# • .NET 6+ (.NET 8 será considerado diferencial) • ASP.NET Core • Entity Framework • APIs REST • Arquitetura em camadas • Clean Architecture • SOLID • Design PatternsMensageria e Arquitetura Orientada a Eventos* Experiência prática com: • RabbitMQ • AWS SNS • AWS SQS • Arquitetura orientada a eventos • Processamento assíncrono • Integração entre sistemas através de filas e eventos • Tratamento de falhas, retry e dead-letter queues (DLQ)Banco de Dados* Experiência com bancos relacionais: • SQL…",
-      "score": 25,
-      "skills_match": [
-        "APIs REST",
-        "SQL",
-        "Clean Code"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-15T23:29:52Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "9a01dd85639765c8e0191955557aaabc0e30f85e",
-      "titulo": "Pessoa Desenvolvedora Fullstack | Inteligência Artificial (Home Office)",
-      "empresa": "Somos BHS 💚",
-      "url": "https://bhs.gupy.io/job/eyJqb2JJZCI6MTI0NDIxNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-09T12:25:25Z",
-      "descricao": "Nós somos a BHS!Com mais de 30 anos de experiência no mercado, proporcionamos soluções modernas de TI. 🚀Somos reconhecidos como a MELHOR empresa para se trabalhar em MG e TI do BRASIL pelo GPTW - Great Place to Work, e estamos classificados como a 4ª melhor empresa para se trabalhar na categoria LATAM.✨ O que a gente espera de você? A sua missão será atuar no desenvolvimento e evolução de soluções modernas no ecossistema .NET e nuvem Microsoft Azure, trabalhando em parceria direta com o Tech Lead. Você será um impulsionador prático da adoção de ferramentas avançadas de IA (como Claude Code, Antigravity e assistentes modernos) no fluxo diário de desenvolvimento, combinando velocidade de entrega, qualidade técnica e boas práticas de engenharia.Responsabilidades e atribuições💪 Suas atividades serão: · Atuação principal em Software Engineer (.NET, Azure & AI-Assisted Dev) · Desenvolver, testar e manter aplicações modernas utilizando C# e a plataforma .NET preferencialmente;· Implementar componentes e integrações na nuvem Microsoft Azure seguindo as diretrizes e padrões definidos pela liderança técnica;· Escrever testes automatizados (unitários e de integração) garantindo a confiabilidade do código produzido;· Participar ativamente de cerimônias ágeis, code reviews e refinamentos técnicos de tarefas. Requisitos e qualificações📋 Buscamos uma pessoa que possua experiências com: · Graduação completa ou em andamento em Ciência da Computação, Análise e Desenvolvimento ou áreas afins;…",
-      "score": 25,
-      "skills_match": [
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "Azure",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-21T21:01:18Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "f26041cd093f2906a6d1caf2a01172eb3a797102",
-      "titulo": "Pessoa Desenvolvedora Fullstack (Home Office)",
-      "empresa": "Somos BHS 💚",
-      "url": "https://bhs.gupy.io/job/eyJqb2JJZCI6MTI0MjI1NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-09T11:05:48Z",
-      "descricao": "Nós somos a BHS!Com mais de 30 anos de experiência no mercado, proporcionamos soluções modernas de TI. 🚀Somos reconhecidos como a MELHOR empresa para se trabalhar em MG e TI do BRASIL pelo GPTW - Great Place to Work, e estamos classificados como a 4ª melhor empresa para se trabalhar na categoria LATAM.✨ O que a gente espera de você? A sua missão será atuar no desenvolvimento e evolução de soluções modernas no ecossistema .NET e nuvem Microsoft Azure, trabalhando em parceria direta com o Tech Lead. Você será um impulsionador prático da adoção de ferramentas avançadas de IA (como Claude Code, Antigravity e assistentes modernos) no fluxo diário de desenvolvimento, combinando velocidade de entrega, qualidade técnica e boas práticas de engenharia.Responsabilidades e atribuições💪 Suas atividades serão: · Atuação principal em Software Engineer (.NET, Azure & AI-Assisted Dev) · Desenvolver, testar e manter aplicações modernas utilizando C# e a plataforma .NET preferencialmente;· Utilizar ativamente ferramentas modernas de apoio por IA (Claude Code, Antigravity, Copilot) para acelerar a codificação, refatoração, geração de testes e resolução de bugs;· Implementar componentes e integrações na nuvem Microsoft Azure seguindo as diretrizes e padrões definidos pela liderança técnica;· Escrever testes automatizados (unitários e de integração) garantindo a confiabilidade do código produzido;· Apoiar os colegas de time no aprendizado e uso eficiente das ferramentas de IA no dia a dia, promov…",
-      "score": 25,
-      "skills_match": [],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "Azure",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-21T15:01:34Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "621d5c548c5a4e41267685839779cd8067fe9fa1",
-      "titulo": "Desenvolvedor Web Fullstack Pleno",
-      "empresa": "Shift",
-      "url": "https://shift.gupy.io/job/eyJqb2JJZCI6MTIyNDMxMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Remoto",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-01T12:28:07Z",
-      "descricao": "Temos um jeito muito especial de trabalhar e fazemos muito mais do que desenvolver e comercializar sistemas, nossa rotina é movida por uma cultura de gestão do conhecimento, desenvolvimento de pessoas e um ambiente de trabalho que cultiva as relações de respeito, diversidade e a essência dos nossos valores:Somos protagonistasSentimos orgulho em pertencerTrabalhamos em rede e com paixãoValorizamos o passado, vivemos o presente e construímos o futuroAgimos com responsabilidadeConfira alguns desafios da vaga:Atuar em time ágil para desenvolver requisitos para aplicações web, escrevendo código e testes unitários seguindo as boas práticas de programação e padrões de projeto;Participar da elaboração de soluções técnicas, interagindo com as áreas de produtos e qualidade.Responsabilidades e atribuições ProdutoDesenvolver, manter e evoluir funcionalidades dos produtos Shift utilizando ferramentas homologadas, observando padrões de codificação, arquitetura, qualidade e regras de negócio;Analisar requisitos funcionais e não funcionais, propondo soluções técnicas aderentes aos padrões arquiteturais, de qualidade e de negócio da Shift;Projetar, documentar, implementar e evoluir APIs REST seguindo os padrões de arquitetura, segurança, versionamento e documentação definidos pela Shift;Elaborar artefatos técnicos de engenharia de software (DER, Diagramas de Classes, UML e demais modelos necessários) que suportem o desenvolvimento das soluções;Estimar o esforço técnico das demandas e apoiar…",
-      "score": 25,
-      "skills_match": [
-        "APIs REST",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "028387ea07e0799bed2b034df855efa489b640ea",
-      "titulo": "Desenvolvedor Fullstack Jr",
-      "empresa": "Vagas MRM Brasil",
-      "url": "https://mrm.gupy.io/job/eyJqb2JJZCI6MTIxNDY1NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "São Paulo, São Paulo",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-08-24T12:48:19Z",
-      "descricao": "Buscamos uma pessoa para atuar como Desenvolvedora Fullstack Jr. na MRM Brasil, uma agência full-service, com maior foco em digital, do McCann Worldgroup, unidade do Grupo Interpublic (IPG). Uma agência que acredita no poder das intersecções entre estratégia, criatividade e tecnologia, suportado por dados, para criar experiências totalmente humanas. Atuamos a partir do modelo híbrido de agência e consultoria de transformação digital, ajudando a fortalecer o relacionamento entre negócios e pessoas, ajudando marcas a encontrarem seu propósito, aprofundar suas relações e criar experiências que gerem crescimento.A MRM Brasil valoriza a criatividade e inovação, algo que é potencializado em um ambiente diverso e inclusivo, por isso damos prioridade na contratação de grupos minoritários, como pessoas com mais de 45 anos, pretas, pardas, indígenas, pessoas da comunidade LGBTQIAP+ e PCDs.Venha fazer parte de um time Better Together onde sua individualidade é respeitada e valorizada em todos os sentidos!Responsabilidades e atribuiçõesMais do que experiência profissional, procuramos alguém com curiosidade, iniciativa, entusiasmo por tecnologia e muita vontade de aprender. Esta pode, inclusive, ser sua primeira experiência profissional na área.No dia a dia, você irá:Participar do desenvolvimento de aplicações web, atuando tanto no front-end quanto no back-end;Implementar novas funcionalidades e contribuir para a evolução das soluções existentes;Investigar problemas, testar hipóteses e b…",
-      "score": 25,
-      "skills_match": [],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
       "expirada": true
     },
     {
@@ -13504,50 +11799,6 @@
       "expirada": true
     },
     {
-      "id": "a2ae78f774f74e01ffe64263523d026c97b4252e",
-      "titulo": "Desenvolvedor(a) de Sistemas | FULLSTACK",
-      "empresa": "Brisanet",
-      "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI1NDUwMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Juazeiro do Norte, Ceará",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-09-24T13:26:52Z",
-      "descricao": "Estamos à procura de um(a) Desenvolvedor(a) de Sistemas para desenvolver, implantar e realizar manutenção de sites e sistemas, visando a agilidade, segurança e eficácia dos processos adequando-os às necessidades das áreas e clientes.Se você é um profissional atencioso, que encanta seus clientes e possui senso de propriedade, a Brisanet é o seu lugar!Vamos velejar rumo ao futuro! #VemSerBrisanet 💙🧡Responsabilidades e atribuições1. Desenvolvimento Fullstack (Frontend & Backend)Desenvolver, evoluir e manter funcionalidades ponta a ponta em sistemas e aplicações web, garantindo código limpo, segurança e boas práticas.Construir interfaces web modernas, responsivas e acessíveis a partir de especificações ou protótipos de design.Implementar regras de negócio, serviços e integrações no backend, garantindo estabilidade e manutenibilidade.Desenvolver e consumir APIs REST (e outros padrões de integração), realizando o tratamento adequado de requisições, respostas e erros.Construir e manter consultas a bancos de dados relacionais e/ou não relacionais, apoiando na garantia de integridade e consistência dos dados.Auxiliar na integração com serviços e APIs externas necessárias ao funcionamento das aplicações.2. Qualidade, Sustentação e ObservabilidadeIdentificar, investigar e corrigir bugs tanto em tela (frontend) quanto em regras e serviços (backend).Escrever e manter testes automatizados (unitários e de integração) com o suporte do time, visando a qualidade contínua das entregas.Acompanh…",
-      "score": 15,
-      "skills_match": [
-        "APIs REST"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-24T14:52:32Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
-      "id": "c4720c5b14c963ff9b8a535224a2b18b8e466a44",
-      "titulo": "Desenvolvedor de Software Pleno (FrontEnd)",
-      "empresa": "Montreal | Tecnologia e Inovação",
-      "url": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI1NTkwMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Goiânia, Goiás",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-09-22T17:09:22Z",
-      "descricao": "Como Desenvolvedor de Software Pleno (FrontEnd) na Montreal, você fará parte de uma das melhores empresas de tecnologia do Brasil. Nossa trajetória iniciou há mais de trinta anos com uma pequena equipe de engenharia apaixonada por inovação. Em 1986, pessoas visionárias fizeram um compromisso com a tecnologia e sua capacidade de transformar o mundo. Aquele, seria apenas o começo de uma trajetória que nos tornou referência sólida no mercado e uma das melhores empresas para se trabalhar.Responsabilidades e atribuiçõesProfissional da CONTRATADA responsável pela produção dos artefatos de software que o Squad deve entregar.Requisitos e qualificaçõesBuscamos um profissional focado na construção de interfaces de usuário de alta performance, garantindo excelente usabilidade, acessibilidade e integridade da experiência visual nas aplicações web da plataforma.Principais responsabilidadesAplicar conceitos de UX, prototipação visual e design de interfaces.Implementar interfaces complexas e responsivas.Realizar a otimização constante da performance, considerando as métricas de Core Web Vitals.Garantir a acessibilidade das interfaces desenvolvidas.Criar componentes e realizar a manutenção de sistemas de design — Design Systems.Realizar a integração eficiente das interfaces com APIs REST e GraphQL.Implementar layouts com foco em Mobile First.Requisitos obrigatóriosFormação superior completa (tecnólogo, graduação e/ou pós-graduação lato sensu e/ou pós-graduação stricto sensu) na área de Tecn…",
-      "score": 15,
-      "skills_match": [
-        "APIs REST"
-      ],
-      "lacunas": [
-        "GraphQL"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-18T15:01:12Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
-    },
-    {
       "id": "129663c8398a2f75a0e18fad10667107d1052f3f",
       "titulo": "Analista De Sistemas Júnior",
       "empresa": "UP BRASIL ADMINISTRACAO E SERVICOS LTDA.",
@@ -13590,26 +11841,6 @@
       "data_coleta": "2026-09-16T11:23:01Z",
       "ultima_vista": "2026-11-16",
       "expirada": false
-    },
-    {
-      "id": "760972bf73e8df35cc69af5e68697d6ef2f69763",
-      "titulo": "Desenvolvedor(a) FullStack",
-      "empresa": "Leads2b",
-      "url": "https://leads2b.gupy.io/job/eyJqb2JJZCI6MTExMDUzOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "gupy",
-      "local": "Curitiba, Paraná",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-04-08T12:34:55Z",
-      "descricao": "Desenvolvedor (a) Full Stack | Presencial CuritibaA Leads2b é uma empresa de tecnologia SaaS B2B e a primeira plataforma Go-to-Market (GTM) do Brasil, integrando soluções de gestão, vendas e marketing para otimizar resultados comerciais. Nossa solução unifica geração de leads, automação e nutrição de marketing, personalização do processo comercial, gestão de funil de vendas e monitoramento de mercado, garantindo eficiência e previsibilidade para times de vendas. Com tecnologia de ponta e know-how estratégico, capacitamos gestores com as melhores práticas do mercado, impulsionando seus resultados de forma inteligente e escalável. 🚀Somos um time com o propósito de viabilizar o sucesso comercial das empresas para realizar os sonhos das pessoas. Agimos de forma positiva, transparente e buscamos a excelência na execução. Enfrentamos desafios diariamente e valorizamos o protagonismo na atuação. Se você se identifica com os nossos valores e gosta de criar soluções com impacto positivo na vida das pessoas, queremos te conhecer!Esta é uma vaga 100% presencial, a logística de trabalho é perfeita para quem mora em Curitiba.Responsabilidades e atribuições👨‍💻 O SEU PAPEL COMO #LEADER FULL STACKResolução de Problemas: Entender desafios de negócio e transformá-los em soluções técnicas elegantes.Desenvolvimento: Analisar, desenvolver e manter componentes de uma plataforma robusta de automação comercial.Qualidade: Escrever código limpo, testado (incremental/ágil) e realizar code-reviews cons…",
-      "score": 15,
-      "skills_match": [
-        "Metodologias ágeis"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:46Z",
-      "ultima_vista": "2026-09-30",
-      "expirada": true
     }
   ]
 }
