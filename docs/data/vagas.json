@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30T05:02:53Z",
+  "atualizado_em": "2026-11-30T17:02:57Z",
   "total": 495,
   "vagas": [
     {
@@ -116,46 +116,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-28T17:00:48Z",
       "ultima_vista": "2026-11-25",
-      "expirada": false
-    },
-    {
-      "id": "029387289d2351024c01c752de6ee925a503b6f0",
-      "titulo": "Desenvolvedor Full Stack Pleno",
-      "empresa": "3corp Technology",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-full-stack-pleno-em-sao-paulo__11979422.aspx",
-      "fonte": "infojobs",
-      "local": "Santana de Parnaíba - SP",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-09-02T05:30:00Z",
-      "descricao": "Sua adequação\nVisualizar\nTotal de inscritos\nVisualizar\nDescrição das atividades que irá realizar:\nDesenvolver, evoluir e manter aplicações web responsivas, escaláveis e de alta disponibilidade.\nDesenvolver, consumir e integrar APIs REST e SOAP, conectando diferentes sistemas e plataformas.\nDesenvolver integrações entre sistemas utilizando APIs, microsserviços e serviços de terceiros.\nImplementar e administrar aplicações em ambientes containerizados, utilizando Docker e, quando aplicável, Kubernetes.\nRealizar análise, desenvolvimento e otimização de bancos de dados relacionais e não relacionais.\nParticipar da definição de soluções técnicas e arquitetura das aplicações.\nAtuar na identificação e correção de problemas de performance, disponibilidade e integração.\nTrabalhar em conjunto com equipes multidisciplinares, contribuindo para projetos de inovação, automação e transformação digital.\nAplicar boas práticas de desenvolvimento, incluindo versionamento de código, testes, revisão de código, segurança e documentação técnica.\nParticipar da sustentação e evolução das soluções desenvolvidas, garantindo qualidade e continuidade operacional.\nRequisitos obrigatórios para a vaga:\nExperiência com desenvolvimento Full Stack de 3 a 5 anos.\nConhecimento em JavaScript/TypeScript, especialmente Node.js.\nExperiência com frameworks frontend como React, Angular ou Vue.js.\nConhecimento em pelo menos uma linguagem adicional, como Python, Java ou C#.\nExperiência com bancos de dados relacionais, co…",
-      "score": 80,
-      "skills_match": [
-        "React",
-        "Angular",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "Java",
-        "APIs REST",
-        "Microsserviços",
-        "MySQL",
-        "Git"
-      ],
-      "lacunas": [
-        "Vue.js",
-        "Python",
-        "C#",
-        "PostgreSQL",
-        "MongoDB",
-        "Docker",
-        "Kubernetes",
-        "CI/CD",
-        "Linux",
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-25T23:01:37Z",
-      "ultima_vista": "2026-11-30",
       "expirada": false
     },
     {
@@ -1144,6 +1104,39 @@
       "data_coleta": "2026-09-24T18:59:54Z",
       "ultima_vista": "2026-10-24",
       "expirada": true
+    },
+    {
+      "id": "029387289d2351024c01c752de6ee925a503b6f0",
+      "titulo": "Desenvolvedor Full Stack Pleno",
+      "empresa": "3corp Technology",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-full-stack-pleno-em-sao-paulo__11979422.aspx",
+      "fonte": "infojobs",
+      "local": "Santana de Parnaíba - SP",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-09-02T05:30:00Z",
+      "descricao": "Sua adequação\nVisualizar\nTotal de inscritos\nVisualizar\nDescrição das atividades que irá realizar:\nDesenvolver, evoluir e manter aplicações web responsivas, escaláveis e de alta disponibilidade.\nDesenvolver, consumir e integrar APIs REST e SOAP, conectando diferentes sistemas e plataformas.\nDesenvolver integrações entre sistemas utilizando APIs, microsserviços e serviços de terceiros.\nImplementar e administrar aplicações em ambientes containerizados, utilizando Docker e, quando aplicável, Kubernetes.\nRealizar análise, desenvolvimento e otimização de bancos de dados relacionais e não relacionais.\nParticipar da definição de soluções técnicas e arquitetura das aplicações.\nAtuar na identificação e correção de problemas de performance, disponibilidade e integração.\nTrabalhar em conjunto com equipes multidisciplinares, contribuindo para projetos de inovação, automação e transformação digital.\nAplicar boas práticas de desenvolvimento, incluindo versionamento de código, testes, revisão de código, segurança e documentação técnica.\nParticipar da sustentação e evolução das soluções desenvolvidas, garantindo qualidade e continuidade operacional.\nRequisitos obrigatórios para a vaga:\nExperiência com desenvolvimento Full Stack de 3 a 5 anos.\nConhecimento em JavaScript/TypeScript, especialmente Node.js.\nExperiência com frameworks frontend como React, Angular ou Vue.js.\nConhecimento em pelo menos uma linguagem adicional, como Python, Java ou C#.\nExperiência com bancos de dados relacionais, co…",
+      "score": 70,
+      "skills_match": [
+        "React",
+        "Angular",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Java",
+        "APIs REST",
+        "Microsserviços"
+      ],
+      "lacunas": [
+        "Vue.js",
+        "Python",
+        "C#",
+        "Docker",
+        "Kubernetes"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-25T23:01:37Z",
+      "ultima_vista": "2026-11-30",
+      "expirada": false
     },
     {
       "id": "6726963124bf3335e414a9b1ffe6575457eb40ea",
