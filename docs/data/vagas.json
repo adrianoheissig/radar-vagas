@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01T01:02:52Z",
+  "atualizado_em": "2026-12-01T03:02:59Z",
   "total": 486,
   "vagas": [
     {
@@ -1325,6 +1325,29 @@
       "expirada": true
     },
     {
+      "id": "14f7122f3c2e0e8bc44378aaf07532dd58385cb0",
+      "titulo": "Desenvolvedor FullStack PL (Springboot Angular)",
+      "empresa": "Union it",
+      "url": "https://www.adzuna.com.br/details/5980976872?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-27T14:16:37Z",
+      "descricao": "Buscamos um (a) Desenvolvedor Fullstack PL que será responsável pelo desenvolvimento e evolução de aplicações, atuando tanto no frontend quanto no backend. Esperamos uma pessoa proativa, colaborativa e orientada a resultados, com capacidade de analisar problemas, propor soluções e interagir com áreas de negócio e tecnologia. O que você vai fazer: Desenvolvimento Fullstack: Desenvolver e evoluir aplicações utilizando Angular 14 no frontend e Spring Boot no backend, com Java 17. Integração de Sis…",
+      "score": 60,
+      "skills_match": [
+        "Angular",
+        "Java"
+      ],
+      "lacunas": [
+        "Spring"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-14T07:00:41Z",
+      "ultima_vista": "2026-12-01",
+      "expirada": false
+    },
+    {
       "id": "070ea100bd6208c08ab5fbfda636d86145a8c577",
       "titulo": "Desenvolvedor(a) Fullstack",
       "empresa": "Avanade",
@@ -1901,29 +1924,6 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-15T19:00:42Z",
-      "ultima_vista": "2026-12-01",
-      "expirada": false
-    },
-    {
-      "id": "14f7122f3c2e0e8bc44378aaf07532dd58385cb0",
-      "titulo": "Desenvolvedor FullStack PL (Springboot Angular)",
-      "empresa": "Union IT",
-      "url": "https://www.adzuna.com.br/details/5966104451?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-14T14:02:27Z",
-      "descricao": "Buscamos um (a) Desenvolvedor Fullstack PL que será responsável pelo desenvolvimento e evolução de aplicações, atuando tanto no frontend quanto no backend. Esperamos uma pessoa proativa, colaborativa e orientada a resultados, com capacidade de analisar problemas, propor soluções e interagir com áreas de negócio e tecnologia. O que você vai fazer: Desenvolvimento Fullstack: Desenvolver e evoluir aplicações utilizando Angular 14 no frontend e Spring Boot no backend, com Java 17. Integração de Sis…",
-      "score": 60,
-      "skills_match": [
-        "Angular",
-        "Java"
-      ],
-      "lacunas": [
-        "Spring"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-14T07:00:41Z",
       "ultima_vista": "2026-12-01",
       "expirada": false
     },
@@ -5035,6 +5035,30 @@
       "expirada": false
     },
     {
+      "id": "f2f848f9158bdcf2bf47c6121e453010d7c6fcf5",
+      "titulo": "Desenvolvedor(a) Full Stack Júnior / Pleno (Angular C# .NET SQL)",
+      "empresa": "GOL Linhas Aéreas",
+      "url": "https://www.adzuna.com.br/details/5983710665?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-30T22:12:03Z",
+      "descricao": "Para esta vaga, estamos em busca de profissionais com experiência como desenvolvedor. Em seu plano de voo, está prevista uma interação com P.O.s (Product Owner de TI) que atendem projetos e demandas das áreas de Backoffice (Recursos Humanos, Auditoria Interna, Compliance, Financeiro, Revenue, Faturamento e Jurídico). Responsabilidades e atribuições: - Os desafios que aguardam por você no próximo destino são: - Realizar o planejamento e execução dos cards nas sprints; - Garantir o escopo solicit…",
+      "score": 45,
+      "skills_match": [
+        "Angular",
+        "SQL"
+      ],
+      "lacunas": [
+        "C#",
+        ".NET"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-06T09:01:09Z",
+      "ultima_vista": "2026-12-01",
+      "expirada": false
+    },
+    {
       "id": "c99d26ce759136e6e33c92522593da1fa1cdadb3",
       "titulo": "Desenvolvedor Fullstack - SP",
       "empresa": "Innolevels",
@@ -5979,30 +6003,6 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T09:00:57Z",
-      "ultima_vista": "2026-11-04",
-      "expirada": true
-    },
-    {
-      "id": "f2f848f9158bdcf2bf47c6121e453010d7c6fcf5",
-      "titulo": "Desenvolvedor(a) Full Stack Júnior / Pleno (Angular C# .NET SQL)",
-      "empresa": "GOL Linhas Aéreas",
-      "url": "https://www.adzuna.com.br/details/5951046415?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-02T22:19:57Z",
-      "descricao": "Para esta vaga, estamos em busca de profissionais com experiência como desenvolvedor. Em seu plano de voo, está prevista uma interação com P.O.s (Product Owner de TI) que atendem projetos e demandas das áreas de Backoffice (Recursos Humanos, Auditoria Interna, Compliance, Financeiro, Revenue, Faturamento e Jurídico). Responsabilidades e atribuições: - Os desafios que aguardam por você no próximo destino são: - Realizar o planejamento e execução dos cards nas sprints; - Garantir o escopo solicit…",
-      "score": 45,
-      "skills_match": [
-        "Angular",
-        "SQL"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-06T09:01:09Z",
       "ultima_vista": "2026-11-04",
       "expirada": true
     },
@@ -9083,6 +9083,32 @@
       "expirada": true
     },
     {
+      "id": "486725198fd713755ea9a712f7e86720ccdde4e5",
+      "titulo": "Desenvolvedor Front-end",
+      "empresa": "Futura Sistemas",
+      "url": "https://www.adzuna.com.br/details/5983723111?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-30T22:13:30Z",
+      "descricao": "Responsabilidades: Desenvolvimento e manutenção de aplicações web; Realizar a manutenção e criação de novas funcionalidades; Desenvolvimento de funcionalidades no Front-End; Desenvolvimento de APIs de integração. Requisitos: Ter 4 anos de experiência React.js, React Hooks, javascript, html, css, git. Diferenciais: - Conhecimentos em conceitos S.O.L.I.D; - Conhecimentos em Vanilla JS (es6); - Gerenciamento de estado com Redux e Context API; - Otimização de desempenho de componentes React; - Cons…",
+      "score": 30,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "lacunas": [
+        "Redux"
+      ],
+      "experiencia_exigida": 4,
+      "data_coleta": "2026-10-06T09:00:57Z",
+      "ultima_vista": "2026-12-01",
+      "expirada": false
+    },
+    {
       "id": "0e21f897297c925d1a0c8f7e403b43c74a65ba3d",
       "titulo": "Principal.Net Engineer",
       "empresa": "",
@@ -10570,32 +10596,6 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T09:00:41Z",
-      "ultima_vista": "2026-11-04",
-      "expirada": true
-    },
-    {
-      "id": "486725198fd713755ea9a712f7e86720ccdde4e5",
-      "titulo": "Desenvolvedor Front-end",
-      "empresa": "Futura Sistemas",
-      "url": "https://www.adzuna.com.br/details/5951057607?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-02T22:26:52Z",
-      "descricao": "Responsabilidades: Desenvolvimento e manutenção de aplicações web; Realizar a manutenção e criação de novas funcionalidades; Desenvolvimento de funcionalidades no Front-End; Desenvolvimento de APIs de integração. Requisitos: Ter 4 anos de experiência React.js, React Hooks, javascript, html, css, git. Diferenciais: - Conhecimentos em conceitos S.O.L.I.D; - Conhecimentos em Vanilla JS (es6); - Gerenciamento de estado com Redux e Context API; - Otimização de desempenho de componentes React; - Cons…",
-      "score": 30,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Git"
-      ],
-      "lacunas": [
-        "Redux"
-      ],
-      "experiencia_exigida": 4,
-      "data_coleta": "2026-10-06T09:00:57Z",
       "ultima_vista": "2026-11-04",
       "expirada": true
     },
