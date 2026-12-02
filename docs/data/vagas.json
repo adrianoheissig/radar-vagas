@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-02T07:02:45Z",
-  "total": 482,
+  "atualizado_em": "2026-12-02T07:49:41Z",
+  "total": 483,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -4979,6 +4979,31 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:40Z",
+      "ultima_vista": "2026-12-02",
+      "expirada": false
+    },
+    {
+      "id": "32bf2c2005e20c2653552c43876789b2fc14016c",
+      "titulo": "Desenvolvedor .NET Pleno",
+      "empresa": "RHF Talentos Matriz",
+      "url": "https://www.adzuna.com.br/details/5985470850?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-01T22:11:41Z",
+      "descricao": "O profissional participará diretamente da evolução da plataforma da empresa, ajudando no desenvolvimento, sustentação e contribuindo para o desenvolvimento de soluções utilizadas em operações estratégicas de mercado com elevados requisitos de segurança, performance e escalabilidade. Segmento: Plataforma modelo SaaS para área de Inteligência de Mercado Tecnologias Obrigatórias C# .NET 10 Core Angular SPA v20 SQL Server Modelagem de Banco de Dados Stored Procedures Views Azure DevOps Diferenciais…",
+      "score": 45,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [
+        "C#",
+        ".NET",
+        "SQL Server",
+        "Azure"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-02T07:47:56Z",
       "ultima_vista": "2026-12-02",
       "expirada": false
     },
