@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T13:02:52Z",
+  "atualizado_em": "2026-12-02T15:03:13Z",
   "total": 483,
   "vagas": [
     {
@@ -2873,8 +2873,6 @@
       "skills_match": [
         "React",
         "TypeScript",
-        "HTML",
-        "CSS",
         "Node.js",
         "Microsserviços",
         "Clean Code"
@@ -2884,16 +2882,11 @@
         "Python",
         "C#",
         ".NET",
-        "Docker",
         "Kubernetes",
-        "AWS",
-        "Azure",
-        "Google Cloud",
         "CI/CD",
-        "Testes automatizados",
-        "Inglês"
+        "Testes automatizados"
       ],
-      "experiencia_exigida": 3,
+      "experiencia_exigida": null,
       "data_coleta": "2026-11-25T13:01:38Z",
       "ultima_vista": "2026-12-02",
       "expirada": false
