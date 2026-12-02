@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T19:03:03Z",
+  "atualizado_em": "2026-12-02T21:02:51Z",
   "total": 487,
   "vagas": [
     {
@@ -4997,6 +4997,30 @@
       "expirada": false
     },
     {
+      "id": "172bd023e973d09021a5da7cfe52a89fc30fc2ec",
+      "titulo": "Desenvolvedor .NET Pleno - SP",
+      "empresa": "Rhf talentos",
+      "url": "https://www.adzuna.com.br/details/5986648560?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-02T16:31:35Z",
+      "descricao": "Desenvolvedor .NET Pleno 1147 Atividades: O profissional participará diretamente da evolução da plataforma da empresa, ajudando no desenvolvimento, sustentação e contribuindo para o desenvolvimento de soluções utilizadas em operações estratégicas de mercado com elevados requisitos de segurança, performance e escalabilidade. Segmento: Plataforma modelo SaaS para área de Inteligência de Mercado Tecnologias Obrigatórias C# .NET 10 http://ASP.NET Core Angular SPA v20 SQL Server Modelagem de Banco d…",
+      "score": 45,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [
+        "C#",
+        ".NET",
+        "SQL Server"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-19T21:01:06Z",
+      "ultima_vista": "2026-12-02",
+      "expirada": false
+    },
+    {
       "id": "32bf2c2005e20c2653552c43876789b2fc14016c",
       "titulo": "Desenvolvedor .NET Pleno",
       "empresa": "RHF Talentos Matriz",
@@ -5544,30 +5568,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T23:50:19Z",
       "ultima_vista": "2026-11-21",
-      "expirada": false
-    },
-    {
-      "id": "172bd023e973d09021a5da7cfe52a89fc30fc2ec",
-      "titulo": "Desenvolvedor .NET Pleno - SP",
-      "empresa": "Rhf talentos",
-      "url": "https://www.adzuna.com.br/details/5971401164?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-19T06:04:08Z",
-      "descricao": "Desenvolvedor .NET Pleno 1147 Atividades: O profissional participará diretamente da evolução da plataforma da empresa, ajudando no desenvolvimento, sustentação e contribuindo para o desenvolvimento de soluções utilizadas em operações estratégicas de mercado com elevados requisitos de segurança, performance e escalabilidade. Segmento: Plataforma modelo SaaS para área de Inteligência de Mercado Tecnologias Obrigatórias C# .NET 10 http://ASP.NET Core Angular SPA v20 SQL Server Modelagem de Banco d…",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "SQL Server"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-19T21:01:06Z",
-      "ultima_vista": "2026-11-20",
       "expirada": false
     },
     {
