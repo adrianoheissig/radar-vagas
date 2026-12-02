@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-01T13:02:54Z",
-  "total": 486,
+  "atualizado_em": "2026-12-02T01:02:45Z",
+  "total": 482,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -140,7 +140,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T21:01:17Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -312,7 +312,7 @@
       ],
       "experiencia_exigida": 5,
       "data_coleta": "2026-09-25T21:01:32Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -374,7 +374,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T01:00:49Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -402,7 +402,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T01:00:49Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -436,7 +436,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-24T20:36:05Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -590,7 +590,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-14T19:00:59Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -639,7 +639,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T21:00:39Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -699,7 +699,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-10-27T15:01:29Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -860,7 +860,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-10-15T17:01:38Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -968,7 +968,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-10-08T15:01:36Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -1172,7 +1172,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-17T19:01:39Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -1347,7 +1347,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T01:00:59Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -1372,7 +1372,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T21:01:14Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -1456,7 +1456,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-11-23T15:01:36Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -1665,7 +1665,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-19T13:01:34Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -1875,7 +1875,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "570abf6cf7c0a63ff8cb7472908b8b993a936dd8",
@@ -1901,7 +1901,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-15T19:00:42Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -1924,7 +1924,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-14T07:00:41Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -1993,7 +1993,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-12T18:06:01Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -2056,7 +2056,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T19:01:31Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -2077,7 +2077,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-08T19:00:39Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -2293,7 +2293,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-26T13:01:05Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -2313,7 +2313,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -2390,7 +2390,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:31Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -2616,7 +2616,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-27T17:01:02Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -2789,7 +2789,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:01:09Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -2811,7 +2811,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:01:03Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -2835,7 +2835,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:01:09Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -2874,7 +2874,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-25T13:01:38Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -3290,7 +3290,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "3931f2a8b7a4158a375a8f8c5441b00e9c2d9a8a",
@@ -3393,7 +3393,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-13T15:01:44Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -3416,7 +3416,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -3928,7 +3928,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-21T21:01:34Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -4297,34 +4297,6 @@
       "expirada": true
     },
     {
-      "id": "869db858b97d86b02943787cff23156b82b3eb90",
-      "titulo": "Analista Desenvolvedor Full Stack - Node.js React - Projeto de Automação",
-      "empresa": "Talent Four",
-      "url": "https://www.adzuna.com.br/details/5905912662?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-10-01T12:56:02Z",
-      "descricao": "Estamos com uma nova oportunidade para atuação no Projeto de Automação do Credenciamento Requirements Experiência em desenvolvimento com Node.js, TypeScript, JavaScript e React; Experiência na construção e evolução de APIs REST; Conhecimento em MongoDB; Conhecimento em arquitetura e boas práticas de desenvolvimento; Vivência com CI/CD e Azure DevOps; Experiência em atuação com times multidisciplinares; Conhecimento ou experiência com ferramentas de Inteligência Artificial; Perfil proativo, com …",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "APIs REST"
-      ],
-      "lacunas": [
-        "MongoDB",
-        "Azure",
-        "CI/CD"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-01T16:58:37Z",
-      "ultima_vista": "2026-10-02",
-      "expirada": true
-    },
-    {
       "id": "fe636255ee36b2fb2912403913de33ad9cdc40b5",
       "titulo": "Desenvolvedor Mobile",
       "empresa": "Jump",
@@ -4405,7 +4377,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-09-16T11:22:50Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -4434,7 +4406,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T14:47:36Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -4482,7 +4454,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:23Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -4599,7 +4571,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "5c66f8bd3ad027b552ac33ae563f39548214edab",
@@ -4623,7 +4595,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "eb284feb2182479fbcd634173f0fc283ff0bb60f",
@@ -4644,7 +4616,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T23:01:13Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "4c27bedf777c8f5d70f3e72de362213f2a0d83c7",
@@ -4752,7 +4724,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T21:01:35Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -4984,30 +4956,6 @@
       "expirada": true
     },
     {
-      "id": "858bd77d9c12851edf3c9acaf72d5e11499f6928",
-      "titulo": "Desenvolvedor(A) Full-Stack – Plataforma Web Gamificada",
-      "empresa": "Interação - Soluções Inteligentes",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-full-stack-plataforma-web-gamificada-em-__12015836.aspx",
-      "fonte": "infojobs",
-      "local": "Todo Brasil",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-09-14T10:10:00Z",
-      "descricao": "Sua adequação\nVisualizar\nTotal de inscritos\nVisualizar\nA Interação está construindo um produto que combina Inteligência Artificial, educação e gamificação para apoiar jornadas de aprendizado e desenvolvimento.\nA solução contará com um assistente de IA via WhatsApp e uma jornada gamificada, com recursos como pontos, sequências (streaks), medalhas e acompanhamento de metas e progresso.\nBuscamos uma pessoa desenvolvedora Full-Stack para desenhar e implementar essa camada de gamificação, atuando desde a modelagem dos dados até a construção das interfaces da plataforma.\nModelo: 100% remoto\n Carga horária: 40 horas/semana\n Contratação: PJ Temporário – 3 meses, com possibilidade de efetivação\n Salário: a combinar\nPrincipais responsabilidades\nModelar dados relacionados a pontos, sequências, conquistas e progresso;\nConstruir APIs para alimentar as telas de jornada, metas e acompanhamento de progresso;\nImplementar interfaces a partir de um design system já definido, seguindo paleta, tipografia e componentes estabelecidos;\nTrabalhar a partir de especificações técnicas claras, contribuindo com sugestões e ajustes quando necessário;\nDesenvolver soluções com arquitetura modular e fronteiras bem definidas entre as partes do sistema;\nParticipar da construção e evolução da camada de gamificação do produto.\nRequisitos obrigatórios\nDomínio de TypeScript, incluindo desenvolvimento em modo estrito;\nExperiência com Node.js e frameworks HTTP, como Fastify, Express ou similares;\nExperiência com SQL…",
-      "score": 50,
-      "skills_match": [
-        "TypeScript",
-        "Node.js",
-        "SQL"
-      ],
-      "lacunas": [
-        "Express"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:23:06Z",
-      "ultima_vista": "2026-10-02",
-      "expirada": true
-    },
-    {
       "id": "cfdbcc5610224fe015ec3372c3f09a4d275c88bb",
       "titulo": "Desenvolvedor Full Stack Júnior",
       "empresa": "SCS - SANEAMENTO",
@@ -5031,7 +4979,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:40Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -5053,7 +5001,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T21:01:14Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -5073,7 +5021,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T09:00:57Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -5097,7 +5045,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T09:01:09Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -5122,7 +5070,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T05:00:40Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -5146,7 +5094,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -5198,7 +5146,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-29T05:00:37Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -5787,7 +5735,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T19:01:34Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -5854,7 +5802,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-12T07:00:50Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -5957,7 +5905,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-06T19:01:47Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -6519,26 +6467,6 @@
       "expirada": true
     },
     {
-      "id": "e352b707a2fa782381028c6a669d236997602131",
-      "titulo": "IT Analyst III (Angular)",
-      "empresa": "Banco Santander",
-      "url": "https://www.adzuna.com.br/details/5904046966?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-09-30T12:50:10Z",
-      "descricao": "IT Analyst III (Angular) Country: Brazil QUEM SOMOS A F1RST é o futuro e sua carreira está aqui! Nossa cultura é baseada em “Pessoas, Inovação e Resultados”. ☝️ Fazemos parte do maior banco Internacional do Brasil, um dos maiores bancos do mundo. Promovendo serviços e experiências para os mais de 60 milhões de clientes de todo o ecossistema Santander. Venha fazer parte do time que tem como propósito apoiar as pessoas e fazer os negócios prosperarem. Somos apaixonados por tecnologia. Somos F1R…",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-17T18:55:55Z",
-      "ultima_vista": "2026-10-02",
-      "expirada": true
-    },
-    {
       "id": "c7ecd68b47306df55c4eca2dc8eed31475f8c299",
       "titulo": "Desenvolvedor(a) FullStack Junior",
       "empresa": "Avanade Inc.",
@@ -6661,7 +6589,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T23:00:56Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -6681,7 +6609,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -6701,7 +6629,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -6724,7 +6652,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T23:49:17Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -6744,7 +6672,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -6768,7 +6696,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -6796,7 +6724,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -6820,7 +6748,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -6848,7 +6776,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -7068,7 +6996,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-26T19:01:00Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -7550,7 +7478,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-17T01:00:55Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "5c783204d35728444bc570dd2e2c29950f2d61c8",
@@ -7614,7 +7542,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-15T09:01:02Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -7782,7 +7710,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T13:01:43Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -8082,7 +8010,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-07T17:00:53Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "57efd9c3f065431889bc1d3e00ce31f27e8c6973",
@@ -8128,7 +8056,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-31T19:01:06Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -8331,7 +8259,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-10-31T17:01:49Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -8354,7 +8282,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-30T19:01:36Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -8807,7 +8735,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T21:01:30Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -8940,7 +8868,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:37Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "0136fec71485c436d83262d791bf1cdbdcd5c5cc",
@@ -8957,7 +8885,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-09T15:01:45Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9023,7 +8951,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-26T13:02:05Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9100,7 +9028,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T09:00:41Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9126,7 +9054,7 @@
       ],
       "experiencia_exigida": 4,
       "data_coleta": "2026-10-06T09:00:57Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9149,7 +9077,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:31Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9172,7 +9100,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9193,7 +9121,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9218,7 +9146,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9239,7 +9167,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9305,7 +9233,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:23Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9396,7 +9324,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-28T18:04:31Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9423,7 +9351,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-11T15:01:12Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9566,7 +9494,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-09T13:01:21Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -9880,7 +9808,7 @@
       "experiencia_exigida": 2,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "b81178ad2465254962a68c9af6d999a6c5b601b0",
@@ -9902,7 +9830,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:01:04Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "057161f3e294b821f8b4869e1db8315a3f70dc8d",
@@ -9930,7 +9858,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "87ef3a25d32156f220815f8208c0fa6e850e2ac0",
@@ -9952,7 +9880,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "089814196ab67c83697e600e0a6c603aed1f67df",
@@ -10088,7 +10016,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T17:37:14Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -10262,7 +10190,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T17:49:42Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -10619,7 +10547,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-01T13:01:38Z",
-      "ultima_vista": "2026-12-01",
+      "ultima_vista": "2026-12-02",
       "expirada": false
     },
     {
@@ -10871,7 +10799,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:23Z",
       "ultima_vista": "2026-11-17",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "8e211a33ee3941aa360c02604aa98730565c6e54",
@@ -11436,30 +11364,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-01T16:58:41Z",
       "ultima_vista": "2026-10-31",
-      "expirada": true
-    },
-    {
-      "id": "eea41fbb6b8c8906a42a5b8b4aaec7ee5d215c2c",
-      "titulo": "Desenvolvedor(a) Front-End - Vue.js",
-      "empresa": "Confidencial",
-      "url": "https://www.adzuna.com.br/details/5904322301?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-09-30T21:15:17Z",
-      "descricao": "Principais responsabilidades: Desenvolver e manter interfaces responsivas e reutilizáveis com Vue.js, TypeScript e TailwindCSS; Criar e evoluir componentes reutilizáveis utilizando PrimeVue e boas práticas de componentização; Trabalhar em colaboração com os times de Back-end, UI/UX e QA; Garantir acessibilidade, performance e compatibilidade entre navegadores; Participar de code reviews e propor melhorias técnicas e evoluções na arquitetura Front-End; Utilizar Git para versionamento e controle …",
-      "score": 30,
-      "skills_match": [
-        "TypeScript",
-        "Git"
-      ],
-      "lacunas": [
-        "Vue.js",
-        "Tailwind"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-01T01:01:12Z",
-      "ultima_vista": "2026-10-02",
       "expirada": true
     },
     {
