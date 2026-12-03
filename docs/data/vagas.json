@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T07:02:47Z",
+  "atualizado_em": "2026-12-03T11:03:05Z",
   "total": 487,
   "vagas": [
     {
@@ -6544,25 +6544,32 @@
       "local": "São Paulo - SP",
       "modalidade": "indefinido",
       "data_publicacao": "2026-09-17T08:44:00Z",
-      "descricao": "Sua adequação\nVisualizar\nTotal de inscritos\nVisualizar\nEstamos em busca de um(a) Desenvolvedor(a) Full Stack Pleno altamente qualificado(a) para integrar nosso time de tecnologia. Procuramos um profissional com ampla experiência em desenvolvimento de software, capaz de atuar com excelência tanto no back-end quanto no front-end. Nossa stack principal é composta por: Back-end: .NET Core e Front-end: React .\nO(a) candidato(a) ideal será um desenvolvedor versátil, com sólida capacidade analítica, domínio técnico, atenção aos detalhes e foco em entregar soluções eficazes, escaláveis e de alta qualidade. Conduzir revisões de código, orientações técnicas e decisões arquiteturais. Valorizamos profissionais com autonomia, responsabilidade, visão sistêmica e comprometimento com a qualidade do código e com os prazos dos projetos. Se você é um desenvolvedor experiente com habilidades de liderança e paixão por tecnologia, gostaríamos de conhecê-lo.\n\nRequisitos\nDesenvolver e manter APIs REST utilizando .NET Core \nDesenvolver e manter interfaces de usuário responsivas utilizando React e TypeScript\nExperiência com gerenciamento de estado usando Redux e Redux-Saga\nFamiliaridade com Material-UI e desenvolvimento de interfaces responsivas\nConhecimento de HTML5, CSS3 e pré-processadores (SASS)\nImplementar e otimizar consultas de banco de dados SQL Server usando Entity Framework Core e Dapper\nImplementar testes unitários \nParticipar de code review e seguir as melhores práticas de desenvolvimento…",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nEstamos em busca de um(a) Desenvolvedor(a) Full Stack Pleno altamente qualificado(a) para integrar nosso time de tecnologia. Procuramos um profissional com ampla experiência em desenvolvimento de software, capaz de atuar com excelência tanto no back-end quanto no front-end. Nossa stack principal é composta por: Back-end: .NET Core e Front-end: React .\nO(a) candidato(a) ideal será um desenvolvedor versátil, com sólida capacidade analítica, domínio técnico, atenção aos detalhes e foco em entregar soluções eficazes, escaláveis e de alta qualidade. Conduzir revisões de código, orientações técnicas e decisões arquiteturais. Valorizamos profissionais com autonomia, responsabilidade, visão sistêmica e comprometimento com a qualidade do código e com os prazos dos projetos. Se você é um desenvolvedor experiente com habilidades de liderança e paixão por tecnologia, gostaríamos de conhecê-lo.\n\nRequisitos\nDesenvolver e manter APIs REST utilizando .NET Core \nDesenvolver e manter interfaces de usuário responsivas utilizando React e TypeScript\nExperiência com gerenciamento de estado usando Redux e Redux-Saga\nFamiliaridade com Material-UI e desenvolvimento de interfaces responsivas\nConhecimento de HTML5, CSS3 e pré-processadores (SASS)\nImplementar e otimizar consultas de banco de dados SQL Server usando Entity Framework Core e Dapper\nImplementar testes unitários \nParticipar de code review e seguir as melhores práticas de des…",
       "score": 45,
       "skills_match": [
         "React",
         "TypeScript",
         "HTML",
         "CSS",
-        "APIs REST"
+        "APIs REST",
+        "Git",
+        "Clean Code"
       ],
       "lacunas": [
         "Redux",
         "Sass",
+        "Python",
         ".NET",
         "SQL Server",
-        "Testes automatizados"
+        "Redis",
+        "Docker",
+        "CI/CD",
+        "Testes automatizados",
+        "Inglês"
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-17T23:30:06Z",
-      "ultima_vista": "2026-11-25",
+      "ultima_vista": "2026-12-03",
       "expirada": false
     },
     {
