@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-03T03:02:47Z",
-  "total": 485,
+  "atualizado_em": "2026-12-03T05:03:00Z",
+  "total": 487,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -1302,6 +1302,29 @@
       "expirada": true
     },
     {
+      "id": "8c5c8b2e4710d49aa30ae1bf64b88bb7dd7c549b",
+      "titulo": "Engenheiro(a) Fullstack Java & Angular Júnior",
+      "empresa": "Serasa Experian",
+      "url": "https://www.adzuna.com.br/details/5987058933?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-02T22:48:39Z",
+      "descricao": "Job Description Procuramos uma pessoa desenvolvedora fullstack júnior para crescer com o nosso time de Engenharia. Você vai trabalhar com Angular no front-end e com Java e Spring no back-end, sempre com a ajuda de gente mais experiente. Você não precisa dominar tudo isso. Precisa ter uma boa base, vontade de aprender e cuidado com o que entrega. Você será responsável por: Desenvolver e manter funcionalidades de aplicações web com Java (Spring Boot) e Angular, em tarefas de complexidade baixa a …",
+      "score": 60,
+      "skills_match": [
+        "Angular",
+        "Java"
+      ],
+      "lacunas": [
+        "Spring"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-03T05:00:48Z",
+      "ultima_vista": "2026-12-03",
+      "expirada": false
+    },
+    {
       "id": "25a624223bad267cc4b37f9cbf4e3962ba15e9a8",
       "titulo": "Fullstack Developer (Java & Angular) - SP",
       "empresa": "Decision group",
@@ -2176,27 +2199,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-26T13:02:01Z",
       "ultima_vista": "2026-10-29",
-      "expirada": true
-    },
-    {
-      "id": "9b7b7dc68ab59da38306d37155b5cd2a08747dfa",
-      "titulo": "Desenvolvedor Full Stack",
-      "empresa": "Curriculum.com.br",
-      "url": "https://www.adzuna.com.br/details/5941798238?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-10-25T22:01:50Z",
-      "descricao": "Pessoa Desenvolvedora Fullstack (Java/Angular) - Pleno/Sênior: Atuar no desenvolvimento de uma plataforma de automação de performance e inteligência artificial para o marketing digital; Implementar novas demandas e funcionalidades; Aprimorar a experiência do usuário; Sugerir e implementar melhorias funcionais e de arquitetura; Sugerir e implementar melhorias de segurança de acesso e dados. O que você precisa ter: Obrigatório experiência em desenvolvimento Java (versão 8); Obrigatório experiênci…",
-      "score": 60,
-      "skills_match": [
-        "Angular",
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T23:44:29Z",
-      "ultima_vista": "2026-10-27",
       "expirada": true
     },
     {
@@ -4428,6 +4430,31 @@
       "expirada": true
     },
     {
+      "id": "9b7b7dc68ab59da38306d37155b5cd2a08747dfa",
+      "titulo": "Desenvolvedor Full Stack",
+      "empresa": "Curriculum.com.br",
+      "url": "https://www.adzuna.com.br/details/5987003706?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-02T22:16:21Z",
+      "descricao": "Experiência em JavaScript; - Experiência em NodeJs; - Experiência em React js; - Conhecimento em AWS; - Conhecimento em AuroraDB. Desejáveis: - WCF; - C#. Local: Home Office Graduação Completa em TI; Experiência como ABAP em sustentação (AMS) e projetos de melhorias; Desejável Criação e manutenção de WorkFlow; PI/PO: conhecimento de criação/manutenção/monitoramento de interfaces PI/PO; Conhecimento em Interface Thomson Reuters com Mastersaf DW / Onesource / DFE Conhecimento Solução Fiscal Guepa…",
+      "score": 50,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "Node.js"
+      ],
+      "lacunas": [
+        "C#",
+        "AWS"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T23:44:29Z",
+      "ultima_vista": "2026-12-03",
+      "expirada": false
+    },
+    {
       "id": "f4e876d4f777695793bd3ba9e394e920c5d5e285",
       "titulo": "Desenvolvedor Fullstack",
       "empresa": "",
@@ -4999,6 +5026,31 @@
       "expirada": false
     },
     {
+      "id": "c99d26ce759136e6e33c92522593da1fa1cdadb3",
+      "titulo": "Desenvolvedor Fullstack - SP",
+      "empresa": "Innolevels",
+      "url": "https://www.adzuna.com.br/details/5986650904?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-02T16:33:05Z",
+      "descricao": "Estamos contratando Desenvolvedor Fullstack Sênior para atuar no desenvolvimento e manutenção de aplicações ponta a ponta, trabalhando tanto no front-end quanto no back-end, além de participar da definição de soluções arquiteturais e integrações. Requisitos: · Domínio de desenvolvimento Front-end e Back-end; · TypeScript e JavaScript; · React; · AWS; · Experiência com banco de dados não relacional, especialmente DynamoDB; · APIGEE e integração de APIs; · DevOps; · Metodologias ágeis (Scrum). Pr…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [
+        "AWS"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-06T05:00:40Z",
+      "ultima_vista": "2026-12-03",
+      "expirada": false
+    },
+    {
       "id": "172bd023e973d09021a5da7cfe52a89fc30fc2ec",
       "titulo": "Desenvolvedor .NET Pleno - SP",
       "empresa": "Rhf talentos",
@@ -5110,31 +5162,6 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T09:01:09Z",
-      "ultima_vista": "2026-12-02",
-      "expirada": false
-    },
-    {
-      "id": "c99d26ce759136e6e33c92522593da1fa1cdadb3",
-      "titulo": "Desenvolvedor Fullstack - SP",
-      "empresa": "Innolevels",
-      "url": "https://www.adzuna.com.br/details/5983498015?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-30T14:34:39Z",
-      "descricao": "Estamos contratando Desenvolvedor Fullstack Sênior para atuar no desenvolvimento e manutenção de aplicações ponta a ponta, trabalhando tanto no front-end quanto no back-end, além de participar da definição de soluções arquiteturais e integrações. Requisitos: · Domínio de desenvolvimento Front-end e Back-end; · TypeScript e JavaScript; · React; · AWS; · Experiência com banco de dados não relacional, especialmente DynamoDB; · APIGEE e integração de APIs; · DevOps; · Metodologias ágeis (Scrum). Pr…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-06T05:00:40Z",
       "ultima_vista": "2026-12-02",
       "expirada": false
     },
@@ -5759,6 +5786,27 @@
       "expirada": true
     },
     {
+      "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
+      "titulo": "Desenvolvedor(a) Frontend - Banco de Talentos",
+      "empresa": "Smart Sky Serviços Ltda",
+      "url": "https://www.adzuna.com.br/details/5965062502?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-13T22:04:22Z",
+      "descricao": "Sobre a oportunidade Estamos em busca de um(a) Desenvolvedor(a) Frontend para integrar nosso time de tecnologia, atuando no desenvolvimento, manutenção e evolução de aplicações web e mobile. Procuramos um profissional com sólida experiência em React e TypeScript, que tenha autonomia para propor soluções técnicas e interesse em trabalhar com produtos que envolvem regras de negócio complexas, integrações e diferentes contextos de utilização. Principais responsabilidades Desenvolver e evoluir apli…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-13T19:01:34Z",
+      "ultima_vista": "2026-12-03",
+      "expirada": false
+    },
+    {
       "id": "e1799ec9e7a2cd00b5310fb98845f1c283af68be",
       "titulo": "IT Analyst II (C#, Angular)",
       "empresa": "Banco Santander",
@@ -5778,40 +5826,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T18:16:57Z",
       "ultima_vista": "2026-11-20",
-      "expirada": false
-    },
-    {
-      "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
-      "titulo": "Desenvolvedor(A) Frontend - Banco De Talentos",
-      "empresa": "Smart Sky Serviços Ltda",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-frontend-banco-talentos-em-sao-paulo__12218394.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-13T06:29:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nSobre a oportunidade\nEstamos em busca de um(a) Desenvolvedor(a) Frontend para integrar nosso time de tecnologia, atuando no desenvolvimento, manutenção e evolução de aplicações web e mobile.\nProcuramos um profissional com sólida experiência em React e TypeScript, que tenha autonomia para propor soluções técnicas e interesse em trabalhar com produtos que envolvem regras de negócio complexas, integrações e diferentes contextos de utilização.\nPrincipais responsabilidades\nDesenvolver e evoluir aplicações utilizando React e TypeScript;\nCriar componentes reutilizáveis e interfaces responsivas;\nTrabalhar com gerenciamento de estado, consumo de APIs e formulários complexos;\nParticipar de decisões técnicas e da definição de soluções junto ao time;\nRealizar Code Reviews e contribuir para a qualidade e padronização do código;\nIdentificar e solucionar problemas de performance e experiência do usuário;\nDesenvolver e manter testes automatizados;\nColaborar com as equipes de Backend, Produto, QA, Design e demais áreas durante todo o ciclo de desenvolvimento.\nRequisitos e qualificações\nExperiência sólida com JavaScript e TypeScript;\nExperiência com React e seu ecossistema;\nConhecimento de componentes, Hooks e gerenciamento de estado;\nExperiência com consumo e integração de APIs REST;\nConhecimento de HTML, CSS e desenvolvimento responsivo;\nExperiência com Git, Pull Requests e Code Review;\nExperiência com testes automatizados;…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "Git"
-      ],
-      "lacunas": [
-        "React Native",
-        "Next.js",
-        "Redux",
-        "Tailwind",
-        "Docker",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-13T19:01:34Z",
-      "ultima_vista": "2026-12-03",
       "expirada": false
     },
     {
@@ -6628,26 +6642,6 @@
       "expirada": false
     },
     {
-      "id": "336d63ee842f8123b99bcbcef8a0a438854cb7d9",
-      "titulo": "React Developer - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5986990005?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Nova Iguaçu, Estado do Rio de Janeiro",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-02T22:14:23Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. React Developer at BairesDev Being a React Senior Developer in our Development Team is just like being a full-time problem solver. We expect your abilities to be a combina…",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-08T05:00:56Z",
-      "ultima_vista": "2026-12-03",
-      "expirada": false
-    },
-    {
       "id": "0e6864270fc6d2e998dae980bcf93002ee7ada65",
       "titulo": "React Native Developer - Remote Work",
       "empresa": "BairesDev",
@@ -6664,6 +6658,26 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T01:00:55Z",
+      "ultima_vista": "2026-12-03",
+      "expirada": false
+    },
+    {
+      "id": "336d63ee842f8123b99bcbcef8a0a438854cb7d9",
+      "titulo": "React Developer - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/5986989746?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Salvador, Bahia",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-02T22:14:21Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. React Developer at BairesDev Being a React Senior Developer in our Development Team is just like being a full-time problem solver. We expect your abilities to be a combina…",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-08T05:00:56Z",
       "ultima_vista": "2026-12-03",
       "expirada": false
     },
@@ -8901,6 +8915,24 @@
       "expirada": true
     },
     {
+      "id": "0136fec71485c436d83262d791bf1cdbdcd5c5cc",
+      "titulo": "Dobrador - AÇO INOX",
+      "empresa": "A INOX INDUSTRIA E COMERCIO LTDA",
+      "url": "https://www.adzuna.com.br/details/5960341847?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Guarulhos, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-10T10:18:30Z",
+      "descricao": "Área e especialização profissional: Industrial, Produção, Fábrica - Operador de Dobradeira Senioridade: Operacional Local de trabalho: Guarulhos, SP Regime de contratação de tipo Efetivo – CLT Jornada Período Integral Verificar medidas, ângulos e tolerâncias das peças produzidas. Inspecionar a qualidade das peças produzidas, identificando e corrigindo possíveis desvios. Manter a organização e limpeza do posto de trabalho. Auxiliar na movimentação e armazenamento de materiais quando necessário. …",
+      "score": 35,
+      "skills_match": [],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-09T15:01:45Z",
+      "ultima_vista": "2026-12-03",
+      "expirada": false
+    },
+    {
       "id": "313c4c146003ec84a14de63f0135776303a8bf8c",
       "titulo": "Líder Técnico Iii - Diversos Benefícios",
       "empresa": "Caderno Nacional",
@@ -8921,24 +8953,6 @@
       "data_coleta": "2026-09-15T23:29:36Z",
       "ultima_vista": "2026-11-11",
       "expirada": true
-    },
-    {
-      "id": "0136fec71485c436d83262d791bf1cdbdcd5c5cc",
-      "titulo": "Dobrador - AÇO INOX",
-      "empresa": "A INOX INDUSTRIA E COMERCIO LTDA",
-      "url": "https://www.infojobs.com.br/vaga-de-dobrador-aco-inox-em-sao-paulo__12198608.aspx",
-      "fonte": "infojobs",
-      "local": "Guarulhos - SP",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-09T13:06:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nVerificar medidas, ângulos e tolerâncias das peças produzidas.\r\nInspecionar a qualidade das peças produzidas, identificando e corrigindo possíveis desvios.\r\nManter a organização e limpeza do posto de trabalho.\r\nAuxiliar na movimentação e armazenamento de materiais quando necessário.\r\nInterpretar desenhos técnicos, ordens de produção e especificações de fabricação.\r\nDiferencial: Ter trabalhado com aço inox.\r\n\r\nHabilidades necessárias: Trabalho em equipe , proatividade, agilidade, atenção aos detalhes e precisão nas atividades executadas.\nNúmero de vagas:\n1\nTipo de contrato e Jornada:\nEfetivo – CLT - Período Integral\nÁrea Profissional:\nOperacional em Industrial, Produção, Fábrica - Operador de Dobradeira\nExigências\nEscolaridade Mínima:  Ensino Médio (2º Grau)\nValorizado\nExperiência desejada: Entre 1 e 3 anos\nPortuguês (Nativo)\nHabilidades\nagilidade\natenção aos detalhes\ncomprometimento\ndisciplina\nproatividade\ntrabalho em equipe\nBenefícios\nAssistência médica\nAssistência odontológica\nCesta básica\nParticipação nos lucros\nSeguro de Vida\nVale-transporte",
-      "score": 35,
-      "skills_match": [],
-      "lacunas": [],
-      "experiencia_exigida": 1,
-      "data_coleta": "2026-11-09T15:01:45Z",
-      "ultima_vista": "2026-12-03",
-      "expirada": false
     },
     {
       "id": "d602c4e4b8506d7ae413a450fa84aa0ca0b4cabc",
@@ -9013,6 +9027,28 @@
       "data_coleta": "2026-09-14T20:32:36Z",
       "ultima_vista": "2026-10-06",
       "expirada": true
+    },
+    {
+      "id": "41a0540dacad03aef755f2f522c39522d65532a6",
+      "titulo": "Freelance Project Manager (Software Consulting)",
+      "empresa": "pubGENIUS",
+      "url": "https://www.adzuna.com.br/details/5986740790?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-02T18:28:55Z",
+      "descricao": "pubGENIUS is a React.js Next.js agency and Ad Tech startup building products for clients across the US and Europe. We are a global team spread across more than 15 countries. We specialize in AI, fintech, Ad Tech, igaming, and healthcare, with work in e-commerce as well. We are looking for an experienced Freelance Project Manager who has strong product management instincts and knows how to run client engagements from first conversation to final delivery. This is an hourly-based contractor role …",
+      "score": 30,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [
+        "Next.js"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-03T05:01:09Z",
+      "ultima_vista": "2026-12-03",
+      "expirada": false
     },
     {
       "id": "94d060080c095bb485f5b72bbc97fab67d20fadf",
