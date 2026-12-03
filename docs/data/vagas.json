@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T05:03:00Z",
+  "atualizado_em": "2026-12-03T07:02:47Z",
   "total": 487,
   "vagas": [
     {
@@ -9094,6 +9094,39 @@
       "expirada": false
     },
     {
+      "id": "b7bd017e7e37e04084d862d975ebcebe0bf1046d",
+      "titulo": "Desenvolvedor(A) Full Stack .NET",
+      "empresa": "MONTANARI TECNOLOGIA",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-full-stack-net-em-sao-paulo__12198421.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "presencial",
+      "data_publicacao": "2026-12-02T14:04:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nEstamos em busca de um(a) desenvolvedor(a) Full Stack para atuar no desenvolvimento, manutenção e evolução de nossos sistemas, trabalhando tanto no backend quanto no frontend dentro do ecossistema Microsoft .NET. Você vai participar de todo o ciclo de desenvolvimento, desde o entendimento das necessidades do negócio até a entrega de soluções em produção.\nPrincipais responsabilidades\nDesenvolver e manter aplicações web em C# e .NET, cuidando tanto das regras de negócio quanto das interfaces com o usuário.\nCriar e consumir APIs REST.\nModelar, otimizar e manter bancos de dados SQL Server (queries, procedures, views e índices).\nAtuar na correção de bugs, melhorias de performance e evolução de sistemas existentes.\nColaborar com a equipe em revisões de código, boas práticas e documentação técnica.\nRequisitos\nExperiência sólida com C# e .NET (Framework e/ou .NET Core / .NET 6+).\nExperiência com desenvolvimento frontend em ASP.NET MVC, Razor Pages ou Blazor, além de HTML, CSS e JavaScript.\nBons conhecimentos em SQL Server (T-SQL, stored procedures, modelagem de dados e tuning de consultas).\nFamiliaridade com Entity Framework ou Dapper.\nExperiência com controle de versão (Git).\nDiferenciais\nConhecimento em VB.NET, especialmente para atuar na manutenção e migração de sistemas legados.\nExperiência com frameworks JavaScript (React).\nConhecimento em Azure, CI/CD ou testes automatizados.\nInformações adicionais:\nVaga modelo…",
+      "score": 30,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "APIs REST",
+        "SQL",
+        "Git"
+      ],
+      "lacunas": [
+        "C#",
+        ".NET",
+        "SQL Server",
+        "Azure",
+        "CI/CD",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-09T13:01:21Z",
+      "ultima_vista": "2026-12-03",
+      "expirada": false
+    },
+    {
       "id": "59e1a92439e1ece4b2533e5349efdce8034af51e",
       "titulo": "Desenvolvedor (a) Fullstack .NET React - Pleno",
       "empresa": "FCamara",
@@ -9639,39 +9672,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-01T01:00:55Z",
       "ultima_vista": "2026-11-27",
-      "expirada": false
-    },
-    {
-      "id": "b7bd017e7e37e04084d862d975ebcebe0bf1046d",
-      "titulo": "Desenvolvedor(A) Full Stack .NET",
-      "empresa": "MONTANARI TECNOLOGIA",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-full-stack-net-em-sao-paulo__12198421.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-11-25T05:45:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nEstamos em busca de um(a) desenvolvedor(a) Full Stack para atuar no desenvolvimento, manutenção e evolução de nossos sistemas, trabalhando tanto no backend quanto no frontend dentro do ecossistema Microsoft .NET. Você vai participar de todo o ciclo de desenvolvimento, desde o entendimento das necessidades do negócio até a entrega de soluções em produção.\nPrincipais responsabilidades\nDesenvolver e manter aplicações web em C# e .NET, cuidando tanto das regras de negócio quanto das interfaces com o usuário.\nCriar e consumir APIs REST.\nModelar, otimizar e manter bancos de dados SQL Server (queries, procedures, views e índices).\nAtuar na correção de bugs, melhorias de performance e evolução de sistemas existentes.\nColaborar com a equipe em revisões de código, boas práticas e documentação técnica.\nRequisitos\nExperiência sólida com C# e .NET (Framework e/ou .NET Core / .NET 6+).\nExperiência com desenvolvimento frontend em ASP.NET MVC, Razor Pages ou Blazor, além de HTML, CSS e JavaScript.\nBons conhecimentos em SQL Server (T-SQL, stored procedures, modelagem de dados e tuning de consultas).\nFamiliaridade com Entity Framework ou Dapper.\nExperiência com controle de versão (Git).\nDiferenciais\nConhecimento em VB.NET, especialmente para atuar na manutenção e migração de sistemas legados.\nExperiência com frameworks JavaScript (React).\nConhecimento em Azure, CI/CD ou testes automatizados.\nInformações adicionais:\nVaga modelo…",
-      "score": 30,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "SQL",
-        "Git"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "SQL Server",
-        "Azure",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-09T13:01:21Z",
-      "ultima_vista": "2026-12-03",
       "expirada": false
     },
     {
