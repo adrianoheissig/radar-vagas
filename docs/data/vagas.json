@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-03T19:02:54Z",
-  "total": 489,
+  "atualizado_em": "2026-12-03T21:02:45Z",
+  "total": 490,
   "vagas": [
     {
       "id": "f89d91ce5d0c112070758a154532cb9b3eab76a4",
@@ -11,7 +11,7 @@
       "local": "São Paulo - SP",
       "modalidade": "hibrido",
       "data_publicacao": "2026-12-03T06:51:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Uma das principais operadoras de Saúde do Brasil\nLocal de trabalho: Zona Sul São Paulo/SP.\nFormato: Híbrido\nJornada de trabalho: Segunda a quinta das 08:00 às 18:00 e sexta das 08:00 às 17:00.\n Principais atividades:\nDesenvolver, manter e evoluir aplicações e serviços corporativos utilizando Java 17+, Spring Boot 3.x, Spring Data JPA, Spring Security e Maven, garantindo aderência às especificações técnicas, regras de negócio, padrões de arquitetura, qualidade, segurança e performance definidos pela área;\nAtuar na análise, diagnóstico e correção de incidentes relacionados aos sistemas, APIs, integrações e rotinas do ecossistema SisAmil, contribuindo para o cumprimento dos SLAs e redução da recorrência de falhas;\nAtender requisições técnicas e melhorias de baixa e média complexidade, avaliando impacto, dependências, riscos, esforço, critérios de aceite e necessidade de alinhamento com arquitetura, segurança, infraestrutura ou áreas de negócio;\nParticipar de projetos de evolução tecnológica, regulatória e de negócio, apoiando a construção de APIs REST documentadas com OpenAPI/Swagger, integrações com Angular 17+ e React, rotinas em Oracle PL/SQL, mensageria com RabbitMQ, automações, componentes sistêmicos e artefatos necessários para entrega da solução;\nIdentificar oportunidades de melhoria técnica e operacional nos sistemas, propondo ajustes em código, APIs, integrações, consultas PL/SQL, perfo…",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Uma das principais operadoras de Saúde do Brasil\nLocal de trabalho: Zona Sul São Paulo/SP.\nFormato: Híbrido\nJornada de trabalho: Segunda a quinta das 08:00 às 18:00 e sexta das 08:00 às 17:00.\n Principais atividades:\nDesenvolver, manter e evoluir aplicações e serviços corporativos utilizando Java 17+, Spring Boot 3.x, Spring Data JPA, Spring Security e Maven, garantindo aderência às especificações técnicas, regras de negócio, padrões de arquitetura, qualidade, segurança e performance definidos pela área;\nAtuar na análise, diagnóstico e correção de incidentes relacionados aos sistemas, APIs, integrações e rotinas do ecossistema , contribuindo para o cumprimento dos SLAs e redução da recorrência de falhas;\nAtender requisições técnicas e melhorias de baixa e média complexidade, avaliando impacto, dependências, riscos, esforço, critérios de aceite e necessidade de alinhamento com arquitetura, segurança, infraestrutura ou áreas de negócio;\nParticipar de projetos de evolução tecnológica, regulatória e de negócio, apoiando a construção de APIs REST documentadas com OpenAPI/Swagger, integrações com Angular 17+ e React, rotinas em Oracle PL/SQL, mensageria com RabbitMQ, automações, componentes sistêmicos e artefatos necessários para entrega da solução;\nIdentificar oportunidades de melhoria técnica e operacional nos sistemas, propondo ajustes em código, APIs, integrações, consultas PL/SQL, performance,…",
       "score": 80,
       "skills_match": [
         "React",
@@ -32,7 +32,7 @@
         "Azure",
         "CI/CD"
       ],
-      "experiencia_exigida": 1,
+      "experiencia_exigida": 3,
       "data_coleta": "2026-12-03T19:01:38Z",
       "ultima_vista": "2026-12-03",
       "expirada": false
@@ -6621,6 +6621,32 @@
       "expirada": true
     },
     {
+      "id": "aa0a651de3b2fbc153fcc20a3d10cb5b5b9b01f9",
+      "titulo": "Analista Programador De Aplicações II - 100% Presencial",
+      "empresa": "NET2SOURCE",
+      "url": "https://www.infojobs.com.br/vaga-de-analista-programador-aplicacoes-ii-100-presencial-em-sao-paulo__12278720.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "presencial",
+      "data_publicacao": "2026-12-03T08:18:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nEstamos em busca de um(a) Applications Programmer Analyst II para atuar no desenvolvimento, manutenção e integração de sistemas e aplicações corporativas, contribuindo para a evolução de soluções tecnológicas e para a eficiência dos processos de negócio.\nO profissional será responsável por analisar, desenvolver, testar, depurar e implementar soluções de software, garantindo o funcionamento adequado dos serviços em ambiente produtivo. Também atuará em conjunto com usuários e equipes técnicas para compreender necessidades, identificar oportunidades de melhoria e transformar requisitos de negócio em soluções tecnológicas.\nPrincipais responsabilidades\nDesenvolver, revisar, analisar e modificar sistemas e aplicações de software.\nImplementar e manter serviços e aplicações em ambiente produtivo.\nDesenvolver e integrar APIs utilizando Python.\nTrabalhar com JavaScript, TypeScript e Node.js no desenvolvimento de soluções.\nAtuar com serviços e infraestrutura em nuvem AWS.\nRealizar testes, depuração (debugging), identificação e correção de problemas técnicos.\nParticipar de atividades de integração, configuração e testes de sistemas.\nAnalisar requisitos técnicos e funcionais, compreendendo as necessidades dos usuários.\nContribuir para a melhoria contínua da arquitetura, desempenho e confiabilidade das aplicações.\nDesenvolver scripts e automações utilizando Bash, quando necessário.\nTrabalhar de forma colaborativa com equip…",
+      "score": 40,
+      "skills_match": [
+        "TypeScript",
+        "JavaScript",
+        "Node.js"
+      ],
+      "lacunas": [
+        "Python",
+        "AWS",
+        "Inglês"
+      ],
+      "experiencia_exigida": 4,
+      "data_coleta": "2026-12-03T21:01:36Z",
+      "ultima_vista": "2026-12-03",
+      "expirada": false
+    },
+    {
       "id": "d3a5def5c5d54c3afe2bf6031b60ed1ad0a0b668",
       "titulo": "Desenvolvedor .NET",
       "empresa": "REPONTO GENTE E GESTÃO",
@@ -6647,7 +6673,7 @@
         "Kubernetes",
         "CI/CD"
       ],
-      "experiencia_exigida": 1,
+      "experiencia_exigida": 3,
       "data_coleta": "2026-12-03T19:01:38Z",
       "ultima_vista": "2026-12-03",
       "expirada": false
@@ -8715,7 +8741,7 @@
         "CI/CD",
         "Testes automatizados"
       ],
-      "experiencia_exigida": 1,
+      "experiencia_exigida": null,
       "data_coleta": "2026-09-30T15:01:52Z",
       "ultima_vista": "2026-12-03",
       "expirada": false
