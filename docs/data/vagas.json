@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-04T15:02:59Z",
-  "total": 490,
+  "atualizado_em": "2026-12-04T18:55:30Z",
+  "total": 491,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -5005,6 +5005,29 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:40Z",
+      "ultima_vista": "2026-12-04",
+      "expirada": false
+    },
+    {
+      "id": "e311f24c327850c695ed77b3b66e4014d2a24330",
+      "titulo": "Desenvolvedor(a) FullStack (C#, .NET e Angular) Pleno - São Paulo",
+      "empresa": "Deloitte",
+      "url": "https://www.adzuna.com.br/details/5989843198?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-04T14:25:08Z",
+      "descricao": "Você na Deloitte: Você terá a oportunidade de evoluir sua carreira na organização com o portfólio de serviços profissionais mais diversificado do mundo, atuando como Desenvolvedor(a) FullStack (C#, .NET e Angular) Pleno no time de Delivery Center. Na sua rotina, você irá: Desenvolver, manter e evoluir aplicações Full Stack, atuando tanto no frontend quanto no backend; Desenvolver serviços e aplicações utilizando .NET e C#; Criar e evoluir aplicações web utilizando Angular; Projetar, desenvolver…",
+      "score": 45,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [
+        "C#",
+        ".NET"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-04T18:53:32Z",
       "ultima_vista": "2026-12-04",
       "expirada": false
     },
