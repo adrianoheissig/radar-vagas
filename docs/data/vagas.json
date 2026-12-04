@@ -1,7 +1,37 @@
 {
-  "atualizado_em": "2026-12-04T05:02:54Z",
+  "atualizado_em": "2026-12-04T15:02:59Z",
   "total": 490,
   "vagas": [
+    {
+      "id": "178a792c231db2dc9af805af1976427ea879419a",
+      "titulo": "DESENVOLVEDORES JAVA/ANGULAR",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/5989583285?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-04T10:10:34Z",
+      "descricao": "Desenvolvedores JAVA/Angular Nível Sênior (4 vagas) - 90% remoto Sólida experiência com desenvolvimento utilizando JAVA e Angular; Experiência com Frameworks Java, como: Spring e Hibernate; Sólido conhecimento REST/SOAP e arquitetura de microsserviços; Experiência com frameworks de testes como JUnit, TestNG, Mockito ou Spock; Bancos de dados relacionais (Oracle, MySQL e SQL); Conhecimento prático no uso de tecnologias relacionadas à IA; Imprescindível inglês avançado/fluente; Desejável experiên…",
+      "score": 80,
+      "skills_match": [
+        "Angular",
+        "Java",
+        "APIs REST",
+        "Microsserviços",
+        "SQL",
+        "MySQL"
+      ],
+      "lacunas": [
+        "Spring",
+        "Oracle",
+        "Testes automatizados",
+        "Inglês"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-18T13:01:07Z",
+      "ultima_vista": "2026-12-04",
+      "expirada": false
+    },
     {
       "id": "f89d91ce5d0c112070758a154532cb9b3eab76a4",
       "titulo": "Desenvolvedor Java",
@@ -35,36 +65,6 @@
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-03T19:01:38Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
-    },
-    {
-      "id": "178a792c231db2dc9af805af1976427ea879419a",
-      "titulo": "DESENVOLVEDORES JAVA/ANGULAR",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5975039582?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-22T10:07:00Z",
-      "descricao": "Desenvolvedores JAVA/Angular Nível Sênior (4 vagas) - 90% remoto Sólida experiência com desenvolvimento utilizando JAVA e Angular; Experiência com Frameworks Java, como: Spring e Hibernate; Sólido conhecimento REST/SOAP e arquitetura de microsserviços; Experiência com frameworks de testes como JUnit, TestNG, Mockito ou Spock; Bancos de dados relacionais (Oracle, MySQL e SQL); Conhecimento prático no uso de tecnologias relacionadas à IA; Imprescindível inglês avançado/fluente; Desejável experiên…",
-      "score": 80,
-      "skills_match": [
-        "Angular",
-        "Java",
-        "APIs REST",
-        "Microsserviços",
-        "SQL",
-        "MySQL"
-      ],
-      "lacunas": [
-        "Spring",
-        "Oracle",
-        "Testes automatizados",
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-18T13:01:07Z",
-      "ultima_vista": "2026-11-25",
       "expirada": false
     },
     {
@@ -1115,11 +1115,11 @@
       "id": "6726963124bf3335e414a9b1ffe6575457eb40ea",
       "titulo": "DESENVOLVEDOR .NET",
       "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5975041856?utm_medium=api&utm_source=267e525f",
+      "url": "https://www.adzuna.com.br/details/5989585152?utm_medium=api&utm_source=267e525f",
       "fonte": "adzuna",
       "local": "Guarulhos, Estado de São Paulo",
       "modalidade": "hibrido",
-      "data_publicacao": "2026-11-22T10:07:14Z",
+      "data_publicacao": "2026-12-04T10:10:51Z",
       "descricao": "Desenvolvedor .NET Níveis Pleno e Sênior – Atuação híbrida Sólida experiência com desenvolvimento de software utilizando .NET e Angular; Vivência com Banco de dados SQL Server; Imprescindível Inglês Avançado; Atuação híbrida em Guarulhos/SP.",
       "score": 65,
       "skills_match": [
@@ -1132,7 +1132,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:36Z",
-      "ultima_vista": "2026-11-25",
+      "ultima_vista": "2026-12-04",
       "expirada": false
     },
     {
