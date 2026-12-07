@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T15:02:42Z",
+  "atualizado_em": "2026-12-07T19:02:58Z",
   "total": 481,
   "vagas": [
     {
@@ -6555,18 +6555,25 @@
         "TypeScript",
         "HTML",
         "CSS",
-        "APIs REST"
+        "APIs REST",
+        "Git",
+        "Clean Code"
       ],
       "lacunas": [
         "Redux",
         "Sass",
+        "Python",
         ".NET",
         "SQL Server",
-        "Testes automatizados"
+        "Redis",
+        "Docker",
+        "CI/CD",
+        "Testes automatizados",
+        "Inglês"
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-17T23:30:06Z",
-      "ultima_vista": "2026-12-03",
+      "ultima_vista": "2026-12-07",
       "expirada": false
     },
     {
