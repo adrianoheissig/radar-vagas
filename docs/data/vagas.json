@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-08T01:02:56Z",
-  "total": 480,
+  "atualizado_em": "2026-12-08T03:02:50Z",
+  "total": 481,
   "vagas": [
     {
       "id": "84da6d98d2b90eaf61d11bf1bed27d36cdbaa987",
@@ -2283,6 +2283,32 @@
       "expirada": true
     },
     {
+      "id": "94f288d8a2b7f4db2d1c20416739a880136b6be1",
+      "titulo": "Front-end Junior Analyst",
+      "empresa": "Santander",
+      "url": "https://www.adzuna.com.br/details/5993882646?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-07T22:16:13Z",
+      "descricao": "Front-end Junior Analyst Country: Brazil WHAT YOU WILL BE DOING Requisitos Imprescindíveis: - Conhecimentos com desenvolvimento de aplicações WEB - Conhecimentos com Javascrit HTML, CSS - Conhecimentos com Angular - Conhecimentos com Nodejs Requisitos Desejáveis: - Conhecimentos em Typescript. - Conhecimento em SPA e PWA - Conhecimento/Experiência com metodologias ágeis (Scrum). - Conhecimento em programação, utilizando chamadas REST e JSON. - Compreensão de layout criado por UX. - Conhecimento…",
+      "score": 55,
+      "skills_match": [
+        "Angular",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Node.js",
+        "APIs REST",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:31Z",
+      "ultima_vista": "2026-12-08",
+      "expirada": false
+    },
+    {
       "id": "135a3b472e905d277fd323bb06da70e94c2175cd",
       "titulo": "[Tecla T] Desenvolvedor(A) Full Stack Pleno - PJ | Híbrido Em São Paulo/SP",
       "empresa": "Empresa confidencial",
@@ -3771,32 +3797,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T23:36:51Z",
       "ultima_vista": "2026-11-12",
-      "expirada": true
-    },
-    {
-      "id": "94f288d8a2b7f4db2d1c20416739a880136b6be1",
-      "titulo": "Front-end Junior Analyst",
-      "empresa": "Santander",
-      "url": "https://www.adzuna.com.br/details/5959644736?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-09T22:05:30Z",
-      "descricao": "Front-end Junior Analyst Country: Brazil WHAT YOU WILL BE DOING Requisitos Imprescindíveis: - Conhecimentos com desenvolvimento de aplicações WEB - Conhecimentos com Javascrit HTML, CSS - Conhecimentos com Angular - Conhecimentos com Nodejs Requisitos Desejáveis: - Conhecimentos em Typescript. - Conhecimento em SPA e PWA - Conhecimento/Experiência com metodologias ágeis (Scrum). - Conhecimento em programação, utilizando chamadas REST e JSON. - Compreensão de layout criado por UX. - Conhecimento…",
-      "score": 55,
-      "skills_match": [
-        "Angular",
-        "TypeScript",
-        "HTML",
-        "CSS",
-        "Node.js",
-        "APIs REST",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:31Z",
-      "ultima_vista": "2026-11-11",
       "expirada": true
     },
     {
@@ -5929,27 +5929,6 @@
       "expirada": true
     },
     {
-      "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
-      "titulo": "Desenvolvedor(a) Frontend - Banco de Talentos",
-      "empresa": "Smart Sky Serviços Ltda",
-      "url": "https://www.adzuna.com.br/details/5965062502?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-13T22:04:22Z",
-      "descricao": "Sobre a oportunidade Estamos em busca de um(a) Desenvolvedor(a) Frontend para integrar nosso time de tecnologia, atuando no desenvolvimento, manutenção e evolução de aplicações web e mobile. Procuramos um profissional com sólida experiência em React e TypeScript, que tenha autonomia para propor soluções técnicas e interesse em trabalhar com produtos que envolvem regras de negócio complexas, integrações e diferentes contextos de utilização. Principais responsabilidades Desenvolver e evoluir apli…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-13T19:01:34Z",
-      "ultima_vista": "2026-12-08",
-      "expirada": false
-    },
-    {
       "id": "e1799ec9e7a2cd00b5310fb98845f1c283af68be",
       "titulo": "IT Analyst II (C#, Angular)",
       "empresa": "Banco Santander",
@@ -5970,6 +5949,40 @@
       "data_coleta": "2026-09-18T18:16:57Z",
       "ultima_vista": "2026-11-20",
       "expirada": true
+    },
+    {
+      "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
+      "titulo": "Desenvolvedor(A) Frontend - Banco De Talentos",
+      "empresa": "Smart Sky Serviços Ltda",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-frontend-banco-talentos-em-sao-paulo__12218394.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-13T06:29:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nSobre a oportunidade\nEstamos em busca de um(a) Desenvolvedor(a) Frontend para integrar nosso time de tecnologia, atuando no desenvolvimento, manutenção e evolução de aplicações web e mobile.\nProcuramos um profissional com sólida experiência em React e TypeScript, que tenha autonomia para propor soluções técnicas e interesse em trabalhar com produtos que envolvem regras de negócio complexas, integrações e diferentes contextos de utilização.\nPrincipais responsabilidades\nDesenvolver e evoluir aplicações utilizando React e TypeScript;\nCriar componentes reutilizáveis e interfaces responsivas;\nTrabalhar com gerenciamento de estado, consumo de APIs e formulários complexos;\nParticipar de decisões técnicas e da definição de soluções junto ao time;\nRealizar Code Reviews e contribuir para a qualidade e padronização do código;\nIdentificar e solucionar problemas de performance e experiência do usuário;\nDesenvolver e manter testes automatizados;\nColaborar com as equipes de Backend, Produto, QA, Design e demais áreas durante todo o ciclo de desenvolvimento.\nRequisitos e qualificações\nExperiência sólida com JavaScript e TypeScript;\nExperiência com React e seu ecossistema;\nConhecimento de componentes, Hooks e gerenciamento de estado;\nExperiência com consumo e integração de APIs REST;\nConhecimento de HTML, CSS e desenvolvimento responsivo;\nExperiência com Git, Pull Requests e Code Review;\nExperiência com testes automatizados;…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "APIs REST",
+        "Git"
+      ],
+      "lacunas": [
+        "React Native",
+        "Next.js",
+        "Redux",
+        "Tailwind",
+        "Docker",
+        "CI/CD",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-13T19:01:34Z",
+      "ultima_vista": "2026-12-08",
+      "expirada": false
     },
     {
       "id": "d6d6379e2e368682e0abc7efb0ea57add25260f9",
@@ -6587,6 +6600,50 @@
       "data_coleta": "2026-09-15T11:11:43Z",
       "ultima_vista": "2026-10-25",
       "expirada": true
+    },
+    {
+      "id": "213d0b04ce52bc92e16c72307deba6a00e776d4a",
+      "titulo": "Desenvolvedor Frontend Junior (25805)",
+      "empresa": "EVT",
+      "url": "https://www.adzuna.com.br/details/5993883554?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-07T22:16:20Z",
+      "descricao": "Atuação: remota - full time, no horário comercial - Período Indeterminado - Modelo de contratação: PJ ou Cooperado - Perfil Frontend JR - Conhecer ou ter atuado com react - Programas de incentivo a aprendizados (udemy) - Aulas de inglês corporativo com valores acessivos",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [
+        "Inglês"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:20Z",
+      "ultima_vista": "2026-12-08",
+      "expirada": false
+    },
+    {
+      "id": "7d526db4425fdd2723285264c534a68216a0344d",
+      "titulo": "[Tecla T] Desenvolvedor(a) Full Stack Pleno - PJ | Híbrido em São Paulo/SP",
+      "empresa": "Confidencial",
+      "url": "https://www.adzuna.com.br/details/5993860995?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-07T22:13:50Z",
+      "descricao": "Buscamos um(a) Desenvolvedor(a) Fullstack Pleno para desenvolver e manter funcionalidades da plataforma de viagens corporativas, colaborando com a equipe na entrega de soluções web e mobile confiáveis. Modelo de trabalho: Híbrido 2x por semana na região da Bela Vista – São Paulo/SP. Contratação: PJ Horário de trabalho: Comercial de Segunda a Sexta-feira Responsabilidades Implementar funcionalidades e correções no back-end .NET e no front-end React, contribuindo também parao aplicativo React Nat…",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [
+        ".NET"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-08T03:00:51Z",
+      "ultima_vista": "2026-12-08",
+      "expirada": false
     },
     {
       "id": "47d3be88d7333f0e40417599b25250e90bbe539a",
@@ -8288,28 +8345,6 @@
       "expirada": true
     },
     {
-      "id": "213d0b04ce52bc92e16c72307deba6a00e776d4a",
-      "titulo": "Desenvolvedor Frontend Junior (25805)",
-      "empresa": "EVT",
-      "url": "https://www.adzuna.com.br/details/5959645626?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-09T22:05:35Z",
-      "descricao": "Atuação: remota - full time, no horário comercial - Período Indeterminado - Modelo de contratação: PJ ou Cooperado - Perfil Frontend JR - Conhecer ou ter atuado com react - Programas de incentivo a aprendizados (udemy) - Aulas de inglês corporativo com valores acessivos",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:20Z",
-      "ultima_vista": "2026-11-11",
-      "expirada": true
-    },
-    {
       "id": "0fd576ed14f6d18932a6b63aa881941a48c18d94",
       "titulo": "3717: Full Stack Pleno (React C# / Arquitetura)",
       "empresa": "mazzatech",
@@ -8867,6 +8902,28 @@
       "expirada": true
     },
     {
+      "id": "313c4c146003ec84a14de63f0135776303a8bf8c",
+      "titulo": "Líder Técnico Iii - Diversos Benefícios",
+      "empresa": "Caderno Nacional",
+      "url": "https://www.adzuna.com.br/details/5993868255?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-07T22:14:23Z",
+      "descricao": "Líder Técnico III - Oportunidade | Líder Técnico III (React Native / Node.js) Estamos buscando um Líder Técnico III para atuar em um projeto desafiador, com foco em React Native e Node.js. 100% remoto Atuação com liderança técnica e desenvolvimento",
+      "score": 35,
+      "skills_match": [
+        "Node.js"
+      ],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-15T23:29:36Z",
+      "ultima_vista": "2026-12-08",
+      "expirada": false
+    },
+    {
       "id": "c37a70cb195c5a74e6d0a1b7275b0b417f8daf5f",
       "titulo": "Desenvolvedor Web - Sao Paulo",
       "empresa": "OEmprego - Vagas Brasil",
@@ -8997,28 +9054,6 @@
       "data_coleta": "2026-11-09T15:01:45Z",
       "ultima_vista": "2026-12-08",
       "expirada": false
-    },
-    {
-      "id": "313c4c146003ec84a14de63f0135776303a8bf8c",
-      "titulo": "Líder Técnico Iii - Diversos Benefícios",
-      "empresa": "Caderno Nacional",
-      "url": "https://www.adzuna.com.br/details/5959630540?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-09T22:03:51Z",
-      "descricao": "Líder Técnico III - Oportunidade | Líder Técnico III (React Native / Node.js) Estamos buscando um Líder Técnico III para atuar em um projeto desafiador, com foco em React Native e Node.js. 100% remoto Atuação com liderança técnica e desenvolvimento",
-      "score": 35,
-      "skills_match": [
-        "Node.js"
-      ],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-15T23:29:36Z",
-      "ultima_vista": "2026-11-11",
-      "expirada": true
     },
     {
       "id": "d602c4e4b8506d7ae413a450fa84aa0ca0b4cabc",
