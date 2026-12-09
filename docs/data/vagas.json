@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-09T13:03:05Z",
-  "total": 479,
+  "atualizado_em": "2026-12-09T19:03:03Z",
+  "total": 480,
   "vagas": [
     {
       "id": "84da6d98d2b90eaf61d11bf1bed27d36cdbaa987",
@@ -2308,6 +2308,56 @@
       "expirada": true
     },
     {
+      "id": "32658a9c8866d8d3e249f151f99305d91d5c50fb",
+      "titulo": "Angular Front-End Developer Mid | Remote",
+      "empresa": "Compass UOL",
+      "url": "https://www.adzuna.com.br/details/5996300877?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Brasil",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-09T14:24:58Z",
+      "descricao": "Description . Responsibilities Desenvolver soluções front‑end utilizando Angular com Material Design; Integrar aplicações com backend por meio de APIs REST; Construir interfaces com JavaScript (ES5/ES6), HTML5 e CSS3, utilizando frameworks como Bootstrap; Atuar na manutenção e evolução de aplicações com AngularJS, jQuery e Ajax; Garantir qualidade das entregas por meio de testes unitários e documentação técnica de front‑end. Prerequisites Experiência sólida com Angular (versões 1.5 ou superior)…",
+      "score": 55,
+      "skills_match": [
+        "Angular",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "APIs REST"
+      ],
+      "lacunas": [
+        "Bootstrap",
+        "jQuery",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-09T19:01:14Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
+      "id": "25a6c418c821b96e42e3cf00a9dbf3bba82c8e10",
+      "titulo": "Desenvolvedor(a) Full Stack Pleno (Java React)",
+      "empresa": "Groove Tech",
+      "url": "https://www.adzuna.com.br/details/5996297038?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-09T14:19:18Z",
+      "descricao": "Descrição Buscamos um(a) Desenvolvedor(a) Full Stack Pleno para um projeto estratégico da GrooveTech na área de integração e distribuição de dados industriais, em modelo remoto e full-time. Você vai atuar de ponta a ponta, do back-end ao front-end, na evolução e na sustentação de portais web, workflows e microsserviços que integram sistemas corporativos, incluindo ERP. Principais Atividades: Desenvolvimento Full Stack: construir e evoluir funcionalidades de ponta a ponta, com APIs em Java e int…",
+      "score": 55,
+      "skills_match": [
+        "React",
+        "Java",
+        "Microsserviços"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-29T16:50:44Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
       "id": "6062e0d381ad20eb1866b85373995cba5e900491",
       "titulo": "Software Engineer Frontend - Diversos Benefícios",
       "empresa": "Caderno Nacional",
@@ -3890,28 +3940,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-02T07:01:05Z",
       "ultima_vista": "2026-11-09",
-      "expirada": true
-    },
-    {
-      "id": "25a6c418c821b96e42e3cf00a9dbf3bba82c8e10",
-      "titulo": "Desenvolvedor(a) Full Stack Pleno (Java React)",
-      "empresa": "Groove Tech",
-      "url": "https://www.adzuna.com.br/details/5945894433?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-10-29T12:53:18Z",
-      "descricao": "Descrição Buscamos um(a) Desenvolvedor(a) Full Stack Pleno para um projeto estratégico da GrooveTech na área de integração e distribuição de dados industriais, em modelo remoto e full-time. Você vai atuar de ponta a ponta, do back-end ao front-end, na evolução e na sustentação de portais web, workflows e microsserviços que integram sistemas corporativos, incluindo ERP. Principais Atividades: Desenvolvimento Full Stack: construir e evoluir funcionalidades de ponta a ponta, com APIs em Java e int…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "Java",
-        "Microsserviços"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-29T16:50:44Z",
-      "ultima_vista": "2026-11-05",
       "expirada": true
     },
     {
@@ -5949,6 +5977,27 @@
       "expirada": true
     },
     {
+      "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
+      "titulo": "Desenvolvedor(a) Frontend - Banco de Talentos",
+      "empresa": "Smart Sky Serviços Ltda",
+      "url": "https://www.adzuna.com.br/details/5965062502?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-13T22:04:22Z",
+      "descricao": "Sobre a oportunidade Estamos em busca de um(a) Desenvolvedor(a) Frontend para integrar nosso time de tecnologia, atuando no desenvolvimento, manutenção e evolução de aplicações web e mobile. Procuramos um profissional com sólida experiência em React e TypeScript, que tenha autonomia para propor soluções técnicas e interesse em trabalhar com produtos que envolvem regras de negócio complexas, integrações e diferentes contextos de utilização. Principais responsabilidades Desenvolver e evoluir apli…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-13T19:01:34Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
       "id": "e1799ec9e7a2cd00b5310fb98845f1c283af68be",
       "titulo": "IT Analyst II (C#, Angular)",
       "empresa": "Banco Santander",
@@ -5969,40 +6018,6 @@
       "data_coleta": "2026-09-18T18:16:57Z",
       "ultima_vista": "2026-11-20",
       "expirada": true
-    },
-    {
-      "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
-      "titulo": "Desenvolvedor(A) Frontend - Banco De Talentos",
-      "empresa": "Smart Sky Serviços Ltda",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-frontend-banco-talentos-em-sao-paulo__12218394.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-13T06:29:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nSobre a oportunidade\nEstamos em busca de um(a) Desenvolvedor(a) Frontend para integrar nosso time de tecnologia, atuando no desenvolvimento, manutenção e evolução de aplicações web e mobile.\nProcuramos um profissional com sólida experiência em React e TypeScript, que tenha autonomia para propor soluções técnicas e interesse em trabalhar com produtos que envolvem regras de negócio complexas, integrações e diferentes contextos de utilização.\nPrincipais responsabilidades\nDesenvolver e evoluir aplicações utilizando React e TypeScript;\nCriar componentes reutilizáveis e interfaces responsivas;\nTrabalhar com gerenciamento de estado, consumo de APIs e formulários complexos;\nParticipar de decisões técnicas e da definição de soluções junto ao time;\nRealizar Code Reviews e contribuir para a qualidade e padronização do código;\nIdentificar e solucionar problemas de performance e experiência do usuário;\nDesenvolver e manter testes automatizados;\nColaborar com as equipes de Backend, Produto, QA, Design e demais áreas durante todo o ciclo de desenvolvimento.\nRequisitos e qualificações\nExperiência sólida com JavaScript e TypeScript;\nExperiência com React e seu ecossistema;\nConhecimento de componentes, Hooks e gerenciamento de estado;\nExperiência com consumo e integração de APIs REST;\nConhecimento de HTML, CSS e desenvolvimento responsivo;\nExperiência com Git, Pull Requests e Code Review;\nExperiência com testes automatizados;…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "Git"
-      ],
-      "lacunas": [
-        "React Native",
-        "Next.js",
-        "Redux",
-        "Tailwind",
-        "Docker",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-13T19:01:34Z",
-      "ultima_vista": "2026-12-09",
-      "expirada": false
     },
     {
       "id": "d6d6379e2e368682e0abc7efb0ea57add25260f9",
@@ -9014,16 +9029,16 @@
       "id": "0136fec71485c436d83262d791bf1cdbdcd5c5cc",
       "titulo": "Dobrador - AÇO INOX",
       "empresa": "A INOX INDUSTRIA E COMERCIO LTDA",
-      "url": "https://www.infojobs.com.br/vaga-de-dobrador-aco-inox-em-sao-paulo__12198608.aspx",
-      "fonte": "infojobs",
-      "local": "Guarulhos - SP",
+      "url": "https://www.adzuna.com.br/details/5960341847?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Guarulhos, Estado de São Paulo",
       "modalidade": "indefinido",
-      "data_publicacao": "2026-11-09T13:06:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nVerificar medidas, ângulos e tolerâncias das peças produzidas.\r\nInspecionar a qualidade das peças produzidas, identificando e corrigindo possíveis desvios.\r\nManter a organização e limpeza do posto de trabalho.\r\nAuxiliar na movimentação e armazenamento de materiais quando necessário.\r\nInterpretar desenhos técnicos, ordens de produção e especificações de fabricação.\r\nDiferencial: Ter trabalhado com aço inox.\r\n\r\nHabilidades necessárias: Trabalho em equipe , proatividade, agilidade, atenção aos detalhes e precisão nas atividades executadas.\nNúmero de vagas:\n1\nTipo de contrato e Jornada:\nEfetivo – CLT - Período Integral\nÁrea Profissional:\nOperacional em Industrial, Produção, Fábrica - Operador de Dobradeira\nExigências\nEscolaridade Mínima:  Ensino Médio (2º Grau)\nValorizado\nExperiência desejada: Entre 1 e 3 anos\nPortuguês (Nativo)\nHabilidades\nagilidade\natenção aos detalhes\ncomprometimento\ndisciplina\nproatividade\ntrabalho em equipe\nBenefícios\nAssistência médica\nAssistência odontológica\nCesta básica\nParticipação nos lucros\nSeguro de Vida\nVale-transporte",
+      "data_publicacao": "2026-11-10T10:18:30Z",
+      "descricao": "Área e especialização profissional: Industrial, Produção, Fábrica - Operador de Dobradeira Senioridade: Operacional Local de trabalho: Guarulhos, SP Regime de contratação de tipo Efetivo – CLT Jornada Período Integral Verificar medidas, ângulos e tolerâncias das peças produzidas. Inspecionar a qualidade das peças produzidas, identificando e corrigindo possíveis desvios. Manter a organização e limpeza do posto de trabalho. Auxiliar na movimentação e armazenamento de materiais quando necessário. …",
       "score": 35,
       "skills_match": [],
       "lacunas": [],
-      "experiencia_exigida": 1,
+      "experiencia_exigida": null,
       "data_coleta": "2026-11-09T15:01:45Z",
       "ultima_vista": "2026-12-09",
       "expirada": false
