@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T03:02:45Z",
+  "atualizado_em": "2026-12-09T05:02:47Z",
   "total": 479,
   "vagas": [
     {
@@ -2337,6 +2337,26 @@
       "expirada": false
     },
     {
+      "id": "38efef73e7c0d1272f608e4c0d97270321cf8ab6",
+      "titulo": "Full-Stack Angular Developer - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/5995207028?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Manaus, Amazonas",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-08T22:14:26Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. Full-stack Angular Developer at BairesDev What You'll Do: - Develop and implement highly-workload backend APIs and processes. - Build reusable components and front-end lib…",
+      "score": 55,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T23:37:03Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
       "id": "94f288d8a2b7f4db2d1c20416739a880136b6be1",
       "titulo": "Front-end Junior Analyst",
       "empresa": "Santander",
@@ -3512,26 +3532,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-21T07:01:15Z",
       "ultima_vista": "2026-11-19",
-      "expirada": true
-    },
-    {
-      "id": "38efef73e7c0d1272f608e4c0d97270321cf8ab6",
-      "titulo": "Full-Stack Angular Developer - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5969543229?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Salvador, Bahia",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-17T22:07:48Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. Full-stack Angular Developer at BairesDev What You'll Do: - Develop and implement highly-workload backend APIs and processes. - Build reusable components and front-end lib…",
-      "score": 55,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T23:37:03Z",
-      "ultima_vista": "2026-11-18",
       "expirada": true
     },
     {
@@ -5025,6 +5025,28 @@
       "expirada": false
     },
     {
+      "id": "d58ba4d864c49454b825e15f2b9214a3b42a6496",
+      "titulo": "Desenvolvedor Front-end Angular",
+      "empresa": "AM53 Tech Recruitment",
+      "url": "https://www.adzuna.com.br/details/5995213902?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-08T22:15:02Z",
+      "descricao": "Desenvolver e manter aplicações web responsivas, garantindo usabilidade e performance.Implementar componentes front end seguindo padrões e melhores práticas estabelecidas.Trabalhar junto a designers para transformar layouts e protótipos em código funcional.Participar de revisões de código e testes automatizados para assegurar a qualidade do software.Colaborar com equipes de back end e produto para integração e entrega contínua.Contribuir para a documentação técnica e melhoria contínua dos proce…",
+      "score": 45,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T23:36:54Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
       "id": "172bd023e973d09021a5da7cfe52a89fc30fc2ec",
       "titulo": "Desenvolvedor .NET Pleno - SP",
       "empresa": "Rhf talentos",
@@ -5926,6 +5948,27 @@
       "expirada": true
     },
     {
+      "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
+      "titulo": "Desenvolvedor(a) Frontend - Banco de Talentos",
+      "empresa": "Smart Sky Serviços Ltda",
+      "url": "https://www.adzuna.com.br/details/5965062502?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-13T22:04:22Z",
+      "descricao": "Sobre a oportunidade Estamos em busca de um(a) Desenvolvedor(a) Frontend para integrar nosso time de tecnologia, atuando no desenvolvimento, manutenção e evolução de aplicações web e mobile. Procuramos um profissional com sólida experiência em React e TypeScript, que tenha autonomia para propor soluções técnicas e interesse em trabalhar com produtos que envolvem regras de negócio complexas, integrações e diferentes contextos de utilização. Principais responsabilidades Desenvolver e evoluir apli…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-13T19:01:34Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
       "id": "e1799ec9e7a2cd00b5310fb98845f1c283af68be",
       "titulo": "IT Analyst II (C#, Angular)",
       "empresa": "Banco Santander",
@@ -5946,40 +5989,6 @@
       "data_coleta": "2026-09-18T18:16:57Z",
       "ultima_vista": "2026-11-20",
       "expirada": true
-    },
-    {
-      "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
-      "titulo": "Desenvolvedor(A) Frontend - Banco De Talentos",
-      "empresa": "Smart Sky Serviços Ltda",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-frontend-banco-talentos-em-sao-paulo__12218394.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-13T06:29:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nSobre a oportunidade\nEstamos em busca de um(a) Desenvolvedor(a) Frontend para integrar nosso time de tecnologia, atuando no desenvolvimento, manutenção e evolução de aplicações web e mobile.\nProcuramos um profissional com sólida experiência em React e TypeScript, que tenha autonomia para propor soluções técnicas e interesse em trabalhar com produtos que envolvem regras de negócio complexas, integrações e diferentes contextos de utilização.\nPrincipais responsabilidades\nDesenvolver e evoluir aplicações utilizando React e TypeScript;\nCriar componentes reutilizáveis e interfaces responsivas;\nTrabalhar com gerenciamento de estado, consumo de APIs e formulários complexos;\nParticipar de decisões técnicas e da definição de soluções junto ao time;\nRealizar Code Reviews e contribuir para a qualidade e padronização do código;\nIdentificar e solucionar problemas de performance e experiência do usuário;\nDesenvolver e manter testes automatizados;\nColaborar com as equipes de Backend, Produto, QA, Design e demais áreas durante todo o ciclo de desenvolvimento.\nRequisitos e qualificações\nExperiência sólida com JavaScript e TypeScript;\nExperiência com React e seu ecossistema;\nConhecimento de componentes, Hooks e gerenciamento de estado;\nExperiência com consumo e integração de APIs REST;\nConhecimento de HTML, CSS e desenvolvimento responsivo;\nExperiência com Git, Pull Requests e Code Review;\nExperiência com testes automatizados;…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "Git"
-      ],
-      "lacunas": [
-        "React Native",
-        "Next.js",
-        "Redux",
-        "Tailwind",
-        "Docker",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-13T19:01:34Z",
-      "ultima_vista": "2026-12-09",
-      "expirada": false
     },
     {
       "id": "d6d6379e2e368682e0abc7efb0ea57add25260f9",
@@ -6025,28 +6034,6 @@
       "data_coleta": "2026-11-12T07:00:50Z",
       "ultima_vista": "2026-12-09",
       "expirada": false
-    },
-    {
-      "id": "d58ba4d864c49454b825e15f2b9214a3b42a6496",
-      "titulo": "Desenvolvedor Front-end Angular",
-      "empresa": "AM53 Tech Recruitment",
-      "url": "https://www.adzuna.com.br/details/5960822415?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-10T22:03:56Z",
-      "descricao": "Desenvolver e manter aplicações web responsivas, garantindo usabilidade e performance.Implementar componentes front end seguindo padrões e melhores práticas estabelecidas.Trabalhar junto a designers para transformar layouts e protótipos em código funcional.Participar de revisões de código e testes automatizados para assegurar a qualidade do software.Colaborar com equipes de back end e produto para integração e entrega contínua.Contribuir para a documentação técnica e melhoria contínua dos proce…",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T23:36:54Z",
-      "ultima_vista": "2026-11-12",
-      "expirada": true
     },
     {
       "id": "b1f4d7ce75fd376c8ba48fafe90f270bacd85c88",
@@ -6574,6 +6561,106 @@
       "expirada": true
     },
     {
+      "id": "7fa3346baa2c8a35da705749c08cbf75a91b8190",
+      "titulo": "Junior/midlevel React Developer - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/5995210237?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Joinville, Santa Catarina",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-08T22:14:40Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. Being a Junior/MidLevel React Developer in our Development Team is just like being a full-time problem solver. We expect your abilities to be a combination of experience, …",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-14T23:49:20Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
+      "id": "2006ddcd3bccec17740d48e1e5c2df4532c733b5",
+      "titulo": "Typescript Developer - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/5995210331?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Santo André, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-08T22:14:40Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. We are looking for TypeScript Developers to join our Development team and participate in different projects made up of multicultural teams distributed throughout the world…",
+      "score": 40,
+      "skills_match": [
+        "TypeScript"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T23:37:08Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
+      "id": "01acac7bf620f843f2b1742f72e710ad1933e1e3",
+      "titulo": "Junior React Native Developer - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/5995207212?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Joinville, Santa Catarina",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-08T22:14:26Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. Junior React Native Developer at BairesDev What you will do - Implement user interfaces based on design specifications, ensuring compatibility across different devices. Wh…",
+      "score": 40,
+      "skills_match": [],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-17T14:50:20Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
+      "id": "1b5aff68cf99efacf3a27b21984d3ac41b3cffbc",
+      "titulo": "Mobile Engineer (React Native) -remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/5995207240?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Porto Alegre, Rio Grande do Sul",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-08T22:14:26Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. What You'll Do: - Integrate native modules and handle platform-specific configurations for both iOS and Android environments. - Leverage Expo and modern mobile development…",
+      "score": 40,
+      "skills_match": [],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-17T14:50:20Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
+      "id": "e10b18785fb1580db36f37b3c28701a413fd2292",
+      "titulo": "Engenheiro React Native - Trabalho Remoto",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/5995207233?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Porto Alegre, Rio Grande do Sul",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-08T22:14:26Z",
+      "descricao": "Há mais de 15 anos, a BairesDev® é líder em projetos tecnológicos. Entregamos soluções inovadoras para gigantes como Google e Rolls-Royce e as startups mais inovadoras do Vale do Silício. Temos uma equipe diversa de mais de 4.000 profissionais formada pelo Top 1% dos talentos de tecnologia do mundo, trabalhando remotamente em cargos de impacto global. Engenheiro React Native na BairesDev Ser um Engenheiro React Native em nossa Equipe de Desenvolvimento é como ser um solucionador de problemas em…",
+      "score": 40,
+      "skills_match": [],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-17T14:50:20Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
       "id": "213d0b04ce52bc92e16c72307deba6a00e776d4a",
       "titulo": "Desenvolvedor Frontend Junior (25805)",
       "empresa": "EVT",
@@ -6678,26 +6765,6 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-15T11:11:01Z",
-      "ultima_vista": "2026-12-08",
-      "expirada": false
-    },
-    {
-      "id": "7fa3346baa2c8a35da705749c08cbf75a91b8190",
-      "titulo": "Junior/midlevel React Developer - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5992796987?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-06T22:14:24Z",
-      "descricao": "Who We are BairesDev is proud to be the fastest-growing company in America. With people in five continents and world-class clients, we are only as strong as the multicultural teams at the heart of our business. To consistently deliver the highest quality solutions to our clients, we only hire the Top 1% of the best talents and nurture their professional growth on exciting projects. Junior/MidLevel React Developer at BairesDev Being a Junior/MidLevel React Developer in our Development Team is li…",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T23:49:20Z",
       "ultima_vista": "2026-12-08",
       "expirada": false
     },
@@ -7107,26 +7174,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-10T13:01:09Z",
       "ultima_vista": "2026-12-06",
-      "expirada": false
-    },
-    {
-      "id": "2006ddcd3bccec17740d48e1e5c2df4532c733b5",
-      "titulo": "Typescript Developer - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5990250488?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Teresina, Piaui",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-04T22:15:36Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. We are looking for TypeScript Developers to join our Development team and participate in different projects made up of multicultural teams distributed throughout the world…",
-      "score": 40,
-      "skills_match": [
-        "TypeScript"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T23:37:08Z",
-      "ultima_vista": "2026-12-05",
       "expirada": false
     },
     {
@@ -7618,26 +7665,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-26T19:01:00Z",
       "ultima_vista": "2026-12-09",
-      "expirada": false
-    },
-    {
-      "id": "01acac7bf620f843f2b1742f72e710ad1933e1e3",
-      "titulo": "Junior React Native Developer - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5978936006?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Joinville, Santa Catarina",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-25T22:11:43Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. Junior React Native Developer at BairesDev What you will do - Implement user interfaces based on design specifications, ensuring compatibility across different devices. Wh…",
-      "score": 40,
-      "skills_match": [],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-17T14:50:20Z",
-      "ultima_vista": "2026-11-27",
       "expirada": false
     },
     {
@@ -8297,46 +8324,6 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T23:37:05Z",
-      "ultima_vista": "2026-11-12",
-      "expirada": true
-    },
-    {
-      "id": "1b5aff68cf99efacf3a27b21984d3ac41b3cffbc",
-      "titulo": "Mobile Engineer (React Native) -remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5960817863?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Porto Alegre, Rio Grande do Sul",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-10T22:03:18Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. What You'll Do: - Integrate native modules and handle platform-specific configurations for both iOS and Android environments. - Leverage Expo and modern mobile development…",
-      "score": 40,
-      "skills_match": [],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-17T14:50:20Z",
-      "ultima_vista": "2026-11-12",
-      "expirada": true
-    },
-    {
-      "id": "e10b18785fb1580db36f37b3c28701a413fd2292",
-      "titulo": "Engenheiro React Native - Trabalho Remoto",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5960817870?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Porto Alegre, Rio Grande do Sul",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-10T22:03:18Z",
-      "descricao": "Há mais de 15 anos, a BairesDev® é líder em projetos tecnológicos. Entregamos soluções inovadoras para gigantes como Google e Rolls-Royce e as startups mais inovadoras do Vale do Silício. Temos uma equipe diversa de mais de 4.000 profissionais formada pelo Top 1% dos talentos de tecnologia do mundo, trabalhando remotamente em cargos de impacto global. Engenheiro React Native na BairesDev Ser um Engenheiro React Native em nossa Equipe de Desenvolvimento é como ser um solucionador de problemas em…",
-      "score": 40,
-      "skills_match": [],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-17T14:50:20Z",
       "ultima_vista": "2026-11-12",
       "expirada": true
     },
@@ -9013,16 +9000,16 @@
       "id": "0136fec71485c436d83262d791bf1cdbdcd5c5cc",
       "titulo": "Dobrador - AÇO INOX",
       "empresa": "A INOX INDUSTRIA E COMERCIO LTDA",
-      "url": "https://www.infojobs.com.br/vaga-de-dobrador-aco-inox-em-sao-paulo__12198608.aspx",
-      "fonte": "infojobs",
-      "local": "Guarulhos - SP",
+      "url": "https://www.adzuna.com.br/details/5960341847?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Guarulhos, Estado de São Paulo",
       "modalidade": "indefinido",
-      "data_publicacao": "2026-11-09T13:06:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nVerificar medidas, ângulos e tolerâncias das peças produzidas.\r\nInspecionar a qualidade das peças produzidas, identificando e corrigindo possíveis desvios.\r\nManter a organização e limpeza do posto de trabalho.\r\nAuxiliar na movimentação e armazenamento de materiais quando necessário.\r\nInterpretar desenhos técnicos, ordens de produção e especificações de fabricação.\r\nDiferencial: Ter trabalhado com aço inox.\r\n\r\nHabilidades necessárias: Trabalho em equipe , proatividade, agilidade, atenção aos detalhes e precisão nas atividades executadas.\nNúmero de vagas:\n1\nTipo de contrato e Jornada:\nEfetivo – CLT - Período Integral\nÁrea Profissional:\nOperacional em Industrial, Produção, Fábrica - Operador de Dobradeira\nExigências\nEscolaridade Mínima:  Ensino Médio (2º Grau)\nValorizado\nExperiência desejada: Entre 1 e 3 anos\nPortuguês (Nativo)\nHabilidades\nagilidade\natenção aos detalhes\ncomprometimento\ndisciplina\nproatividade\ntrabalho em equipe\nBenefícios\nAssistência médica\nAssistência odontológica\nCesta básica\nParticipação nos lucros\nSeguro de Vida\nVale-transporte",
+      "data_publicacao": "2026-11-10T10:18:30Z",
+      "descricao": "Área e especialização profissional: Industrial, Produção, Fábrica - Operador de Dobradeira Senioridade: Operacional Local de trabalho: Guarulhos, SP Regime de contratação de tipo Efetivo – CLT Jornada Período Integral Verificar medidas, ângulos e tolerâncias das peças produzidas. Inspecionar a qualidade das peças produzidas, identificando e corrigindo possíveis desvios. Manter a organização e limpeza do posto de trabalho. Auxiliar na movimentação e armazenamento de materiais quando necessário. …",
       "score": 35,
       "skills_match": [],
       "lacunas": [],
-      "experiencia_exigida": 1,
+      "experiencia_exigida": null,
       "data_coleta": "2026-11-09T15:01:45Z",
       "ultima_vista": "2026-12-09",
       "expirada": false
@@ -9062,6 +9049,97 @@
       "data_coleta": "2026-10-06T21:01:39Z",
       "ultima_vista": "2026-10-27",
       "expirada": true
+    },
+    {
+      "id": "42e7ff1f3ad16ca1912c0cf6165d155dd9cdf0de",
+      "titulo": "Desenvolvedor(a) Java Júnior",
+      "empresa": "Confitec",
+      "url": "https://www.adzuna.com.br/details/5995241162?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-08T22:17:42Z",
+      "descricao": "Você fará parte de um time de desenvolvedores extremamente qualificado, fortemente orientado a resultados. Você será parte vital na manutenção de nossos softwares, trabalhando com boas práticas de desenvolvimento em um ambiente dinâmico que incentiva a autonomia e o aprendizado constante. Somos especialistas em softwares voltados ao mercado segurador. Estamos ajudando a impulsionar a transformação no setor de seguros no Brasil. Estamos presentes em São Paulo e Rio de Janeiro, duas das principai…",
+      "score": 30,
+      "skills_match": [
+        "Java"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-17T14:50:17Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
+      "id": "f4d9766175864c3595bb78037afd8da643986490",
+      "titulo": "Desenvolvedor Mobile",
+      "empresa": "Connect Sistemas Integrado Eireli",
+      "url": "https://www.adzuna.com.br/details/5995241072?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-08T22:17:42Z",
+      "descricao": "Será responsável por atuar, junto a uma equipe, no desenvolvimento de aplicativos ou sistemas para dispositivos móveis, seja programando de forma nativa ou por meio de outras linguagens; Realiza elaboração de requisitos e da programação aplicativos mobile, desenvolve, testa e implementa. Elabora e orienta atividades de correção e manutenção dos programas; - Experiência prévia com Git Conhecimentos REACT-NATIVE Sólidos conhecimentos em orientação a objetos (Herança, interface, encapsulamento e p…",
+      "score": 30,
+      "skills_match": [
+        "Git"
+      ],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-17T14:50:17Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
+      "id": "2cd02c513a6d8fd834f3f0bf79be43a98ecdc871",
+      "titulo": "Desenvolvedor(a) React Native",
+      "empresa": "Bravi",
+      "url": "https://www.adzuna.com.br/details/5995238609?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-08T22:17:25Z",
+      "descricao": "Quer fazer parte de um time f*da?: Somos uma startup que vem crescendo rapidamente e desenvolvendo softwares para clientes nacionais e internacionais. Procuramos alguém que seja inteligente o bastante para entender que nunca sabemos tudo! Sempre temos mais o que aprender. É assim, aprendendo e colaborando, que criamos softwares e experiências únicas! Estamos à procura de profissionais criativos e proativos que queiram desenvolver um trabalho de qualidade na área de desenvolvimento. Requisitos N…",
+      "score": 30,
+      "skills_match": [],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T23:36:54Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
+      "id": "56b4f2da884debf026cc6d46a4f9ec16871a9d16",
+      "titulo": "Desenvolvedor Fullstack PHP Pleno",
+      "empresa": "innolevels",
+      "url": "https://www.adzuna.com.br/details/5995238391?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-08T22:17:24Z",
+      "descricao": "Estamos contratando Desenvolvedor Fullstack PHP Pleno para funcionalidades com qualidade e manutenibilidade para projetos de transformação digital, desenvolvendo ferramentas inovadoras para entregar a melhor experiência para os usuários da plataforma de uma grande empresa. Entendemos que para essa evolução, é necessário o conhecimento em: - PHP; - Implantação do pipeline de CI/CD; - HTML, CSS, Java Script; - Frameworks MVC (Laravel, Zend, Java Spring, etc) - Padrão REST e testes automatizados (…",
+      "score": 30,
+      "skills_match": [
+        "HTML",
+        "CSS",
+        "Java",
+        "APIs REST"
+      ],
+      "lacunas": [
+        "Spring",
+        "PHP",
+        "Laravel",
+        "CI/CD",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T23:36:43Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
     },
     {
       "id": "94d060080c095bb485f5b72bbc97fab67d20fadf",
@@ -10619,97 +10697,6 @@
       "data_coleta": "2026-11-11T17:49:42Z",
       "ultima_vista": "2026-12-09",
       "expirada": false
-    },
-    {
-      "id": "42e7ff1f3ad16ca1912c0cf6165d155dd9cdf0de",
-      "titulo": "Desenvolvedor(a) Java Júnior",
-      "empresa": "Confitec",
-      "url": "https://www.adzuna.com.br/details/5960843057?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-10T22:06:36Z",
-      "descricao": "Você fará parte de um time de desenvolvedores extremamente qualificado, fortemente orientado a resultados. Você será parte vital na manutenção de nossos softwares, trabalhando com boas práticas de desenvolvimento em um ambiente dinâmico que incentiva a autonomia e o aprendizado constante. Somos especialistas em softwares voltados ao mercado segurador. Estamos ajudando a impulsionar a transformação no setor de seguros no Brasil. Estamos presentes em São Paulo e Rio de Janeiro, duas das principai…",
-      "score": 30,
-      "skills_match": [
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-17T14:50:17Z",
-      "ultima_vista": "2026-11-12",
-      "expirada": true
-    },
-    {
-      "id": "f4d9766175864c3595bb78037afd8da643986490",
-      "titulo": "Desenvolvedor Mobile",
-      "empresa": "Connect Sistemas Integrado Eireli",
-      "url": "https://www.adzuna.com.br/details/5960842979?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-10T22:06:35Z",
-      "descricao": "Será responsável por atuar, junto a uma equipe, no desenvolvimento de aplicativos ou sistemas para dispositivos móveis, seja programando de forma nativa ou por meio de outras linguagens; Realiza elaboração de requisitos e da programação aplicativos mobile, desenvolve, testa e implementa. Elabora e orienta atividades de correção e manutenção dos programas; - Experiência prévia com Git Conhecimentos REACT-NATIVE Sólidos conhecimentos em orientação a objetos (Herança, interface, encapsulamento e p…",
-      "score": 30,
-      "skills_match": [
-        "Git"
-      ],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-17T14:50:17Z",
-      "ultima_vista": "2026-11-12",
-      "expirada": true
-    },
-    {
-      "id": "2cd02c513a6d8fd834f3f0bf79be43a98ecdc871",
-      "titulo": "Desenvolvedor(a) React Native",
-      "empresa": "Bravi",
-      "url": "https://www.adzuna.com.br/details/5960840914?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-10T22:06:20Z",
-      "descricao": "Quer fazer parte de um time f*da?: Somos uma startup que vem crescendo rapidamente e desenvolvendo softwares para clientes nacionais e internacionais. Procuramos alguém que seja inteligente o bastante para entender que nunca sabemos tudo! Sempre temos mais o que aprender. É assim, aprendendo e colaborando, que criamos softwares e experiências únicas! Estamos à procura de profissionais criativos e proativos que queiram desenvolver um trabalho de qualidade na área de desenvolvimento. Requisitos N…",
-      "score": 30,
-      "skills_match": [],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T23:36:54Z",
-      "ultima_vista": "2026-11-12",
-      "expirada": true
-    },
-    {
-      "id": "56b4f2da884debf026cc6d46a4f9ec16871a9d16",
-      "titulo": "Desenvolvedor Fullstack PHP Pleno",
-      "empresa": "innolevels",
-      "url": "https://www.adzuna.com.br/details/5960840726?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-10T22:06:18Z",
-      "descricao": "Estamos contratando Desenvolvedor Fullstack PHP Pleno para funcionalidades com qualidade e manutenibilidade para projetos de transformação digital, desenvolvendo ferramentas inovadoras para entregar a melhor experiência para os usuários da plataforma de uma grande empresa. Entendemos que para essa evolução, é necessário o conhecimento em: - PHP; - Implantação do pipeline de CI/CD; - HTML, CSS, Java Script; - Frameworks MVC (Laravel, Zend, Java Spring, etc) - Padrão REST e testes automatizados (…",
-      "score": 30,
-      "skills_match": [
-        "HTML",
-        "CSS",
-        "Java",
-        "APIs REST"
-      ],
-      "lacunas": [
-        "Spring",
-        "PHP",
-        "Laravel",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T23:36:43Z",
-      "ultima_vista": "2026-11-12",
-      "expirada": true
     },
     {
       "id": "0a1b596061af41a5a6fc50f622e31f8962f2024e",
