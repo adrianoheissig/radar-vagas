@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T19:03:03Z",
+  "atualizado_em": "2026-12-09T21:03:00Z",
   "total": 480,
   "vagas": [
     {
@@ -2456,7 +2456,6 @@
         "C#",
         ".NET",
         "PostgreSQL",
-        "Redis",
         "Docker",
         "Testes automatizados"
       ],
@@ -5220,6 +5219,31 @@
       "expirada": false
     },
     {
+      "id": "32bf2c2005e20c2653552c43876789b2fc14016c",
+      "titulo": "Desenvolvedor .NET Pleno",
+      "empresa": "RHF Talentos Matriz",
+      "url": "https://www.adzuna.com.br/details/5988336427?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-03T14:25:53Z",
+      "descricao": "O profissional participará diretamente da evolução da plataforma da empresa, ajudando no desenvolvimento, sustentação e contribuindo para o desenvolvimento de soluções utilizadas em operações estratégicas de mercado com elevados requisitos de segurança, performance e escalabilidade. Segmento: Plataforma modelo SaaS para área de Inteligência de Mercado Tecnologias Obrigatórias C# .NET 10 Core Angular SPA v20 SQL Server Modelagem de Banco de Dados Stored Procedures Views Azure DevOps Diferenciais…",
+      "score": 45,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [
+        "C#",
+        ".NET",
+        "SQL Server",
+        "Azure"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-02T07:47:56Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
       "id": "59b1e9e53ba8e2cc0f88268f0fc6d18f214d50fb",
       "titulo": "DESENVOLVEDOR FULL-STACK - CLAUDE CODE, NEXT.JS",
       "empresa": "",
@@ -5314,31 +5338,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T05:00:40Z",
       "ultima_vista": "2026-12-05",
-      "expirada": false
-    },
-    {
-      "id": "32bf2c2005e20c2653552c43876789b2fc14016c",
-      "titulo": "Desenvolvedor .NET Pleno",
-      "empresa": "RHF Talentos Matriz",
-      "url": "https://www.adzuna.com.br/details/5985470850?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-01T22:11:41Z",
-      "descricao": "O profissional participará diretamente da evolução da plataforma da empresa, ajudando no desenvolvimento, sustentação e contribuindo para o desenvolvimento de soluções utilizadas em operações estratégicas de mercado com elevados requisitos de segurança, performance e escalabilidade. Segmento: Plataforma modelo SaaS para área de Inteligência de Mercado Tecnologias Obrigatórias C# .NET 10 Core Angular SPA v20 SQL Server Modelagem de Banco de Dados Stored Procedures Views Azure DevOps Diferenciais…",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "SQL Server",
-        "Azure"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-12-02T07:47:56Z",
-      "ultima_vista": "2026-12-09",
       "expirada": false
     },
     {
