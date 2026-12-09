@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T05:02:47Z",
+  "atualizado_em": "2026-12-09T07:03:02Z",
   "total": 479,
   "vagas": [
     {
@@ -2406,12 +2406,13 @@
         "C#",
         ".NET",
         "PostgreSQL",
+        "Redis",
         "Docker",
         "Testes automatizados"
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-07T21:01:52Z",
-      "ultima_vista": "2026-12-08",
+      "ultima_vista": "2026-12-09",
       "expirada": false
     },
     {
@@ -5234,7 +5235,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-04T05:01:05Z",
-      "ultima_vista": "2026-12-05",
+      "ultima_vista": "2026-12-09",
       "expirada": false
     },
     {
@@ -5309,7 +5310,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-02T07:47:56Z",
-      "ultima_vista": "2026-12-05",
+      "ultima_vista": "2026-12-09",
       "expirada": false
     },
     {
@@ -6561,6 +6562,33 @@
       "expirada": true
     },
     {
+      "id": "12e5a2ade7cd88f7ab1f0f74d2472fd936854b24",
+      "titulo": "Desenvolvedor Full Stack Junior",
+      "empresa": "Darez Atividades de Internet e Comercio de Acessorios Ltda",
+      "url": "https://www.adzuna.com.br/details/5995238387?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-08T22:17:24Z",
+      "descricao": "Descrição da Vaga Principais responsabilidades Experiência no desenvolvimento de APIs; - Conhecimento de JavaScript puro, TypeScript e PHP; - Experiência na integração com APIs de terceiros; - Conhecimentos de banco de dados relacional (MySQL) e noSql (MongoDB) - Conhecimento com ORMs (eg. TypeORM) - Experiência com os serviços da AWS (RDS, ElasticBeanstalk, Lamdas, etc) - Conhecimento de serverless e API Gateway - Ferramentas e processos de versionamento com Git; - Preocupação constante com a…",
+      "score": 40,
+      "skills_match": [
+        "TypeScript",
+        "JavaScript",
+        "MySQL",
+        "Git"
+      ],
+      "lacunas": [
+        "PHP",
+        "MongoDB",
+        "AWS"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T23:37:05Z",
+      "ultima_vista": "2026-12-09",
+      "expirada": false
+    },
+    {
       "id": "7fa3346baa2c8a35da705749c08cbf75a91b8190",
       "titulo": "Junior/midlevel React Developer - Remote Work",
       "empresa": "BairesDev",
@@ -7195,7 +7223,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-04T05:00:54Z",
-      "ultima_vista": "2026-12-05",
+      "ultima_vista": "2026-12-09",
       "expirada": false
     },
     {
@@ -8299,33 +8327,6 @@
       "data_coleta": "2026-11-11T13:01:43Z",
       "ultima_vista": "2026-12-09",
       "expirada": false
-    },
-    {
-      "id": "12e5a2ade7cd88f7ab1f0f74d2472fd936854b24",
-      "titulo": "Desenvolvedor Full Stack Junior",
-      "empresa": "Darez Atividades de Internet e Comercio de Acessorios Ltda",
-      "url": "https://www.adzuna.com.br/details/5960840725?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-10T22:06:18Z",
-      "descricao": "Descrição da Vaga Principais responsabilidades Experiência no desenvolvimento de APIs; - Conhecimento de JavaScript puro, TypeScript e PHP; - Experiência na integração com APIs de terceiros; - Conhecimentos de banco de dados relacional (MySQL) e noSql (MongoDB) - Conhecimento com ORMs (eg. TypeORM) - Experiência com os serviços da AWS (RDS, ElasticBeanstalk, Lamdas, etc) - Conhecimento de serverless e API Gateway - Ferramentas e processos de versionamento com Git; - Preocupação constante com a…",
-      "score": 40,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript",
-        "MySQL",
-        "Git"
-      ],
-      "lacunas": [
-        "PHP",
-        "MongoDB",
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T23:37:05Z",
-      "ultima_vista": "2026-11-12",
-      "expirada": true
     },
     {
       "id": "0fd576ed14f6d18932a6b63aa881941a48c18d94",
