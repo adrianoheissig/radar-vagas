@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-10T07:02:53Z",
-  "total": 473,
+  "atualizado_em": "2026-12-10T09:02:45Z",
+  "total": 474,
   "vagas": [
     {
       "id": "84da6d98d2b90eaf61d11bf1bed27d36cdbaa987",
@@ -2475,7 +2475,6 @@
         "C#",
         ".NET",
         "PostgreSQL",
-        "Redis",
         "Docker",
         "Testes automatizados"
       ],
@@ -9116,6 +9115,28 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T11:02:23Z",
+      "ultima_vista": "2026-12-10",
+      "expirada": false
+    },
+    {
+      "id": "4e50c2c4367860a0377e75540a4c48cf702eb7f0",
+      "titulo": "[Tecla T] Desenvolvedor(a) Full Stack Pleno - PJ | Híbrido em São Paulo/SP",
+      "empresa": "Tecla T",
+      "url": "https://www.adzuna.com.br/details/5996311506?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Morro dos Ingleses, Zona Sul",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-09T14:49:05Z",
+      "descricao": "Buscamos um(a) Desenvolvedor(a) Fullstack Pleno para desenvolver e manter funcionalidades da plataforma de viagens corporativas, colaborando com a equipe na entrega de soluções web e mobile confiáveis. Modelo de trabalho: Híbrido 2x por semana na região da Bela Vista – São Paulo/SP. Contratação: PJ Horário de trabalho: Comercial de Segunda a Sexta-feira Responsabilidades Implementar funcionalidades e correções no back-end .NET e no front-end React, contribuindo também parao aplicativo React Nat…",
+      "score": 30,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [
+        ".NET"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-10T09:00:44Z",
       "ultima_vista": "2026-12-10",
       "expirada": false
     },
