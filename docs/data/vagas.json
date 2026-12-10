@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T17:02:56Z",
+  "atualizado_em": "2026-12-10T19:02:49Z",
   "total": 474,
   "vagas": [
     {
@@ -2504,7 +2504,6 @@
         "C#",
         ".NET",
         "PostgreSQL",
-        "Redis",
         "Docker",
         "Testes automatizados"
       ],
