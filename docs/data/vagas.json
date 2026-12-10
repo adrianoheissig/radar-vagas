@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T09:02:45Z",
+  "atualizado_em": "2026-12-10T11:02:50Z",
   "total": 474,
   "vagas": [
     {
@@ -2327,6 +2327,35 @@
       "expirada": false
     },
     {
+      "id": "b3e69e9249f242ca8555f4d6d6f27e6c28c13d92",
+      "titulo": "Dev Nodejs/angular",
+      "empresa": "CBYK",
+      "url": "https://www.adzuna.com.br/details/5996741452?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-09T22:17:43Z",
+      "descricao": "Desenvolvimento de aplicações em NodeJS e TypeScript; Experiência com microsserviços, DevOps, Docker e Kubernetes. Design de APIs REST Manutenção de sistemas para correção de falhas/erros; Sugerir melhorias; Atuar como parte da equipe ágil; Desenvolver, implantar e operar aplicações na cultura DevOps(Jenkins, Pipeline scripts); Otimizar a aplicação para melhor velocidade e escalabilidade; Criar código e bibliotecas reutilizáveis para uso futuro; Colaborar com outros membros da equipe, Engenheir…",
+      "score": 55,
+      "skills_match": [
+        "Angular",
+        "TypeScript",
+        "Node.js",
+        "APIs REST",
+        "Microsserviços",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [
+        "Docker",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-18T11:02:32Z",
+      "ultima_vista": "2026-12-10",
+      "expirada": false
+    },
+    {
       "id": "32658a9c8866d8d3e249f151f99305d91d5c50fb",
       "titulo": "Angular Front-End Developer Mid | Remote",
       "empresa": "Compass UOL",
@@ -3820,35 +3849,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T23:00:52Z",
       "ultima_vista": "2026-11-14",
-      "expirada": true
-    },
-    {
-      "id": "b3e69e9249f242ca8555f4d6d6f27e6c28c13d92",
-      "titulo": "Dev Nodejs/angular",
-      "empresa": "CBYK",
-      "url": "https://www.adzuna.com.br/details/5962339257?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-11T22:06:46Z",
-      "descricao": "Desenvolvimento de aplicações em NodeJS e TypeScript; Experiência com microsserviços, DevOps, Docker e Kubernetes. Design de APIs REST Manutenção de sistemas para correção de falhas/erros; Sugerir melhorias; Atuar como parte da equipe ágil; Desenvolver, implantar e operar aplicações na cultura DevOps(Jenkins, Pipeline scripts); Otimizar a aplicação para melhor velocidade e escalabilidade; Criar código e bibliotecas reutilizáveis para uso futuro; Colaborar com outros membros da equipe, Engenheir…",
-      "score": 55,
-      "skills_match": [
-        "Angular",
-        "TypeScript",
-        "Node.js",
-        "APIs REST",
-        "Microsserviços",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Docker",
-        "Kubernetes",
-        "CI/CD"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-18T11:02:32Z",
-      "ultima_vista": "2026-11-13",
       "expirada": true
     },
     {
