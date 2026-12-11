@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-11T21:02:51Z",
-  "total": 472,
+  "atualizado_em": "2026-12-11T23:02:57Z",
+  "total": 473,
   "vagas": [
     {
       "id": "84da6d98d2b90eaf61d11bf1bed27d36cdbaa987",
@@ -4987,6 +4987,26 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:40Z",
       "ultima_vista": "2026-12-04",
+      "expirada": false
+    },
+    {
+      "id": "d6e7f66390b07389e0795fbefa36a538d2117bf6",
+      "titulo": "Dev Front-end Angular",
+      "empresa": "Mjv Innovation",
+      "url": "https://www.adzuna.com.br/details/5999982482?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-11T14:25:37Z",
+      "descricao": "Sobre a MJV Ser MJVer é estar em um dos melhores lugares para trabalhar. Acreditamos que a evolução começa de dentro para fora — por isso, promovemos um ambiente colaborativo, acolhedor, plural e com forte senso de pertencimento. Aqui, conquistas e crescimento acontecem em conjunto, com autonomia, criatividade e inovação. Somos MJV! Sobre o Projeto Você atuará em um projeto estratégico para uma instituição financeira de grande porte e referência no mercado nacional e internacional. A solução…",
+      "score": 45,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-11T23:01:11Z",
+      "ultima_vista": "2026-12-11",
       "expirada": false
     },
     {
