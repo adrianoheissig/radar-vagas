@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-12T17:02:51Z",
-  "total": 474,
+  "atualizado_em": "2026-12-12T19:02:51Z",
+  "total": 475,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -2341,6 +2341,28 @@
       "data_coleta": "2026-09-19T21:00:36Z",
       "ultima_vista": "2026-10-21",
       "expirada": true
+    },
+    {
+      "id": "00860a1c9d0861aba790436ff65c5313cc17f5ca",
+      "titulo": "Assistente de Desenvolvimento (Python e Angular) - Exclusiva PCD - Híbrido",
+      "empresa": "Accenture",
+      "url": "https://www.adzuna.com.br/details/6001432685?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-12T13:43:13Z",
+      "descricao": "Um time que faz parte da mudança Acreditamos no poder da mudança para gerar valor e sucesso compartilhado para clientes, colaboradores, acionistas, parceiros e comunidades. Contamos com a maior rede global de centros de tecnologia avançada e operações inteligentes. Transformamos mercados com inovação Somos uma empresa global líder em soluções digitais, nuvem e segurança, com atuação em mais de 40 setores. Oferecemos serviços em Estratégia e Consultoria, Tecnologia, Operações, Industry X e Accen…",
+      "score": 55,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [
+        "Python"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-12T19:01:04Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
     },
     {
       "id": "b7ce40588eac3578f12f38f7bb32d919c58e913b",
@@ -9384,7 +9406,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-10T09:00:44Z",
-      "ultima_vista": "2026-12-11",
+      "ultima_vista": "2026-12-12",
       "expirada": false
     },
     {
