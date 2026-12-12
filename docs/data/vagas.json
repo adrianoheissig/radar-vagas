@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-12T09:02:53Z",
-  "total": 473,
+  "atualizado_em": "2026-12-12T13:02:50Z",
+  "total": 474,
   "vagas": [
     {
       "id": "e3629ae73847e3be5f36ab83dc088d6b879d038f",
@@ -2693,7 +2693,6 @@
         "C#",
         ".NET",
         "PostgreSQL",
-        "Redis",
         "Docker",
         "Testes automatizados"
       ],
@@ -4988,6 +4987,35 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:40Z",
       "ultima_vista": "2026-12-04",
+      "expirada": false
+    },
+    {
+      "id": "b1d923913b8dc28ea2eb7b9c075028470a0b3987",
+      "titulo": "Desenvolvedor(A) De IA Júnior",
+      "empresa": "TRAMPI",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-ia-junior-em-sao-paulo__12303629.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "presencial",
+      "data_publicacao": "2026-12-12T12:42:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nA Trampi (trampi.com.br) é uma startup que conecta contratantes a profissionais autônomos verificados, para trabalhos avulsos ou recorrentes, com o pagamento retido até a confirmação do serviço. Estamos montando o time de produto e buscamos uma pessoa desenvolvedora júnior com foco em IA para construir a plataforma junto com o fundador.\r\n\r\nO que você vai fazer\r\n- Desenvolver funcionalidades da plataforma (web e integrações) usando IA como ferramenta principal de desenvolvimento (Claude Code e agentes).\r\n- Criar e manter integrações com APIs de pagamento, verificação de identidade e WhatsApp.\r\n- Construir fluxos com LLMs (API da Anthropic): atendimento, triagem e automações internas.\r\n- Trabalhar com banco de dados Postgres (Supabase): modelagem, consultas e regras de acesso.\r\n- Testar, corrigir bugs e colocar em produção com autonomia.\r\n\r\nO que esperamos\r\n- Base sólida em lógica de programação e em pelo menos uma linguagem (JavaScript/TypeScript ou Python).\r\n- Experiência prática com LLMs, mesmo que em projetos pessoais: chamadas de API, prompts, agentes ou automações.\r\n- Noções de SQL e de APIs REST.\r\n- Uso de Git e GitHub.\r\n- Vontade de aprender rápido, autonomia e gosto por resolver problema de ponta a ponta.\r\n\r\nDiferenciais\r\n- Já ter usado Claude Code, Cursor ou ferramentas parecidas no dia a dia.\r\n- Experiência com Supabase, Next.js ou React.\r\n- Projetos publicados (GitHub, deploy ou demo).\r\n- Interesse…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "APIs REST",
+        "SQL",
+        "Git"
+      ],
+      "lacunas": [
+        "Next.js",
+        "Python",
+        "PostgreSQL"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-12T13:01:37Z",
+      "ultima_vista": "2026-12-12",
       "expirada": false
     },
     {
@@ -9223,7 +9251,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-11",
+      "ultima_vista": "2026-12-12",
       "expirada": false
     },
     {
