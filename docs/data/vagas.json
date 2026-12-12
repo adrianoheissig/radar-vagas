@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12T19:02:51Z",
+  "atualizado_em": "2026-12-12T21:02:49Z",
   "total": 475,
   "vagas": [
     {
@@ -1317,6 +1317,31 @@
       "expirada": true
     },
     {
+      "id": "707da17fdbb9255644e3a42449554c9d6d606e41",
+      "titulo": "Desenvolvedor Mobile React Native / TypeScript - SP",
+      "empresa": "Innolevels",
+      "url": "https://www.adzuna.com.br/details/6001556768?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-12T16:35:54Z",
+      "descricao": "Estamos contratando Desenvolvedor(a) Mobile Pleno/Sênior com experiência React Native e TypeScript, em desenvolvimento nativo para iOS (Swift/Objective-C) e Android (Kotlin/Java). Você vai trabalhar junto com Product Owners, Scrum Masters, Designers e o time de Quality Assurance para definir e entregar novas funcionalidades. O foco é o desenvolvimento e a manutenção de uma aplicação mobile com forte integração com a camada nativa, garantindo funcionalidade, confiabilidade e desempenho Atividade…",
+      "score": 60,
+      "skills_match": [
+        "TypeScript",
+        "Java",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [
+        "React Native",
+        "Kotlin"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-09T03:01:05Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
+    },
+    {
       "id": "1ed7a387d090cab138cdb08e5a64d228855d4d8f",
       "titulo": "Desenvolvedor Cloud Pleno",
       "empresa": "Cadmus",
@@ -1438,31 +1463,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T23:11:22Z",
       "ultima_vista": "2026-12-12",
-      "expirada": false
-    },
-    {
-      "id": "707da17fdbb9255644e3a42449554c9d6d606e41",
-      "titulo": "Desenvolvedor Mobile React Native / TypeScript - SP",
-      "empresa": "innolevels",
-      "url": "https://www.adzuna.com.br/details/5995287415?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-08T22:33:36Z",
-      "descricao": "Estamos contratando Desenvolvedor(a) Mobile Pleno/Sênior com experiência React Native e TypeScript, em desenvolvimento nativo para iOS (Swift/Objective-C) e Android (Kotlin/Java). Você vai trabalhar junto com Product Owners, Scrum Masters, Designers e o time de Quality Assurance para definir e entregar novas funcionalidades. O foco é o desenvolvimento e a manutenção de uma aplicação mobile com forte integração com a camada nativa, garantindo funcionalidade, confiabilidade e desempenho Atividade…",
-      "score": 60,
-      "skills_match": [
-        "TypeScript",
-        "Java",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "React Native",
-        "Kotlin"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-12-09T03:01:05Z",
-      "ultima_vista": "2026-12-10",
       "expirada": false
     },
     {
@@ -2715,6 +2715,7 @@
         "C#",
         ".NET",
         "PostgreSQL",
+        "Redis",
         "Docker",
         "Testes automatizados"
       ],
@@ -5012,6 +5013,30 @@
       "expirada": false
     },
     {
+      "id": "172bd023e973d09021a5da7cfe52a89fc30fc2ec",
+      "titulo": "Desenvolvedor .NET Pleno - SP",
+      "empresa": "Rhf talentos",
+      "url": "https://www.adzuna.com.br/details/6001549407?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-12T16:34:37Z",
+      "descricao": "Desenvolvedor .NET Pleno 1147 Atividades: O profissional participará diretamente da evolução da plataforma da empresa, ajudando no desenvolvimento, sustentação e contribuindo para o desenvolvimento de soluções utilizadas em operações estratégicas de mercado com elevados requisitos de segurança, performance e escalabilidade. Segmento: Plataforma modelo SaaS para área de Inteligência de Mercado Tecnologias Obrigatórias C# .NET 10 http://ASP.NET Core Angular SPA v20 SQL Server Modelagem de Banco d…",
+      "score": 45,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [
+        "C#",
+        ".NET",
+        "SQL Server"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-19T21:01:06Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
+    },
+    {
       "id": "b1d923913b8dc28ea2eb7b9c075028470a0b3987",
       "titulo": "Desenvolvedor(A) De IA Júnior",
       "empresa": "TRAMPI",
@@ -5274,30 +5299,6 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T23:36:54Z",
-      "ultima_vista": "2026-12-10",
-      "expirada": false
-    },
-    {
-      "id": "172bd023e973d09021a5da7cfe52a89fc30fc2ec",
-      "titulo": "Desenvolvedor .NET Pleno - SP",
-      "empresa": "Rhf talentos",
-      "url": "https://www.adzuna.com.br/details/5993607185?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-07T16:31:42Z",
-      "descricao": "Desenvolvedor .NET Pleno 1147 Atividades: O profissional participará diretamente da evolução da plataforma da empresa, ajudando no desenvolvimento, sustentação e contribuindo para o desenvolvimento de soluções utilizadas em operações estratégicas de mercado com elevados requisitos de segurança, performance e escalabilidade. Segmento: Plataforma modelo SaaS para área de Inteligência de Mercado Tecnologias Obrigatórias C# .NET 10 http://ASP.NET Core Angular SPA v20 SQL Server Modelagem de Banco d…",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "SQL Server"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-19T21:01:06Z",
       "ultima_vista": "2026-12-10",
       "expirada": false
     },
@@ -9014,6 +9015,28 @@
       "expirada": true
     },
     {
+      "id": "94d060080c095bb485f5b72bbc97fab67d20fadf",
+      "titulo": "Desenvolvedor Front-End - SP",
+      "empresa": "Innolevels",
+      "url": "https://www.adzuna.com.br/details/6001556779?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-12T16:35:54Z",
+      "descricao": "Estamos contratando Desenvolvedor Front-End Pleno/Sênior para criar interfaces modernas, responsivas e intuitivas para protótipos e MVPs baseados em Inteligência Artificial. Você vai liderar a implementação de front-ends web (React/Next.js), contribuindo também com tarefas de back-end e integrações quando necessário. Vai trabalhar junto com o designer de UX/UI para dar vida às jornadas do usuário e com os engenheiros de back-end para conectar as interfaces a APIs, serviços de IA e interações em…",
+      "score": 30,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [
+        "Next.js"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-02T19:01:07Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
+    },
+    {
       "id": "d2ccd096839d706c12d5c401448d38f8318a40a3",
       "titulo": "Programador React",
       "empresa": "MoveEdu",
@@ -9497,28 +9520,6 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T23:36:43Z",
-      "ultima_vista": "2026-12-10",
-      "expirada": false
-    },
-    {
-      "id": "94d060080c095bb485f5b72bbc97fab67d20fadf",
-      "titulo": "Desenvolvedor Front-End - SP",
-      "empresa": "Innolevels",
-      "url": "https://www.adzuna.com.br/details/5993616265?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-07T16:33:25Z",
-      "descricao": "Estamos contratando Desenvolvedor Front-End Pleno/Sênior para criar interfaces modernas, responsivas e intuitivas para protótipos e MVPs baseados em Inteligência Artificial. Você vai liderar a implementação de front-ends web (React/Next.js), contribuindo também com tarefas de back-end e integrações quando necessário. Vai trabalhar junto com o designer de UX/UI para dar vida às jornadas do usuário e com os engenheiros de back-end para conectar as interfaces a APIs, serviços de IA e interações em…",
-      "score": 30,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [
-        "Next.js"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-12-02T19:01:07Z",
       "ultima_vista": "2026-12-10",
       "expirada": false
     },
