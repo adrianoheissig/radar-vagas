@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12T21:02:49Z",
+  "atualizado_em": "2026-12-12T23:01:43Z",
   "total": 475,
   "vagas": [
     {
@@ -94,41 +94,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:28Z",
       "ultima_vista": "2026-12-07",
-      "expirada": false
-    },
-    {
-      "id": "f89d91ce5d0c112070758a154532cb9b3eab76a4",
-      "titulo": "Desenvolvedor Java",
-      "empresa": "REPONTO GENTE E GESTÃO",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-java-em-sao-paulo__12278049.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-12-03T06:51:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Uma das principais operadoras de Saúde do Brasil\nLocal de trabalho: Zona Sul São Paulo/SP.\nFormato: Híbrido\nJornada de trabalho: Segunda a quinta das 08:00 às 18:00 e sexta das 08:00 às 17:00.\n Principais atividades:\nDesenvolver, manter e evoluir aplicações e serviços corporativos utilizando Java 17+, Spring Boot 3.x, Spring Data JPA, Spring Security e Maven, garantindo aderência às especificações técnicas, regras de negócio, padrões de arquitetura, qualidade, segurança e performance definidos pela área;\nAtuar na análise, diagnóstico e correção de incidentes relacionados aos sistemas, APIs, integrações e rotinas do ecossistema , contribuindo para o cumprimento dos SLAs e redução da recorrência de falhas;\nAtender requisições técnicas e melhorias de baixa e média complexidade, avaliando impacto, dependências, riscos, esforço, critérios de aceite e necessidade de alinhamento com arquitetura, segurança, infraestrutura ou áreas de negócio;\nParticipar de projetos de evolução tecnológica, regulatória e de negócio, apoiando a construção de APIs REST documentadas com OpenAPI/Swagger, integrações com Angular 17+ e React, rotinas em Oracle PL/SQL, mensageria com RabbitMQ, automações, componentes sistêmicos e artefatos necessários para entrega da solução;\nIdentificar oportunidades de melhoria técnica e operacional nos sistemas, propondo ajustes em código, APIs, integrações, consultas PL/SQL, performance,…",
-      "score": 80,
-      "skills_match": [
-        "React",
-        "Angular",
-        "Node.js",
-        "Java",
-        "APIs REST",
-        "Microsserviços",
-        "SQL",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Spring",
-        "PostgreSQL",
-        "Oracle",
-        "MongoDB",
-        "Azure",
-        "CI/CD"
-      ],
-      "experiencia_exigida": 3,
-      "data_coleta": "2026-12-03T19:01:38Z",
-      "ultima_vista": "2026-12-12",
       "expirada": false
     },
     {
@@ -328,12 +293,10 @@
       "score": 75,
       "skills_match": [
         "React",
-        "Angular",
         "TypeScript",
         "JavaScript",
         "Node.js",
         "MySQL",
-        "Firebase",
         "Git",
         "Metodologias ágeis"
       ],
@@ -345,7 +308,7 @@
         "CI/CD",
         "Testes automatizados"
       ],
-      "experiencia_exigida": 5,
+      "experiencia_exigida": null,
       "data_coleta": "2026-09-25T21:01:32Z",
       "ultima_vista": "2026-12-12",
       "expirada": false
@@ -469,6 +432,33 @@
       "expirada": false
     },
     {
+      "id": "f89d91ce5d0c112070758a154532cb9b3eab76a4",
+      "titulo": "Desenvolvedor Java",
+      "empresa": "REPONTO GENTE E GESTÃO",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-java-em-sao-paulo__12278049.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-03T06:51:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Uma das principais operadoras de Saúde do Brasil\nLocal de trabalho: Zona Sul São Paulo/SP.\nFormato: Híbrido\nJornada de trabalho: Segunda a quinta das 08:00 às 18:00 e sexta das 08:00 às 17:00.\n Principais atividades:\nDesenvolver, manter e evoluir aplicações e serviços corporativos utilizando Java 17+, Spring Boot 3.x, Spring Data JPA, Spring Security e Maven, garantindo aderência às especificações técnicas, regras de negócio, padrões de arquitetura, qualidade, segurança e performance definidos pela área;\nAtuar na análise, diagnóstico e correção de incidentes relacionados aos sistemas, APIs, integrações e rotinas do ecossistema , contribuindo para o cumprimento dos SLAs e redução da recorrência de falhas;\nAtender requisições técnicas e melhorias de baixa e média complexidade, avaliando impacto, dependências, riscos, esforço, critérios de aceite e necessidade de alinhamento com arquitetura, segurança, infraestrutura ou áreas de negócio;\nParticipar de projetos de evolução tecnológica, regulatória e de negócio, apoiando a construção de APIs REST documentadas com OpenAPI/Swagger, integrações com Angular 17+ e React, rotinas em Oracle PL/SQL, mensageria com RabbitMQ, automações, componentes sistêmicos e artefatos necessários para entrega da solução;\nIdentificar oportunidades de melhoria técnica e operacional nos sistemas, propondo ajustes em código, APIs, integrações, consultas PL/SQL, performance,…",
+      "score": 70,
+      "skills_match": [
+        "React",
+        "Angular",
+        "Java",
+        "APIs REST",
+        "SQL"
+      ],
+      "lacunas": [
+        "Spring",
+        "Oracle"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-03T19:01:38Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
+    },
+    {
       "id": "54445c7ebb6a4125983a3cb5bd3d680369ab4e24",
       "titulo": "Desenvolvedor Front-end Pleno",
       "empresa": "Innolevels",
@@ -518,40 +508,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T01:00:49Z",
       "ultima_vista": "2026-12-02",
-      "expirada": false
-    },
-    {
-      "id": "25edb5cdf445a17fb395891f440c68d0d2e8b81f",
-      "titulo": "DESENVOLVEDOR FULL STACK JR NÍVEL II",
-      "empresa": "Empresa confidencial",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-full-stack-jr-nivel-ii-em-sao-paulo__12247145.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-24T07:04:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nMISSÃO DO CARGO \nA missão do Desenvolvedor Fullstack Pleno Nível II é projetar, desenvolver e manter aplicações completas, atuando tanto no front-end quanto no back-end, com foco em performance, segurança e escalabilidade. Colabora com equipes multidisciplinares para entregar soluções eficazes, alinhadas aos objetivos do negócio. Buscar constantemente a melhoria contínua, boas práticas de desenvolvimento e atualização com as tendências tecnológicas do mercado. \nDESCRIÇÃO E RESPONSABILIDADES DO CARGO \n- Desenvolver e manter funcionalidades no front-end e back-end de aplicações web, sob a orientação de desenvolvedores mais experientes.\n - Implementar funcionalidades, corrigir bugs, otimizar desempenho garantindo a segurança e escalabilidade das soluções. - Colaborar com as equipes de design, produto e QA para atender às necessidades do projeto.\n - Aplicar boas práticas de revisão de código e testes. \n- Cumprir prazos e entregas estabelecidas pela equipe \n- Aperfeiçoar-se continuamente, aprendendo novas tecnologias e acompanhando tendências do mercado. \n- Seguir a metodologia como Scrum ou Kanban. \n- Executar outras tarefas relacionadas com o cargo a critério do superior. \nCONHECIMENTOS TÉCNICOS E EXPERIÊNCIAS PROFISSIONAIS \nEducação: Cursando ensino superior na área de tecnologia de informação, ciência da computação, análise e desenvolvimento de software/sistemas. \nTreinamentos: Conhecimentos intermediarios nas…",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "APIs REST",
-        "SQL",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Vue.js",
-        "Express",
-        "Python",
-        "GraphQL",
-        "CI/CD"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-24T20:36:05Z",
-      "ultima_vista": "2026-12-12",
       "expirada": false
     },
     {
@@ -756,38 +712,6 @@
       "data_coleta": "2026-10-27T15:49:33Z",
       "ultima_vista": "2026-11-13",
       "expirada": true
-    },
-    {
-      "id": "693795ba8960829bea858e5ee773edf2ffc3e967",
-      "titulo": "Desenvolvedor(A) Full Stack Pleno (React + Typescript + LLM)",
-      "empresa": "Vettrus Soluções Internacionais",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-full-stack-pleno-react-typescript-llm-em-sao-paulo__12159580.aspx",
-      "fonte": "infojobs",
-      "local": "Santos - SP",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-10-27T14:23:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nEstamos em busca de um(a) Desenvolvedor(a) Full Stack Pleno para atuar no desenvolvimento e evolução de aplicações web modernas, com foco em React, TypeScript e soluções baseadas em Large Language Models (LLMs).\n \nRequisitos\n* Mínimo de 3 anos de experiência como Desenvolvedor(a) Full Stack.\n* Experiência comprovada com React, TypeScript e Node.js.\n* Experiência prática com integração e desenvolvimento de aplicações utilizando LLMs (OpenAI, Anthropic, Gemini ou similares).\n* Conhecimento em Prompt Engineering.\n* Experiência com Function Calling/Tools, Structured Outputs e streaming de respostas.\n* Experiência no desenvolvimento e consumo de APIs REST.\n* Conhecimento em bancos de dados SQL e/ou NoSQL.\n* Domínio de Git.\n* Capacidade de atuar com autonomia em demandas de média complexidade.\n \nDiferenciais (desejáveis)\n* Experiência com deploy e manutenção de aplicações em produção.\n* Experiência com análise de dados, métricas e criação de dashboards.\n* Experiência com RAG (Retrieval-Augmented Generation).\n* Experiência com bancos vetoriais (pgvector, Pinecone, Qdrant, Weaviate ou similares).\n* Conhecimento em LangChain, LangGraph, OpenAI Agents SDK ou Vercel AI SDK.\n* Experiência com Docker.\n* Conhecimento em filas (BullMQ, RabbitMQ ou similares).\n* Experiência com AWS, GCP ou Azure.\n \nO que buscamos\n* Proatividade e senso de responsabilidade.\n* Boa comunicação e trabalho em equipe.\n* Facilidade para aprender no…",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "APIs REST",
-        "SQL",
-        "Git"
-      ],
-      "lacunas": [
-        "Docker",
-        "AWS",
-        "Azure",
-        "Google Cloud"
-      ],
-      "experiencia_exigida": 3,
-      "data_coleta": "2026-10-27T15:01:29Z",
-      "ultima_vista": "2026-12-12",
-      "expirada": false
     },
     {
       "id": "1eb3bfe50d7141b3c1c6ba885a1214f803d35379",
@@ -1651,42 +1575,6 @@
       "expirada": true
     },
     {
-      "id": "edcd87e1825ac0be404a24922915917a5c56db62",
-      "titulo": "Analista Desenvolvedor Júnior",
-      "empresa": "REPONTO GENTE E GESTÃO",
-      "url": "https://www.infojobs.com.br/vaga-de-analista-desenvolvedor-junior-em-sao-paulo__12240739.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-23T14:09:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Empresa de tecnologia financeira especializada em soluções para operações de crédito e serviços financeiros.\nLocal de trabalho: Vila Olímpia/SP.\nFormato: Remoto\nJornada de trabalho: Horário comercial.\n Principais atividades:\nDesenvolver e manter aplicações e APIs utilizando Python, com orientação do time técnico. \nImplementar funcionalidades e realizar correções em sistemas existentes. \nApoiar integrações com sistemas internos, parceiros e serviços externos. \nCriar e ajustar consultas e estruturas em bancos de dados relacionais. \nSeguir boas práticas de desenvolvimento, organização de código e padrões definidos pelo time. \nCriar e manter testes automatizados, com apoio de profissionais mais experientes. \nParticipar de revisões de código, recebendo feedbacks e aplicando melhorias. \nApoiar a análise de logs e a investigação de problemas em aplicações. \nUtilizar ferramentas de versionamento e participar do fluxo de desenvolvimento e publicação de aplicações. \nParticipar de refinamentos, estimativas e discussões técnicas com Produto e QA. \nContribuir para a documentação de APIs, funcionalidades e fluxos. \n\nRequisitos:\nConhecimento em Python e fundamentos de programação. \nConhecimento básico de desenvolvimento backend utilizando frameworks como Django, FastAPI ou Flask. \nConhecimento de criação e consumo de APIs REST. \nNoções de programação orientada a objetos, estruturas de dados e boas práticas…",
-      "score": 60,
-      "skills_match": [
-        "Node.js",
-        "Java",
-        "APIs REST",
-        "Microsserviços",
-        "SQL",
-        "MySQL",
-        "Git"
-      ],
-      "lacunas": [
-        "Python",
-        "Django",
-        "PostgreSQL",
-        "Redis",
-        "Docker",
-        "AWS",
-        "CI/CD",
-        "Linux",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": 1,
-      "data_coleta": "2026-11-23T15:01:36Z",
-      "ultima_vista": "2026-12-12",
-      "expirada": false
-    },
-    {
       "id": "e90e083b6655c437b4cbec4516b8400511841143",
       "titulo": "Desenvolvedor Java Jr",
       "empresa": "Capgemini",
@@ -2193,8 +2081,7 @@
         "Node.js",
         "APIs REST",
         "MySQL",
-        "Git",
-        "Metodologias ágeis"
+        "Git"
       ],
       "lacunas": [
         "Vue.js",
@@ -2715,7 +2602,6 @@
         "C#",
         ".NET",
         "PostgreSQL",
-        "Redis",
         "Docker",
         "Testes automatizados"
       ],
@@ -3903,7 +3789,6 @@
       "lacunas": [
         "Next.js",
         "PHP",
-        "Laravel",
         "PostgreSQL",
         "SQL Server",
         "Docker",
@@ -4004,6 +3889,36 @@
       "data_coleta": "2026-11-02T07:01:05Z",
       "ultima_vista": "2026-11-09",
       "expirada": true
+    },
+    {
+      "id": "693795ba8960829bea858e5ee773edf2ffc3e967",
+      "titulo": "Desenvolvedor(A) Full Stack Pleno (React + Typescript + LLM)",
+      "empresa": "Vettrus Soluções Internacionais",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-full-stack-pleno-react-typescript-llm-em-sao-paulo__12159580.aspx",
+      "fonte": "infojobs",
+      "local": "Santos - SP",
+      "modalidade": "presencial",
+      "data_publicacao": "2026-10-27T14:23:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nEstamos em busca de um(a) Desenvolvedor(a) Full Stack Pleno para atuar no desenvolvimento e evolução de aplicações web modernas, com foco em React, TypeScript e soluções baseadas em Large Language Models (LLMs).\n \nRequisitos\n* Mínimo de 3 anos de experiência como Desenvolvedor(a) Full Stack.\n* Experiência comprovada com React, TypeScript e Node.js.\n* Experiência prática com integração e desenvolvimento de aplicações utilizando LLMs (OpenAI, Anthropic, Gemini ou similares).\n* Conhecimento em Prompt Engineering.\n* Experiência com Function Calling/Tools, Structured Outputs e streaming de respostas.\n* Experiência no desenvolvimento e consumo de APIs REST.\n* Conhecimento em bancos de dados SQL e/ou NoSQL.\n* Domínio de Git.\n* Capacidade de atuar com autonomia em demandas de média complexidade.\n \nDiferenciais (desejáveis)\n* Experiência com deploy e manutenção de aplicações em produção.\n* Experiência com análise de dados, métricas e criação de dashboards.\n* Experiência com RAG (Retrieval-Augmented Generation).\n* Experiência com bancos vetoriais (pgvector, Pinecone, Qdrant, Weaviate ou similares).\n* Conhecimento em LangChain, LangGraph, OpenAI Agents SDK ou Vercel AI SDK.\n* Experiência com Docker.\n* Conhecimento em filas (BullMQ, RabbitMQ ou similares).\n* Experiência com AWS, GCP ou Azure.\n \nO que buscamos\n* Proatividade e senso de responsabilidade.\n* Boa comunicação e trabalho em equipe.\n* Facilidade para aprender no…",
+      "score": 55,
+      "skills_match": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "APIs REST",
+        "SQL",
+        "Git"
+      ],
+      "lacunas": [
+        "Docker",
+        "AWS",
+        "Azure",
+        "Google Cloud"
+      ],
+      "experiencia_exigida": 3,
+      "data_coleta": "2026-10-27T15:01:29Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
     },
     {
       "id": "c57a946d69b7b164be888c4ee9bb2137635badad",
@@ -4386,24 +4301,16 @@
         "JavaScript",
         "Node.js",
         "APIs REST",
-        "Microsserviços",
         "Git",
         "Metodologias ágeis",
         "Clean Code"
       ],
       "lacunas": [
-        "React Native",
         "GraphQL",
         "PostgreSQL",
-        "MongoDB",
-        "Docker",
-        "AWS",
-        "Azure",
-        "Google Cloud",
-        "CI/CD",
-        "Testes automatizados"
+        "MongoDB"
       ],
-      "experiencia_exigida": 3,
+      "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:50Z",
       "ultima_vista": "2026-12-12",
       "expirada": false
@@ -4809,20 +4716,11 @@
         "TypeScript",
         "Node.js",
         "APIs REST",
-        "Microsserviços",
-        "MySQL",
-        "Git"
+        "MySQL"
       ],
       "lacunas": [
-        "Express",
         "NestJS",
         "PostgreSQL",
-        "Redis",
-        "Docker",
-        "AWS",
-        "Azure",
-        "Google Cloud",
-        "CI/CD",
         "Testes automatizados"
       ],
       "experiencia_exigida": null,
@@ -6122,7 +6020,7 @@
         "jQuery",
         "Testes automatizados"
       ],
-      "experiencia_exigida": 3,
+      "experiencia_exigida": null,
       "data_coleta": "2026-11-06T19:01:47Z",
       "ultima_vista": "2026-12-12",
       "expirada": false
@@ -7310,38 +7208,6 @@
       "expirada": false
     },
     {
-      "id": "d3a5def5c5d54c3afe2bf6031b60ed1ad0a0b668",
-      "titulo": "Desenvolvedor .NET",
-      "empresa": "REPONTO GENTE E GESTÃO",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-net-em-sao-paulo__12277986.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-12-03T06:40:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Uma das principais operadoras de Saúde do Brasil\nLocal de trabalho: Zona Sul São Paulo/SP.\nFormato: Híbrido\nJornada de trabalho: Horário Comercial\n Principais atividades:\nDesenvolver, manter e evoluir funcionalidades dos sistemas SisAmil e aplicações relacionadas, garantindo aderência às especificações técnicas, regras de negócio, padrões de arquitetura e requisitos de qualidade definidos pela área;\nAtuar na análise, diagnóstico e correção de incidentes relacionados aos sistemas, APIs, integrações e rotinas do ecossistema SisAmil, contribuindo para o cumprimento dos SLAs e redução da recorrência de falhas;\nAtender requisições técnicas e melhorias de baixa e média complexidade, avaliando impacto, dependências, riscos, esforço, critérios de aceite e necessidade de alinhamento com arquitetura, segurança, infraestrutura ou áreas de negócio;\nParticipar de projetos de evolução tecnológica, regulatória e de negócio, apoiando a construção de APIs, workers, integrações, componentes sistêmicos, consultas, procedures, automações e demais artefatos necessários para a entrega da solução;\nIdentificar oportunidades de melhoria técnica e operacional nos sistemas, propondo ajustes em código, integrações, consultas, performance, rastreabilidade, automação, segurança e experiência do usuário, sempre com foco em eficiência e redução de riscos;\nDocumentar soluções, apoiar o compartilhamento de conhecimento técnic…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "APIs REST",
-        "SQL",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "PostgreSQL",
-        "Oracle",
-        "MongoDB",
-        "Kubernetes",
-        "CI/CD"
-      ],
-      "experiencia_exigida": 3,
-      "data_coleta": "2026-12-03T19:01:38Z",
-      "ultima_vista": "2026-12-12",
-      "expirada": false
-    },
-    {
       "id": "70445b206a013c57e82d0a2e567c2689c1625bd5",
       "titulo": "Desenvolvedor(a) Web Full Stack",
       "empresa": "YO Digital Midia",
@@ -8282,40 +8148,6 @@
       "expirada": true
     },
     {
-      "id": "8989dda86a19abe7b22a882eb7cc7803f7653252",
-      "titulo": "Desenvolvedor(A) De Software Júnior | Santo André",
-      "empresa": "Cooperativa de Consumo",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-software-junior-santo-andre-em-sao-paulo__12207768.aspx",
-      "fonte": "infojobs",
-      "local": "Santo André - SP",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-11-11T12:39:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nA Coop – Cooperativa de Consumo está em busca de um(a) Desenvolvedor(a) de Software Júnior para integrar nossa equipe de Engenharia de Software. Como a maior cooperativa de consumo da América Latina, a Coop valoriza a diversidade e a inclusão, acreditando que diferentes experiências e perspectivas fortalecem nosso time e impulsionam nosso crescimento.\nPrezamos pela excelência no atendimento ao cliente e pela eficiência em nossas operações, e buscamos pessoas que compartilhem desses valores e queiram contribuir para o sucesso da nossa cooperativa.\nTodas as nossas oportunidades também são abertas a pessoas com deficiência (PCD), reforçando nosso compromisso com um ambiente inclusivo e plural.\nSobre a vaga:\nBuscamos um(a) profissional em início de carreira, com interesse em desenvolvimento de software, vontade de aprender e desejo de evoluir tecnicamente. A pessoa fará parte de um ambiente colaborativo, atuando em conjunto com desenvolvedores, profissionais de QA e demais integrantes da equipe de tecnologia, contribuindo para o desenvolvimento e a evolução de aplicações, APIs, integrações e soluções que apoiam o negócio.\nPrincipais atribuições:\nDesenvolver novas funcionalidades e realizar melhorias nas aplicações;\nApoiar na manutenção e evolução dos sistemas;\nAnalisar e corrigir erros e incidentes relacionados às aplicações;\nDesenvolver e consumir APIs REST;\nApoiar integrações entre sistemas;\nDesenvolver consult…",
-      "score": 40,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "APIs REST",
-        "Microsserviços",
-        "SQL",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Docker",
-        "Kubernetes",
-        "AWS",
-        "CI/CD",
-        "Testes automatizados",
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-11T13:01:43Z",
-      "ultima_vista": "2026-12-12",
-      "expirada": false
-    },
-    {
       "id": "0fd576ed14f6d18932a6b63aa881941a48c18d94",
       "titulo": "3717: Full Stack Pleno (React C# / Arquitetura)",
       "empresa": "mazzatech",
@@ -8379,33 +8211,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-31T19:01:06Z",
       "ultima_vista": "2026-12-06",
-      "expirada": false
-    },
-    {
-      "id": "bdc0740ffca718febb260867cd6704448f354f24",
-      "titulo": "Analista De QA",
-      "empresa": "PAPJR RECURSOS HUMANOS",
-      "url": "https://www.infojobs.com.br/vaga-de-analista-qa-em-sao-paulo__12176064.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-10-31T04:21:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nBuscamos um QA Pleno/Sênior com forte conhecimento em automação de testes e visão de qualidade de ponta a ponta, para atuar em uma squad ágil com foco em todo o ecossistema de TVs de um de nossos clientes.\r\n\r\nO profissional terá papel ativo na promoção da cultura de qualidade, evolução das automações e apoio à gestão de pipelines CI/CD, contribuindo para entregas mais seguras, eficientes e escaláveis.\r\n\r\nModalidade de contratação: CLT.\r\n\r\nModalidade de trabalho: Híbrido (2 a 3 vezes presencial).\r\n\r\nLocalização de preferência: Rio de Janeiro/RJ ou São Paulo/SP.\r\n\r\n \r\n\r\nResponsabilidades:\r\n\r\nAtuar como referência de qualidade e automação dentro da squad.\r\nPlanejar, desenvolver e evoluir automações de testes funcionais, regressivos, de integração e APIs.\r\nPromover a cultura de qualidade desde o refinamento até a entrega.\r\nApoiar a definição, manutenção e melhoria dos pipelines CI/CD.\r\nTrabalhar em conjunto com times de desenvolvimento, infraestrutura, DevOps e SRE.\r\nGarantir a confiabilidade dos ambientes e estabilidade das execuções automatizadas.\r\nParticipar dos rituais ágeis da squad.\r\nAcompanhar métricas e indicadores de qualidade e automação.\r\nApoiar análises de falhas, incidentes e problemas relacionados à qualidade.\r\nRequisitos\r\nRequisitos Obrigatórios:\r\n\r\nExperiência sólida como QA PLeno/Sênior, com forte atuação em automação. Mínimo de 3 anos em QA, sendo ao menos 2 anos com automação de testes; \r\nExper…",
-      "score": 40,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Python",
-        "CI/CD",
-        "Inglês"
-      ],
-      "experiencia_exigida": 3,
-      "data_coleta": "2026-10-31T17:01:49Z",
-      "ultima_vista": "2026-12-12",
       "expirada": false
     },
     {
@@ -8748,37 +8553,6 @@
       "data_coleta": "2026-10-23T17:00:55Z",
       "ultima_vista": "2026-10-23",
       "expirada": true
-    },
-    {
-      "id": "a268dadcb1d526ea41e36ca4020350ee3f7feee2",
-      "titulo": "Desenvolvedor(A) Full Stack JÚNIOR",
-      "empresa": "B2FINANCE BPO E TECNOLOGIA LTDA.",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-full-stack-junior-em-__12039067.aspx",
-      "fonte": "infojobs",
-      "local": "Todo Brasil",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-09-21T07:07:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nH&CO atua como um hub global de Business Transformation Outsourcing (BTO), integrando BPO, ERPs e Inteligência Artificial aplicada a dados estratégicos, em mais de 30 países, com um time de 1100 colaboradores, Nosso papel é transformar e escalar operações financeiras, contábeis, fiscais e de folha de pagamento, em qualquer país, com eficiência, governança e visão estratégica, apoiando empresas em jornadas de crescimento internacional sustentado. Apoiamos gestores que buscam mais eficiência, governança e visão estratégica em sua operação.\nFicou interessado e deseja fazer parte da nossa equipe?\n\nSobre a oportunidade\nVocê é uma pessoa desenvolvedora apaixonada por tecnologia e com vontade de aprender cada vez mais?\nGosta de programar e tem curiosidade em entender como sistemas funcionam por trás das telas?\nEstamos procurando alguém em início de carreira que queira desenvolver soluções modernas, aprender com profissionais experientes e crescer em um ambiente que estimula inovação, colaboração e tecnologia com foco em Inteligência Artificial.\nBuscamos pessoas com boa base em desenvolvimento web, interesse por frontend e backend, e vontade de explorar novas tecnologias e ferramentas de IA aplicadas ao dia a dia.\nResponsabilidades\nApoiar o desenvolvimento de aplicações web modernas com foco em qualidade e boas práticas.\nParticipar da construção e manutenção de interfaces e integrações entre sistemas.\nConectar aplica…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "Node.js",
-        "APIs REST",
-        "Microsserviços",
-        "Git"
-      ],
-      "lacunas": [
-        "React Native",
-        "Next.js",
-        "Vue.js",
-        "Python",
-        "PostgreSQL",
-        "Docker"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-21T21:01:30Z",
-      "ultima_vista": "2026-12-12",
-      "expirada": false
     },
     {
       "id": "1c1f7e4ab140cd9e32c6ec4289fc0f11ff5d02c3",
@@ -10746,29 +10520,6 @@
       "expirada": true
     },
     {
-      "id": "de3d1575581cdbf8044b932a4e07bf4611509639",
-      "titulo": "AI Engineer / Forward Deployed Engineer (FDE)",
-      "empresa": "Huntin",
-      "url": "https://www.infojobs.com.br/vaga-de-ai-engineer-forward-deployed-engineer-fde-em-sao-paulo__12176355.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-01T11:34:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nBuscamos profissionais de engenharia que gostam de colocar soluções de IA para funcionar no mundo real: entender o problema de cada empresa, construir integrações, agentes e fluxos com modelos de linguagem e levá-los até a produção com qualidade, custo e confiabilidade. A vaga abrange AI Engineers, no time de produto, e Forward Deployed Engineers, lado a lado com os clientes.\r\n\r\nAs oportunidades são em empresas que atendemos: startups em altíssimo crescimento, com IA no centro do negócio, de machine learning e deep learning a IA generativa e agentes em produção.\r\n\r\nNão exigimos tempo mínimo de experiência nem nível específico: cada pessoa é avaliada pelas suas competências e pelo que já construiu. As empresas costumam buscar perfis mais seniores, mas profissionais em início de carreira com entregas consistentes também têm espaço.\r\n\r\nO perfil que buscamos\r\n Transformar problemas de clientes e usuários em soluções de IA viáveis, com escopo e critérios de sucesso claros.\r\n Construir agentes e aplicações com modelos de linguagem: uso de ferramentas, integrações com APIs e sistemas, RAG e revisão humana.\r\n Criar avaliações de qualidade, falhas, tempo de resposta e custo, e decidir quando a solução está pronta para produção.\r\n Operar em produção com observabilidade e segurança, diagnosticando se a falha está nos dados, no modelo, nas instruções ou na integração.\r\n Comunicar com clareza o que a solução entrega e seu…",
-      "score": 30,
-      "skills_match": [
-        "TypeScript"
-      ],
-      "lacunas": [
-        "Python",
-        "CI/CD"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-01T13:01:38Z",
-      "ultima_vista": "2026-12-12",
-      "expirada": false
-    },
-    {
       "id": "b8f04d090bbffcd802cf7c66438d21131f51eb76",
       "titulo": "Desenvolvedor .NET – Foco em Mercado Financeiro/ Meios de Pagamento",
       "empresa": "IEBT Innovation",
@@ -11279,6 +11030,50 @@
       "expirada": true
     },
     {
+      "id": "d3a5def5c5d54c3afe2bf6031b60ed1ad0a0b668",
+      "titulo": "Desenvolvedor .NET",
+      "empresa": "REPONTO GENTE E GESTÃO",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-net-em-sao-paulo__12277986.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-03T06:40:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Uma das principais operadoras de Saúde do Brasil\nLocal de trabalho: Zona Sul São Paulo/SP.\nFormato: Híbrido\nJornada de trabalho: Horário Comercial\n Principais atividades:\nDesenvolver, manter e evoluir funcionalidades dos sistemas SisAmil e aplicações relacionadas, garantindo aderência às especificações técnicas, regras de negócio, padrões de arquitetura e requisitos de qualidade definidos pela área;\nAtuar na análise, diagnóstico e correção de incidentes relacionados aos sistemas, APIs, integrações e rotinas do ecossistema SisAmil, contribuindo para o cumprimento dos SLAs e redução da recorrência de falhas;\nAtender requisições técnicas e melhorias de baixa e média complexidade, avaliando impacto, dependências, riscos, esforço, critérios de aceite e necessidade de alinhamento com arquitetura, segurança, infraestrutura ou áreas de negócio;\nParticipar de projetos de evolução tecnológica, regulatória e de negócio, apoiando a construção de APIs, workers, integrações, componentes sistêmicos, consultas, procedures, automações e demais artefatos necessários para a entrega da solução;\nIdentificar oportunidades de melhoria técnica e operacional nos sistemas, propondo ajustes em código, integrações, consultas, performance, rastreabilidade, automação, segurança e experiência do usuário, sempre com foco em eficiência e redução de riscos;\nDocumentar soluções, apoiar o compartilhamento de conhecimento técnic…",
+      "score": 25,
+      "skills_match": [],
+      "lacunas": [
+        ".NET"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-03T19:01:38Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
+    },
+    {
+      "id": "edcd87e1825ac0be404a24922915917a5c56db62",
+      "titulo": "Analista Desenvolvedor Júnior",
+      "empresa": "REPONTO GENTE E GESTÃO",
+      "url": "https://www.infojobs.com.br/vaga-de-analista-desenvolvedor-junior-em-sao-paulo__12240739.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-11-23T14:09:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Empresa de tecnologia financeira especializada em soluções para operações de crédito e serviços financeiros.\nLocal de trabalho: Vila Olímpia/SP.\nFormato: Remoto\nJornada de trabalho: Horário comercial.\n Principais atividades:\nDesenvolver e manter aplicações e APIs utilizando Python, com orientação do time técnico. \nImplementar funcionalidades e realizar correções em sistemas existentes. \nApoiar integrações com sistemas internos, parceiros e serviços externos. \nCriar e ajustar consultas e estruturas em bancos de dados relacionais. \nSeguir boas práticas de desenvolvimento, organização de código e padrões definidos pelo time. \nCriar e manter testes automatizados, com apoio de profissionais mais experientes. \nParticipar de revisões de código, recebendo feedbacks e aplicando melhorias. \nApoiar a análise de logs e a investigação de problemas em aplicações. \nUtilizar ferramentas de versionamento e participar do fluxo de desenvolvimento e publicação de aplicações. \nParticipar de refinamentos, estimativas e discussões técnicas com Produto e QA. \nContribuir para a documentação de APIs, funcionalidades e fluxos. \n\nRequisitos:\nConhecimento em Python e fundamentos de programação. \nConhecimento básico de desenvolvimento backend utilizando frameworks como Django, FastAPI ou Flask. \nConhecimento de criação e consumo de APIs REST. \nNoções de programação orientada a objetos, estruturas de dados e boas práticas…",
+      "score": 25,
+      "skills_match": [
+        "APIs REST"
+      ],
+      "lacunas": [
+        "Python",
+        "Django",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-23T15:01:36Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
+    },
+    {
       "id": "58a25fd279de307759c7ece31dcccc02e29978c8",
       "titulo": "HOME OFFICE - TÉCNICO DE SUPORTE DE TI / Helpdesk - AMBEV - (Obrigatório Enviar Currículo, Seguindo Descrição Da Vaga)",
       "empresa": "AMBEV S/A",
@@ -11302,6 +11097,28 @@
       "expirada": true
     },
     {
+      "id": "bdc0740ffca718febb260867cd6704448f354f24",
+      "titulo": "Analista De QA",
+      "empresa": "PAPJR RECURSOS HUMANOS",
+      "url": "https://www.infojobs.com.br/vaga-de-analista-qa-em-sao-paulo__12176064.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-10-31T04:21:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nBuscamos um QA Pleno/Sênior com forte conhecimento em automação de testes e visão de qualidade de ponta a ponta, para atuar em uma squad ágil com foco em todo o ecossistema de TVs de um de nossos clientes.\r\n\r\nO profissional terá papel ativo na promoção da cultura de qualidade, evolução das automações e apoio à gestão de pipelines CI/CD, contribuindo para entregas mais seguras, eficientes e escaláveis.\r\n\r\nModalidade de contratação: CLT.\r\n\r\nModalidade de trabalho: Híbrido (2 a 3 vezes presencial).\r\n\r\nLocalização de preferência: Rio de Janeiro/RJ ou São Paulo/SP.\r\n\r\n \r\n\r\nResponsabilidades:\r\n\r\nAtuar como referência de qualidade e automação dentro da squad.\r\nPlanejar, desenvolver e evoluir automações de testes funcionais, regressivos, de integração e APIs.\r\nPromover a cultura de qualidade desde o refinamento até a entrega.\r\nApoiar a definição, manutenção e melhoria dos pipelines CI/CD.\r\nTrabalhar em conjunto com times de desenvolvimento, infraestrutura, DevOps e SRE.\r\nGarantir a confiabilidade dos ambientes e estabilidade das execuções automatizadas.\r\nParticipar dos rituais ágeis da squad.\r\nAcompanhar métricas e indicadores de qualidade e automação.\r\nApoiar análises de falhas, incidentes e problemas relacionados à qualidade.\r\nRequisitos\r\nRequisitos Obrigatórios:\r\n\r\nExperiência sólida como QA PLeno/Sênior, com forte atuação em automação. Mínimo de 3 anos em QA, sendo ao menos 2 anos com automação de testes; \r\nExper…",
+      "score": 25,
+      "skills_match": [
+        "Metodologias ágeis"
+      ],
+      "lacunas": [
+        "CI/CD"
+      ],
+      "experiencia_exigida": 3,
+      "data_coleta": "2026-10-31T17:01:49Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
+    },
+    {
       "id": "2bce1bd8643865b7690cd244683619c1f0584620",
       "titulo": "Desenvolvedor(A) Full Stack",
       "empresa": "Empresa confidencial",
@@ -11320,6 +11137,64 @@
       "data_coleta": "2026-09-16T11:22:57Z",
       "ultima_vista": "2026-10-26",
       "expirada": true
+    },
+    {
+      "id": "25edb5cdf445a17fb395891f440c68d0d2e8b81f",
+      "titulo": "DESENVOLVEDOR FULL STACK JR NÍVEL II",
+      "empresa": "Empresa confidencial",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-full-stack-jr-nivel-ii-em-sao-paulo__12247145.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-24T07:04:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nMISSÃO DO CARGO \nA missão do Desenvolvedor Fullstack Pleno Nível II é projetar, desenvolver e manter aplicações completas, atuando tanto no front-end quanto no back-end, com foco em performance, segurança e escalabilidade. Colabora com equipes multidisciplinares para entregar soluções eficazes, alinhadas aos objetivos do negócio. Buscar constantemente a melhoria contínua, boas práticas de desenvolvimento e atualização com as tendências tecnológicas do mercado. \nDESCRIÇÃO E RESPONSABILIDADES DO CARGO \n- Desenvolver e manter funcionalidades no front-end e back-end de aplicações web, sob a orientação de desenvolvedores mais experientes.\n - Implementar funcionalidades, corrigir bugs, otimizar desempenho garantindo a segurança e escalabilidade das soluções. - Colaborar com as equipes de design, produto e QA para atender às necessidades do projeto.\n - Aplicar boas práticas de revisão de código e testes. \n- Cumprir prazos e entregas estabelecidas pela equipe \n- Aperfeiçoar-se continuamente, aprendendo novas tecnologias e acompanhando tendências do mercado. \n- Seguir a metodologia como Scrum ou Kanban. \n- Executar outras tarefas relacionadas com o cargo a critério do superior. \nCONHECIMENTOS TÉCNICOS E EXPERIÊNCIAS PROFISSIONAIS \nEducação: Cursando ensino superior na área de tecnologia de informação, ciência da computação, análise e desenvolvimento de software/sistemas. \nTreinamentos: Conhecimentos intermediarios nas…",
+      "score": 15,
+      "skills_match": [
+        "Metodologias ágeis"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-24T20:36:05Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
+    },
+    {
+      "id": "8989dda86a19abe7b22a882eb7cc7803f7653252",
+      "titulo": "Desenvolvedor(A) De Software Júnior | Santo André",
+      "empresa": "Cooperativa de Consumo",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-software-junior-santo-andre-em-sao-paulo__12207768.aspx",
+      "fonte": "infojobs",
+      "local": "Santo André - SP",
+      "modalidade": "presencial",
+      "data_publicacao": "2026-11-11T12:39:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nA Coop – Cooperativa de Consumo está em busca de um(a) Desenvolvedor(a) de Software Júnior para integrar nossa equipe de Engenharia de Software. Como a maior cooperativa de consumo da América Latina, a Coop valoriza a diversidade e a inclusão, acreditando que diferentes experiências e perspectivas fortalecem nosso time e impulsionam nosso crescimento.\nPrezamos pela excelência no atendimento ao cliente e pela eficiência em nossas operações, e buscamos pessoas que compartilhem desses valores e queiram contribuir para o sucesso da nossa cooperativa.\nTodas as nossas oportunidades também são abertas a pessoas com deficiência (PCD), reforçando nosso compromisso com um ambiente inclusivo e plural.\nSobre a vaga:\nBuscamos um(a) profissional em início de carreira, com interesse em desenvolvimento de software, vontade de aprender e desejo de evoluir tecnicamente. A pessoa fará parte de um ambiente colaborativo, atuando em conjunto com desenvolvedores, profissionais de QA e demais integrantes da equipe de tecnologia, contribuindo para o desenvolvimento e a evolução de aplicações, APIs, integrações e soluções que apoiam o negócio.\nPrincipais atribuições:\nDesenvolver novas funcionalidades e realizar melhorias nas aplicações;\nApoiar na manutenção e evolução dos sistemas;\nAnalisar e corrigir erros e incidentes relacionados às aplicações;\nDesenvolver e consumir APIs REST;\nApoiar integrações entre sistemas;\nDesenvolver consult…",
+      "score": 15,
+      "skills_match": [
+        "APIs REST"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-11T13:01:43Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
+    },
+    {
+      "id": "de3d1575581cdbf8044b932a4e07bf4611509639",
+      "titulo": "AI Engineer / Forward Deployed Engineer (FDE)",
+      "empresa": "Huntin",
+      "url": "https://www.infojobs.com.br/vaga-de-ai-engineer-forward-deployed-engineer-fde-em-sao-paulo__12176355.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-01T11:34:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nBuscamos profissionais de engenharia que gostam de colocar soluções de IA para funcionar no mundo real: entender o problema de cada empresa, construir integrações, agentes e fluxos com modelos de linguagem e levá-los até a produção com qualidade, custo e confiabilidade. A vaga abrange AI Engineers, no time de produto, e Forward Deployed Engineers, lado a lado com os clientes.\r\n\r\nAs oportunidades são em empresas que atendemos: startups em altíssimo crescimento, com IA no centro do negócio, de machine learning e deep learning a IA generativa e agentes em produção.\r\n\r\nNão exigimos tempo mínimo de experiência nem nível específico: cada pessoa é avaliada pelas suas competências e pelo que já construiu. As empresas costumam buscar perfis mais seniores, mas profissionais em início de carreira com entregas consistentes também têm espaço.\r\n\r\nO perfil que buscamos\r\n Transformar problemas de clientes e usuários em soluções de IA viáveis, com escopo e critérios de sucesso claros.\r\n Construir agentes e aplicações com modelos de linguagem: uso de ferramentas, integrações com APIs e sistemas, RAG e revisão humana.\r\n Criar avaliações de qualidade, falhas, tempo de resposta e custo, e decidir quando a solução está pronta para produção.\r\n Operar em produção com observabilidade e segurança, diagnosticando se a falha está nos dados, no modelo, nas instruções ou na integração.\r\n Comunicar com clareza o que a solução entrega e seu…",
+      "score": 15,
+      "skills_match": [],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-01T13:01:38Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
     },
     {
       "id": "6458cd234f140536b4b2e65785d4fdb1c4e3b1ce",
@@ -11383,6 +11258,24 @@
       "data_coleta": "2026-10-06T13:01:34Z",
       "ultima_vista": "2026-10-19",
       "expirada": true
+    },
+    {
+      "id": "a268dadcb1d526ea41e36ca4020350ee3f7feee2",
+      "titulo": "Desenvolvedor(A) Full Stack JÚNIOR",
+      "empresa": "B2FINANCE BPO E TECNOLOGIA LTDA.",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-full-stack-junior-em-__12039067.aspx",
+      "fonte": "infojobs",
+      "local": "Todo Brasil",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-09-21T07:07:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nH&CO atua como um hub global de Business Transformation Outsourcing (BTO), integrando BPO, ERPs e Inteligência Artificial aplicada a dados estratégicos, em mais de 30 países, com um time de 1100 colaboradores, Nosso papel é transformar e escalar operações financeiras, contábeis, fiscais e de folha de pagamento, em qualquer país, com eficiência, governança e visão estratégica, apoiando empresas em jornadas de crescimento internacional sustentado. Apoiamos gestores que buscam mais eficiência, governança e visão estratégica em sua operação.\nFicou interessado e deseja fazer parte da nossa equipe?\n\nSobre a oportunidade\nVocê é uma pessoa desenvolvedora apaixonada por tecnologia e com vontade de aprender cada vez mais?\nGosta de programar e tem curiosidade em entender como sistemas funcionam por trás das telas?\nEstamos procurando alguém em início de carreira que queira desenvolver soluções modernas, aprender com profissionais experientes e crescer em um ambiente que estimula inovação, colaboração e tecnologia com foco em Inteligência Artificial.\nBuscamos pessoas com boa base em desenvolvimento web, interesse por frontend e backend, e vontade de explorar novas tecnologias e ferramentas de IA aplicadas ao dia a dia.\nResponsabilidades\nApoiar o desenvolvimento de aplicações web modernas com foco em qualidade e boas práticas.\nParticipar da construção e manutenção de interfaces e integrações entre sistemas.\nConectar aplica…",
+      "score": 15,
+      "skills_match": [],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-21T21:01:30Z",
+      "ultima_vista": "2026-12-12",
+      "expirada": false
     },
     {
       "id": "1d6b886a63093f429da93060b7d460c9be8841c4",
