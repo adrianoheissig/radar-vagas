@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-13T19:02:48Z",
+  "atualizado_em": "2026-12-13T21:02:52Z",
   "total": 477,
   "vagas": [
     {
@@ -6058,6 +6058,27 @@
       "expirada": true
     },
     {
+      "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
+      "titulo": "Desenvolvedor(a) Frontend - Banco de Talentos",
+      "empresa": "Smart Sky Serviços Ltda",
+      "url": "https://www.adzuna.com.br/details/5965062502?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-13T22:04:22Z",
+      "descricao": "Sobre a oportunidade Estamos em busca de um(a) Desenvolvedor(a) Frontend para integrar nosso time de tecnologia, atuando no desenvolvimento, manutenção e evolução de aplicações web e mobile. Procuramos um profissional com sólida experiência em React e TypeScript, que tenha autonomia para propor soluções técnicas e interesse em trabalhar com produtos que envolvem regras de negócio complexas, integrações e diferentes contextos de utilização. Principais responsabilidades Desenvolver e evoluir apli…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-13T19:01:34Z",
+      "ultima_vista": "2026-12-13",
+      "expirada": false
+    },
+    {
       "id": "e1799ec9e7a2cd00b5310fb98845f1c283af68be",
       "titulo": "IT Analyst II (C#, Angular)",
       "empresa": "Banco Santander",
@@ -6078,40 +6099,6 @@
       "data_coleta": "2026-09-18T18:16:57Z",
       "ultima_vista": "2026-11-20",
       "expirada": true
-    },
-    {
-      "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
-      "titulo": "Desenvolvedor(A) Frontend - Banco De Talentos",
-      "empresa": "Smart Sky Serviços Ltda",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-frontend-banco-talentos-em-sao-paulo__12218394.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-13T06:29:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nSobre a oportunidade\nEstamos em busca de um(a) Desenvolvedor(a) Frontend para integrar nosso time de tecnologia, atuando no desenvolvimento, manutenção e evolução de aplicações web e mobile.\nProcuramos um profissional com sólida experiência em React e TypeScript, que tenha autonomia para propor soluções técnicas e interesse em trabalhar com produtos que envolvem regras de negócio complexas, integrações e diferentes contextos de utilização.\nPrincipais responsabilidades\nDesenvolver e evoluir aplicações utilizando React e TypeScript;\nCriar componentes reutilizáveis e interfaces responsivas;\nTrabalhar com gerenciamento de estado, consumo de APIs e formulários complexos;\nParticipar de decisões técnicas e da definição de soluções junto ao time;\nRealizar Code Reviews e contribuir para a qualidade e padronização do código;\nIdentificar e solucionar problemas de performance e experiência do usuário;\nDesenvolver e manter testes automatizados;\nColaborar com as equipes de Backend, Produto, QA, Design e demais áreas durante todo o ciclo de desenvolvimento.\nRequisitos e qualificações\nExperiência sólida com JavaScript e TypeScript;\nExperiência com React e seu ecossistema;\nConhecimento de componentes, Hooks e gerenciamento de estado;\nExperiência com consumo e integração de APIs REST;\nConhecimento de HTML, CSS e desenvolvimento responsivo;\nExperiência com Git, Pull Requests e Code Review;\nExperiência com testes automatizados;…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "Git"
-      ],
-      "lacunas": [
-        "React Native",
-        "Next.js",
-        "Redux",
-        "Tailwind",
-        "Docker",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-13T19:01:34Z",
-      "ultima_vista": "2026-12-13",
-      "expirada": false
     },
     {
       "id": "97d2b2ef97d428676b690fd86dd48786bfb8707f",
@@ -8441,33 +8428,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-31T19:01:06Z",
       "ultima_vista": "2026-12-06",
-      "expirada": false
-    },
-    {
-      "id": "bdc0740ffca718febb260867cd6704448f354f24",
-      "titulo": "Analista De QA",
-      "empresa": "PAPJR RECURSOS HUMANOS",
-      "url": "https://www.infojobs.com.br/vaga-de-analista-qa-em-sao-paulo__12176064.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-10-31T04:21:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nBuscamos um QA Pleno/Sênior com forte conhecimento em automação de testes e visão de qualidade de ponta a ponta, para atuar em uma squad ágil com foco em todo o ecossistema de TVs de um de nossos clientes.\r\n\r\nO profissional terá papel ativo na promoção da cultura de qualidade, evolução das automações e apoio à gestão de pipelines CI/CD, contribuindo para entregas mais seguras, eficientes e escaláveis.\r\n\r\nModalidade de contratação: CLT.\r\n\r\nModalidade de trabalho: Híbrido (2 a 3 vezes presencial).\r\n\r\nLocalização de preferência: Rio de Janeiro/RJ ou São Paulo/SP.\r\n\r\n \r\n\r\nResponsabilidades:\r\n\r\nAtuar como referência de qualidade e automação dentro da squad.\r\nPlanejar, desenvolver e evoluir automações de testes funcionais, regressivos, de integração e APIs.\r\nPromover a cultura de qualidade desde o refinamento até a entrega.\r\nApoiar a definição, manutenção e melhoria dos pipelines CI/CD.\r\nTrabalhar em conjunto com times de desenvolvimento, infraestrutura, DevOps e SRE.\r\nGarantir a confiabilidade dos ambientes e estabilidade das execuções automatizadas.\r\nParticipar dos rituais ágeis da squad.\r\nAcompanhar métricas e indicadores de qualidade e automação.\r\nApoiar análises de falhas, incidentes e problemas relacionados à qualidade.\r\nRequisitos\r\nRequisitos Obrigatórios:\r\n\r\nExperiência sólida como QA PLeno/Sênior, com forte atuação em automação. Mínimo de 3 anos em QA, sendo ao menos 2 anos com automação de testes; \r\nExper…",
-      "score": 40,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Python",
-        "CI/CD",
-        "Inglês"
-      ],
-      "experiencia_exigida": 3,
-      "data_coleta": "2026-10-31T17:01:49Z",
-      "ultima_vista": "2026-12-13",
       "expirada": false
     },
     {
@@ -11356,6 +11316,28 @@
       "data_coleta": "2026-11-02T23:01:25Z",
       "ultima_vista": "2026-11-03",
       "expirada": true
+    },
+    {
+      "id": "bdc0740ffca718febb260867cd6704448f354f24",
+      "titulo": "Analista De QA",
+      "empresa": "PAPJR RECURSOS HUMANOS",
+      "url": "https://www.infojobs.com.br/vaga-de-analista-qa-em-sao-paulo__12176064.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-10-31T04:21:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nBuscamos um QA Pleno/Sênior com forte conhecimento em automação de testes e visão de qualidade de ponta a ponta, para atuar em uma squad ágil com foco em todo o ecossistema de TVs de um de nossos clientes.\r\n\r\nO profissional terá papel ativo na promoção da cultura de qualidade, evolução das automações e apoio à gestão de pipelines CI/CD, contribuindo para entregas mais seguras, eficientes e escaláveis.\r\n\r\nModalidade de contratação: CLT.\r\n\r\nModalidade de trabalho: Híbrido (2 a 3 vezes presencial).\r\n\r\nLocalização de preferência: Rio de Janeiro/RJ ou São Paulo/SP.\r\n\r\n \r\n\r\nResponsabilidades:\r\n\r\nAtuar como referência de qualidade e automação dentro da squad.\r\nPlanejar, desenvolver e evoluir automações de testes funcionais, regressivos, de integração e APIs.\r\nPromover a cultura de qualidade desde o refinamento até a entrega.\r\nApoiar a definição, manutenção e melhoria dos pipelines CI/CD.\r\nTrabalhar em conjunto com times de desenvolvimento, infraestrutura, DevOps e SRE.\r\nGarantir a confiabilidade dos ambientes e estabilidade das execuções automatizadas.\r\nParticipar dos rituais ágeis da squad.\r\nAcompanhar métricas e indicadores de qualidade e automação.\r\nApoiar análises de falhas, incidentes e problemas relacionados à qualidade.\r\nRequisitos\r\nRequisitos Obrigatórios:\r\n\r\nExperiência sólida como QA PLeno/Sênior, com forte atuação em automação. Mínimo de 3 anos em QA, sendo ao menos 2 anos com automação de testes; \r\nExper…",
+      "score": 25,
+      "skills_match": [
+        "Metodologias ágeis"
+      ],
+      "lacunas": [
+        "CI/CD"
+      ],
+      "experiencia_exigida": 3,
+      "data_coleta": "2026-10-31T17:01:49Z",
+      "ultima_vista": "2026-12-13",
+      "expirada": false
     },
     {
       "id": "2bce1bd8643865b7690cd244683619c1f0584620",
