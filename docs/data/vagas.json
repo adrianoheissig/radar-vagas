@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-13T17:02:34Z",
-  "total": 476,
+  "atualizado_em": "2026-12-13T19:02:48Z",
+  "total": 477,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -5038,6 +5038,31 @@
       "expirada": false
     },
     {
+      "id": "8851045883a1fdd19f34f25c68c4a7fc3f28e430",
+      "titulo": "Consultor(a) FullStack",
+      "empresa": "Avanade",
+      "url": "https://www.adzuna.com.br/details/6002737124?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-13T14:08:42Z",
+      "descricao": "Estamos em busca de um(a) Desenvolvedor(a) Full Stack, com experiencia em .Net e React. Aqui, você terá a oportunidade de aprimorar suas habilidades com C#, .NET, React, TypeScript e Azure DevOps, além de trabalhar em um ambiente colaborativo e inovador. Se identifica com o perfil? Então não perca tempo e se candidate agora! Bem-vindo ao universo do desenvolvimento FullStack! Aqui você construirá e automatizará funcionalidades empresariais, modelando soluções complexas e potencializando sistema…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript"
+      ],
+      "lacunas": [
+        "C#",
+        ".NET",
+        "Azure"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-18T18:17:03Z",
+      "ultima_vista": "2026-12-13",
+      "expirada": false
+    },
+    {
       "id": "65c29896b57f7a859806e9224373ad4d91acad01",
       "titulo": "Desenvolvedor",
       "empresa": "Fisacorp -",
@@ -5915,31 +5940,6 @@
       "expirada": true
     },
     {
-      "id": "8851045883a1fdd19f34f25c68c4a7fc3f28e430",
-      "titulo": "Consultor(a) FullStack",
-      "empresa": "Avanade",
-      "url": "https://www.adzuna.com.br/details/5975296868?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-22T14:42:00Z",
-      "descricao": "Estamos em busca de um(a) Desenvolvedor(a) Full Stack, com experiencia em .Net e React. Aqui, você terá a oportunidade de aprimorar suas habilidades com C#, .NET, React, TypeScript e Azure DevOps, além de trabalhar em um ambiente colaborativo e inovador. Se identifica com o perfil? Então não perca tempo e se candidate agora! Bem-vindo ao universo do desenvolvimento FullStack! Aqui você construirá e automatizará funcionalidades empresariais, modelando soluções complexas e potencializando sistema…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "Azure"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-18T18:17:03Z",
-      "ultima_vista": "2026-11-30",
-      "expirada": false
-    },
-    {
       "id": "dfab670837b6b8f8f778b446fbeaa7139d7f2ca7",
       "titulo": "Consultor(a) FullStack",
       "empresa": "Avanade Inc.",
@@ -6058,27 +6058,6 @@
       "expirada": true
     },
     {
-      "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
-      "titulo": "Desenvolvedor(a) Frontend - Banco de Talentos",
-      "empresa": "Smart Sky Serviços Ltda",
-      "url": "https://www.adzuna.com.br/details/5965062502?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-13T22:04:22Z",
-      "descricao": "Sobre a oportunidade Estamos em busca de um(a) Desenvolvedor(a) Frontend para integrar nosso time de tecnologia, atuando no desenvolvimento, manutenção e evolução de aplicações web e mobile. Procuramos um profissional com sólida experiência em React e TypeScript, que tenha autonomia para propor soluções técnicas e interesse em trabalhar com produtos que envolvem regras de negócio complexas, integrações e diferentes contextos de utilização. Principais responsabilidades Desenvolver e evoluir apli…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-13T19:01:34Z",
-      "ultima_vista": "2026-12-13",
-      "expirada": false
-    },
-    {
       "id": "e1799ec9e7a2cd00b5310fb98845f1c283af68be",
       "titulo": "IT Analyst II (C#, Angular)",
       "empresa": "Banco Santander",
@@ -6099,6 +6078,40 @@
       "data_coleta": "2026-09-18T18:16:57Z",
       "ultima_vista": "2026-11-20",
       "expirada": true
+    },
+    {
+      "id": "03aa21e53a7d1df708dde2a446c5a017ce465c03",
+      "titulo": "Desenvolvedor(A) Frontend - Banco De Talentos",
+      "empresa": "Smart Sky Serviços Ltda",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-frontend-banco-talentos-em-sao-paulo__12218394.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-13T06:29:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nSobre a oportunidade\nEstamos em busca de um(a) Desenvolvedor(a) Frontend para integrar nosso time de tecnologia, atuando no desenvolvimento, manutenção e evolução de aplicações web e mobile.\nProcuramos um profissional com sólida experiência em React e TypeScript, que tenha autonomia para propor soluções técnicas e interesse em trabalhar com produtos que envolvem regras de negócio complexas, integrações e diferentes contextos de utilização.\nPrincipais responsabilidades\nDesenvolver e evoluir aplicações utilizando React e TypeScript;\nCriar componentes reutilizáveis e interfaces responsivas;\nTrabalhar com gerenciamento de estado, consumo de APIs e formulários complexos;\nParticipar de decisões técnicas e da definição de soluções junto ao time;\nRealizar Code Reviews e contribuir para a qualidade e padronização do código;\nIdentificar e solucionar problemas de performance e experiência do usuário;\nDesenvolver e manter testes automatizados;\nColaborar com as equipes de Backend, Produto, QA, Design e demais áreas durante todo o ciclo de desenvolvimento.\nRequisitos e qualificações\nExperiência sólida com JavaScript e TypeScript;\nExperiência com React e seu ecossistema;\nConhecimento de componentes, Hooks e gerenciamento de estado;\nExperiência com consumo e integração de APIs REST;\nConhecimento de HTML, CSS e desenvolvimento responsivo;\nExperiência com Git, Pull Requests e Code Review;\nExperiência com testes automatizados;…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "APIs REST",
+        "Git"
+      ],
+      "lacunas": [
+        "React Native",
+        "Next.js",
+        "Redux",
+        "Tailwind",
+        "Docker",
+        "CI/CD",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-13T19:01:34Z",
+      "ultima_vista": "2026-12-13",
+      "expirada": false
     },
     {
       "id": "97d2b2ef97d428676b690fd86dd48786bfb8707f",
@@ -7061,11 +7074,11 @@
       "id": "c9605d415a026dee5bc3b0dcd5185e606ed892bc",
       "titulo": "Golang React Fullstack Developer - Latin America, Remote",
       "empresa": "Bluelight Consulting",
-      "url": "https://www.adzuna.com.br/details/5994862185?utm_medium=api&utm_source=267e525f",
+      "url": "https://www.adzuna.com.br/details/5994790778?utm_medium=api&utm_source=267e525f",
       "fonte": "adzuna",
-      "local": "Manaus, Amazonas",
+      "local": "Salvador, Bahia",
       "modalidade": "remoto",
-      "data_publicacao": "2026-12-08T14:52:26Z",
+      "data_publicacao": "2026-12-08T13:43:53Z",
       "descricao": "Bluelight is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satisfaction. Our mission is not only to create cutting-edge applications but also to foster a collaborative and enriching work environment where each team member can grow and thrive. With a presence across the United States and Centra…",
       "score": 40,
       "skills_match": [
@@ -9036,6 +9049,26 @@
       "data_coleta": "2026-10-06T21:01:39Z",
       "ultima_vista": "2026-10-27",
       "expirada": true
+    },
+    {
+      "id": "44601b5539c999889cbfa6825eabac21c0cddbd6",
+      "titulo": "Desenvolvedor(a) Front-end Júnior",
+      "empresa": "Youse Seguros",
+      "url": "https://www.adzuna.com.br/details/6002715553?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-13T13:51:06Z",
+      "descricao": "Description Buscamos uma pessoa desenvolvedora Front-end Júnior para atuar na construção e manutenção das nossas aplicações web. Você trabalhará junto aos times de engenharia, produto e design, transformando protótipos em interfaces modernas, responsivas e fáceis de usar, com espaço para aprender e evoluir tecnicamente. Responsibilities Como vai ser o seu dia a dia? Desenvolvimento de interfaces: Criar e manter telas e componentes reutilizáveis utilizando React. Integração com APIs: Consumir A…",
+      "score": 30,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-13T19:01:12Z",
+      "ultima_vista": "2026-12-13",
+      "expirada": false
     },
     {
       "id": "f07680e55108aa1a5d6ea7887103c0866349b546",
