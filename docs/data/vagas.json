@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T03:02:55Z",
+  "atualizado_em": "2026-12-14T05:02:37Z",
   "total": 475,
   "vagas": [
     {
@@ -2343,6 +2343,29 @@
       "expirada": true
     },
     {
+      "id": "e42cfabdc59a571e2e32eb65deb28140409d9b95",
+      "titulo": "Desenvolvedor(a) Front-end React (Remoto)",
+      "empresa": "GeekHunter",
+      "url": "https://www.adzuna.com.br/details/6003003731?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-13T22:18:46Z",
+      "descricao": "ATIVIDADES: O que você irá fazer?: Atuará em um time global, em um importante cliente da Stefanini, com atuação front-end.REQUISITOS: O que você precisa?: - Tecnologias Necessárias- React TypeScript- React/JS - TypeScript - MobX - Jest - postCss Cumpre os requisitos?: Que tal demonstrar interesse nessa vaga? - Criar Perfil para Demonstrar Interesse EMPRESA: Onde você vai trabalhar?: - Cidade São Paulo - SP - Endereço - Porte Grande Porte Entregamos soluções digitais inovadoras e eficazes, que a…",
+      "score": 55,
+      "skills_match": [
+        "React",
+        "TypeScript"
+      ],
+      "lacunas": [
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T07:00:54Z",
+      "ultima_vista": "2026-12-14",
+      "expirada": false
+    },
+    {
       "id": "c39be9fb8493e4ab408ba4be157165f371743fc7",
       "titulo": "Desenvolvedores Mobile",
       "empresa": "HrSoul",
@@ -3836,29 +3859,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-17T03:01:00Z",
       "ultima_vista": "2026-11-19",
-      "expirada": true
-    },
-    {
-      "id": "e42cfabdc59a571e2e32eb65deb28140409d9b95",
-      "titulo": "Desenvolvedor(a) Front-end React (Remoto)",
-      "empresa": "GeekHunter",
-      "url": "https://www.adzuna.com.br/details/5967240026?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-15T22:05:20Z",
-      "descricao": "ATIVIDADES: O que você irá fazer?: Atuará em um time global, em um importante cliente da Stefanini, com atuação front-end.REQUISITOS: O que você precisa?: - Tecnologias Necessárias- React TypeScript- React/JS - TypeScript - MobX - Jest - postCss Cumpre os requisitos?: Que tal demonstrar interesse nessa vaga? - Criar Perfil para Demonstrar Interesse EMPRESA: Onde você vai trabalhar?: - Cidade São Paulo - SP - Endereço - Porte Grande Porte Entregamos soluções digitais inovadoras e eficazes, que a…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "TypeScript"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T07:00:54Z",
-      "ultima_vista": "2026-11-17",
       "expirada": true
     },
     {
