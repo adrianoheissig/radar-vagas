@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-14T11:02:52Z",
-  "total": 475,
+  "atualizado_em": "2026-12-14T13:02:51Z",
+  "total": 476,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -5009,6 +5009,30 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:40Z",
       "ultima_vista": "2026-12-04",
+      "expirada": false
+    },
+    {
+      "id": "8bc5f9fb3d92c97c7d85a7eefdd7a46533e8bde9",
+      "titulo": "Analista De Sistemas",
+      "empresa": "Empresa confidencial",
+      "url": "https://www.infojobs.com.br/vaga-de-analista-sistemas-em-sao-paulo__12304350.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T11:39:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nPrincipais responsabilidades\nPrestar suporte técnico aos usuários dos sistemas corporativos da empresa.\nIdentificar, analisar e solucionar problemas relacionados aos sistemas.\nRealizar consultas, análises e manipulação de dados utilizando SQL Server.\nDesenvolver, manter e aprimorar relatórios e dashboards utilizando SQL Server Reporting Services (SSRS).\nAtuar na manutenção, correção e melhoria de sistemas e aplicações.\nApoiar o desenvolvimento de novas funcionalidades e soluções tecnológicas.\nRealizar testes, validações e documentações de sistemas.\nInteragir com as áreas de negócio para entender necessidades e propor melhorias.\n\nRequisitos e conhecimentos necessários\nConhecimento em SQL Server, incluindo consultas SQL, views, procedures e análise de dados.\nConhecimento em SQL Server Reporting Services (SSRS) para desenvolvimento e manutenção de relatórios.\nConhecimento em lógica de programação e linguagens de programação (Delphi, Java, React).\nExperiência em Integrações via API e Web Services.\nTroca de arquivos XML, JSON e layouts específicos.\nIntegração com sistemas ERP.\nExperiência ou conhecimento em suporte a sistemas e atendimento a usuários.\nCapacidade de análise, diagnóstico e resolução de problemas.\nAbertura e acompanhamento de chamados junto aos fornecedores.\nBoa comunicação, organização e facilidade para trabalhar em equipe.\r\n Benefícios:\r\n -. Restaurante no local\r\n -. Assistência médica\r\n -. Assistê…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "Java",
+        "SQL"
+      ],
+      "lacunas": [
+        "SQL Server"
+      ],
+      "experiencia_exigida": 3,
+      "data_coleta": "2026-12-14T13:01:34Z",
+      "ultima_vista": "2026-12-14",
       "expirada": false
     },
     {
