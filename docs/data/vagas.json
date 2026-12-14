@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T01:03:11Z",
+  "atualizado_em": "2026-12-14T01:43:48Z",
   "total": 475,
   "vagas": [
     {
@@ -1317,6 +1317,37 @@
       "expirada": true
     },
     {
+      "id": "6e2fa5725ca2ac71933db7898c8970e609e5345f",
+      "titulo": "Programação Front-end",
+      "empresa": "PRAVY",
+      "url": "https://www.adzuna.com.br/details/6003003991?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-13T22:18:49Z",
+      "descricao": "Se você gosta de tecnologia, é apaixonado(a) por entregar a melhor experiência pro usuário, gosta de fazer um código limpo e organizado, é curioso(a) por novas ferramentas e conhecimentos e gosta de participar de conversas para melhorar as entregas, temos um lugar pra você. Requisitos Domínio em HTML, CSS, JavaScript Vanilla e Typescript; Domínio em Angular; Domínio de WordPress; Domínio em Git e versionamento de projetos; SASS, Less e Bootstrap; Noções de React e Vue.js; Conhecimento de PHP; N…",
+      "score": 60,
+      "skills_match": [
+        "React",
+        "Angular",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "lacunas": [
+        "Vue.js",
+        "Sass",
+        "Bootstrap",
+        "PHP"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T07:00:54Z",
+      "ultima_vista": "2026-12-14",
+      "expirada": false
+    },
+    {
       "id": "707da17fdbb9255644e3a42449554c9d6d606e41",
       "titulo": "Desenvolvedor Mobile React Native / TypeScript - SP",
       "empresa": "Innolevels",
@@ -2023,37 +2054,6 @@
       "expirada": true
     },
     {
-      "id": "6e2fa5725ca2ac71933db7898c8970e609e5345f",
-      "titulo": "Programação Front-end",
-      "empresa": "PRAVY",
-      "url": "https://www.adzuna.com.br/details/5967240276?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-15T22:05:22Z",
-      "descricao": "Se você gosta de tecnologia, é apaixonado(a) por entregar a melhor experiência pro usuário, gosta de fazer um código limpo e organizado, é curioso(a) por novas ferramentas e conhecimentos e gosta de participar de conversas para melhorar as entregas, temos um lugar pra você. Requisitos Domínio em HTML, CSS, JavaScript Vanilla e Typescript; Domínio em Angular; Domínio de WordPress; Domínio em Git e versionamento de projetos; SASS, Less e Bootstrap; Noções de React e Vue.js; Conhecimento de PHP; N…",
-      "score": 60,
-      "skills_match": [
-        "React",
-        "Angular",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Git"
-      ],
-      "lacunas": [
-        "Vue.js",
-        "Sass",
-        "Bootstrap",
-        "PHP"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T07:00:54Z",
-      "ultima_vista": "2026-11-17",
-      "expirada": true
-    },
-    {
       "id": "570abf6cf7c0a63ff8cb7472908b8b993a936dd8",
       "titulo": "Desenvolvedor Fullstack",
       "empresa": "Mblabs",
@@ -2341,6 +2341,30 @@
       "data_coleta": "2026-09-19T21:00:36Z",
       "ultima_vista": "2026-10-21",
       "expirada": true
+    },
+    {
+      "id": "c39be9fb8493e4ab408ba4be157165f371743fc7",
+      "titulo": "Desenvolvedores Mobile",
+      "empresa": "HrSoul",
+      "url": "https://www.adzuna.com.br/details/6003003284?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-13T22:18:42Z",
+      "descricao": "Escolaridade: Ensino Fundamental - Completo PCD: Não Contratação: Pessoa Jurídica Benefícios: Refeitório Descrição: Desenvolvedores Mobile - Níveis Júnior, Pleno e Sênior - 100% Remoto Experiência com desenvolvimento IOS e Android; Vivências com JAVA, Kotlin, Swift e React Native; Bons conhecimentos com Flutter e JSON; Desejável conhecimentos em IIB, Metodologias Cascade e Ágeis, especialmente SCRUM, Hard User de tecnologias smartphones; Projeto de 8 meses com grande possibilidade de extensão; …",
+      "score": 55,
+      "skills_match": [
+        "Java",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [
+        "React Native",
+        "Kotlin"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T07:00:54Z",
+      "ultima_vista": "2026-12-14",
+      "expirada": false
     },
     {
       "id": "2e7e9e49796d75e2105e1f4a93715ba39488d8a3",
@@ -3365,30 +3389,6 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-01T01:00:45Z",
-      "ultima_vista": "2026-11-27",
-      "expirada": true
-    },
-    {
-      "id": "c39be9fb8493e4ab408ba4be157165f371743fc7",
-      "titulo": "Desenvolvedores Mobile",
-      "empresa": "HrSoul",
-      "url": "https://www.adzuna.com.br/details/5978940563?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-25T22:12:21Z",
-      "descricao": "Escolaridade: Ensino Fundamental - Completo PCD: Não Contratação: Pessoa Jurídica Benefícios: Refeitório Descrição: Desenvolvedores Mobile - Níveis Júnior, Pleno e Sênior - 100% Remoto Experiência com desenvolvimento IOS e Android; Vivências com JAVA, Kotlin, Swift e React Native; Bons conhecimentos com Flutter e JSON; Desejável conhecimentos em IIB, Metodologias Cascade e Ágeis, especialmente SCRUM, Hard User de tecnologias smartphones; Projeto de 8 meses com grande possibilidade de extensão; …",
-      "score": 55,
-      "skills_match": [
-        "Java",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "React Native",
-        "Kotlin"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-11-27",
       "expirada": true
     },
@@ -4463,6 +4463,53 @@
       "expirada": false
     },
     {
+      "id": "bb54adf4270bf96c61490fd57dd8e3dcbff11099",
+      "titulo": "Assistente de UX Design - Idook",
+      "empresa": "BURH",
+      "url": "https://www.adzuna.com.br/details/6003004389?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-13T22:18:52Z",
+      "descricao": "Precisamos de uma pessoa que domine metodologias ágil, saiba usar o Figma, organizar o Notion e fazer boas apresentações no Canvas, O MVP está feito em Node e React, o Design System em Figma. Conhecer essas tecnologias é um diferencial. Buscamos pessoas pró ativas, criativas, flexíveis e engajadas. O IDook é uma Startup sediada no Parque Tecnológico São José dos Campos. Nosso produto é uma plataforma de relacionamento entre membros e organizações não governamentais. Nós fazemos isso utilizando …",
+      "score": 50,
+      "skills_match": [
+        "React",
+        "Figma",
+        "Node.js",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T07:00:54Z",
+      "ultima_vista": "2026-12-14",
+      "expirada": false
+    },
+    {
+      "id": "5c66f8bd3ad027b552ac33ae563f39548214edab",
+      "titulo": "Desenvolvedor Front-end - Idook",
+      "empresa": "BURH",
+      "url": "https://www.adzuna.com.br/details/6003004367?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-13T22:18:52Z",
+      "descricao": "Precisamos de uma pessoa que domine os frameworks React JS e React Native. O Back-end do MVP está feito em Node e o Design System em Figma. Conhecer essas tecnologias é um diferencial. Buscamos pessoas pró ativas, criativas, flexíveis e engajadas. O IDook é uma Startup sediada no Parque Tecnológico São José dos Campos. Nosso produto é uma plataforma de relacionamento entre membros e organizações não governamentais. Nós fazemos isso utilizando identidade digital e a tecnologia de Blockchain. Tem…",
+      "score": 50,
+      "skills_match": [
+        "React",
+        "Figma",
+        "Node.js"
+      ],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T07:00:54Z",
+      "ultima_vista": "2026-12-14",
+      "expirada": false
+    },
+    {
       "id": "4c27bedf777c8f5d70f3e72de362213f2a0d83c7",
       "titulo": "Desenvolvedor Front-end Mobile React Remoto",
       "empresa": "Tecla T",
@@ -4722,53 +4769,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-23T07:00:55Z",
       "ultima_vista": "2026-11-18",
-      "expirada": true
-    },
-    {
-      "id": "bb54adf4270bf96c61490fd57dd8e3dcbff11099",
-      "titulo": "Assistente de UX Design - Idook",
-      "empresa": "BURH",
-      "url": "https://www.adzuna.com.br/details/5967240671?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-15T22:05:24Z",
-      "descricao": "Precisamos de uma pessoa que domine metodologias ágil, saiba usar o Figma, organizar o Notion e fazer boas apresentações no Canvas, O MVP está feito em Node e React, o Design System em Figma. Conhecer essas tecnologias é um diferencial. Buscamos pessoas pró ativas, criativas, flexíveis e engajadas. O IDook é uma Startup sediada no Parque Tecnológico São José dos Campos. Nosso produto é uma plataforma de relacionamento entre membros e organizações não governamentais. Nós fazemos isso utilizando …",
-      "score": 50,
-      "skills_match": [
-        "React",
-        "Figma",
-        "Node.js",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T07:00:54Z",
-      "ultima_vista": "2026-11-17",
-      "expirada": true
-    },
-    {
-      "id": "5c66f8bd3ad027b552ac33ae563f39548214edab",
-      "titulo": "Desenvolvedor Front-end - Idook",
-      "empresa": "BURH",
-      "url": "https://www.adzuna.com.br/details/5967240651?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-15T22:05:24Z",
-      "descricao": "Precisamos de uma pessoa que domine os frameworks React JS e React Native. O Back-end do MVP está feito em Node e o Design System em Figma. Conhecer essas tecnologias é um diferencial. Buscamos pessoas pró ativas, criativas, flexíveis e engajadas. O IDook é uma Startup sediada no Parque Tecnológico São José dos Campos. Nosso produto é uma plataforma de relacionamento entre membros e organizações não governamentais. Nós fazemos isso utilizando identidade digital e a tecnologia de Blockchain. Tem…",
-      "score": 50,
-      "skills_match": [
-        "React",
-        "Figma",
-        "Node.js"
-      ],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T07:00:54Z",
-      "ultima_vista": "2026-11-17",
       "expirada": true
     },
     {
@@ -8807,6 +8807,31 @@
       "expirada": true
     },
     {
+      "id": "2021d04e4526d002b4ba20fd4898dce13652e612",
+      "titulo": "Desenvolvedor Full Stack Pj",
+      "empresa": "Adonai RH",
+      "url": "https://www.adzuna.com.br/details/6003003260?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-13T22:18:42Z",
+      "descricao": "DESENVOLVEDOR FULLSTACK Adonai RH em parceria com Fintech, está com 1 vaga(s) em aberto. RESPONSABILIDADES: Responsável por todo o desenvolvido da ferramenta, back end e front end; Responsável pela arquitetura do sistema e contato direto com o CEO da empresa. REQUISITOS: Imprescindível experiência com as tecnologias JavaScript, Vue.JS, Node.JS, Nuxt.JS e cloud AWS. Faixa salarial de: 15.000,00 a 18.000,00 Observações: Contratação modalidade PJ; Vaga home office nível BRASIL Tipo de vaga: Tempo …",
+      "score": 35,
+      "skills_match": [
+        "JavaScript",
+        "Node.js"
+      ],
+      "lacunas": [
+        "Vue.js",
+        "Nuxt",
+        "AWS"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T07:00:37Z",
+      "ultima_vista": "2026-12-14",
+      "expirada": false
+    },
+    {
       "id": "313c4c146003ec84a14de63f0135776303a8bf8c",
       "titulo": "Líder Técnico Iii - Diversos Benefícios",
       "empresa": "Caderno Nacional",
@@ -8918,31 +8943,6 @@
       "expirada": true
     },
     {
-      "id": "2021d04e4526d002b4ba20fd4898dce13652e612",
-      "titulo": "Desenvolvedor Full Stack Pj",
-      "empresa": "Adonai RH",
-      "url": "https://www.adzuna.com.br/details/5967239535?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-15T22:05:16Z",
-      "descricao": "DESENVOLVEDOR FULLSTACK Adonai RH em parceria com Fintech, está com 1 vaga(s) em aberto. RESPONSABILIDADES: Responsável por todo o desenvolvido da ferramenta, back end e front end; Responsável pela arquitetura do sistema e contato direto com o CEO da empresa. REQUISITOS: Imprescindível experiência com as tecnologias JavaScript, Vue.JS, Node.JS, Nuxt.JS e cloud AWS. Faixa salarial de: 15.000,00 a 18.000,00 Observações: Contratação modalidade PJ; Vaga home office nível BRASIL Tipo de vaga: Tempo …",
-      "score": 35,
-      "skills_match": [
-        "JavaScript",
-        "Node.js"
-      ],
-      "lacunas": [
-        "Vue.js",
-        "Nuxt",
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T07:00:37Z",
-      "ultima_vista": "2026-11-17",
-      "expirada": true
-    },
-    {
       "id": "0136fec71485c436d83262d791bf1cdbdcd5c5cc",
       "titulo": "Dobrador - AÇO INOX",
       "empresa": "A INOX INDUSTRIA E COMERCIO LTDA",
@@ -8995,6 +8995,101 @@
       "data_coleta": "2026-10-06T21:01:39Z",
       "ultima_vista": "2026-10-27",
       "expirada": true
+    },
+    {
+      "id": "7b7967a48c9ea21e624e03db873ac69debfaf864",
+      "titulo": "Desenvolvedor Front End",
+      "empresa": "Gateware",
+      "url": "https://www.adzuna.com.br/details/6003004359?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-13T22:18:52Z",
+      "descricao": "Experiências e qualificações: - Mínimo de 02 anos de experiência ou mais - Junior ou Pleno - Frontend HTML5, CSS3, React, Java Script e Type Script - Formação (Engenharia de software, Ciências da computação e Sistema de Informação) - Metodologias ágeis - Raciocínio lógico, capacidade analítica, proativo e capacidade de aprender rapidamente novas linguagens e tecnologias. - Desejável experiência com Portais de internet - Permanecer pelo menos um ano em seus respectivos trabalhos - Contratação pr…",
+      "score": 30,
+      "skills_match": [
+        "React",
+        "HTML",
+        "CSS",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": 2,
+      "data_coleta": "2026-09-22T07:00:54Z",
+      "ultima_vista": "2026-12-14",
+      "expirada": false
+    },
+    {
+      "id": "057161f3e294b821f8b4869e1db8315a3f70dc8d",
+      "titulo": "Desenvolvedor React Native",
+      "empresa": "Curriculum.com.br",
+      "url": "https://www.adzuna.com.br/details/6003004390?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-13T22:18:52Z",
+      "descricao": "Superior completo ou cursando Ciência da Computação, Análise de Sistemas, Banco de Dados, e áreas afins; Experiência como Desenvolvedor React Native e React JS; Conhecimento em modelos ágeis utilizando Scrum, SCP e API's; Desenvolvimento com Webservices (SOAP e REST); Vivência com desenvolvimento Front end em geral (JavaScript, HTML, LESS e CSS; Desejável experiência em práticas DevOps; Desenvolvimento com testes automatizados, design de arquitetura voltadas à cenários de alta escalabilidade e …",
+      "score": 30,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "APIs REST",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [
+        "React Native",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T07:00:54Z",
+      "ultima_vista": "2026-12-14",
+      "expirada": false
+    },
+    {
+      "id": "b81178ad2465254962a68c9af6d999a6c5b601b0",
+      "titulo": "Pessoa Desenvolvedora Full Stack Pl",
+      "empresa": "NAVA - Technology for Business",
+      "url": "https://www.adzuna.com.br/details/6003004267?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-13T22:18:51Z",
+      "descricao": "A NAVA está em busca de uma Pessoa Desenvolvedora JAVA Full Stack PL para fazer parte do nosso time de pessoas incríveis! Aqui na NAVA a Pessoa Desenvolvedora JAVA Full Stack PL é responsável por: Desenvolver soluções com foco na monitoração de infraestrutura e negócio; Desenvolver voltado a testes (TDD); Participar de projetos de softwares escaláveis; Escrever códigos limpos e funcionais back end; Diagnosticar, depurar e atualizar softwares; Fazer análise de códigos, construir e sustentar micr…",
+      "score": 30,
+      "skills_match": [
+        "Java"
+      ],
+      "lacunas": [
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T07:01:04Z",
+      "ultima_vista": "2026-12-14",
+      "expirada": false
+    },
+    {
+      "id": "87ef3a25d32156f220815f8208c0fa6e850e2ac0",
+      "titulo": "Desenvolvedor Web Front End - React",
+      "empresa": "Moot It Consulting",
+      "url": "https://www.adzuna.com.br/details/6003004221?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-13T22:18:51Z",
+      "descricao": "Está em busca de novos desafios e crescimento profissional? Você encontra na MOOT Requisitos necessários para esse novo desafio: - Atuar com desenvolvimento de sistemas Web na área de logística e transportes;: - Programação front-end com React;: - Atuação principal nas áreas de desenvolvimento Front-End: - Experiência em desenvolvimento de sistemas Web utilizando Framework Javascript React: - Familiaridade com os princípios e metodologias ágeis (Scrum, Kanban): - Algoritmos; técnicas de p…",
+      "score": 30,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T07:00:54Z",
+      "ultima_vista": "2026-12-14",
+      "expirada": false
     },
     {
       "id": "44601b5539c999889cbfa6825eabac21c0cddbd6",
@@ -10473,101 +10568,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T11:02:23Z",
       "ultima_vista": "2026-11-18",
-      "expirada": true
-    },
-    {
-      "id": "7b7967a48c9ea21e624e03db873ac69debfaf864",
-      "titulo": "Desenvolvedor Front End",
-      "empresa": "Gateware",
-      "url": "https://www.adzuna.com.br/details/5967240641?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-15T22:05:24Z",
-      "descricao": "Experiências e qualificações: - Mínimo de 02 anos de experiência ou mais - Junior ou Pleno - Frontend HTML5, CSS3, React, Java Script e Type Script - Formação (Engenharia de software, Ciências da computação e Sistema de Informação) - Metodologias ágeis - Raciocínio lógico, capacidade analítica, proativo e capacidade de aprender rapidamente novas linguagens e tecnologias. - Desejável experiência com Portais de internet - Permanecer pelo menos um ano em seus respectivos trabalhos - Contratação pr…",
-      "score": 30,
-      "skills_match": [
-        "React",
-        "HTML",
-        "CSS",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": 2,
-      "data_coleta": "2026-09-22T07:00:54Z",
-      "ultima_vista": "2026-11-17",
-      "expirada": true
-    },
-    {
-      "id": "b81178ad2465254962a68c9af6d999a6c5b601b0",
-      "titulo": "Pessoa Desenvolvedora Full Stack Pl",
-      "empresa": "NAVA - Technology for Business",
-      "url": "https://www.adzuna.com.br/details/5967240552?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-15T22:05:24Z",
-      "descricao": "A NAVA está em busca de uma Pessoa Desenvolvedora JAVA Full Stack PL para fazer parte do nosso time de pessoas incríveis! Aqui na NAVA a Pessoa Desenvolvedora JAVA Full Stack PL é responsável por: Desenvolver soluções com foco na monitoração de infraestrutura e negócio; Desenvolver voltado a testes (TDD); Participar de projetos de softwares escaláveis; Escrever códigos limpos e funcionais back end; Diagnosticar, depurar e atualizar softwares; Fazer análise de códigos, construir e sustentar micr…",
-      "score": 30,
-      "skills_match": [
-        "Java"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T07:01:04Z",
-      "ultima_vista": "2026-11-17",
-      "expirada": true
-    },
-    {
-      "id": "057161f3e294b821f8b4869e1db8315a3f70dc8d",
-      "titulo": "Desenvolvedor React Native",
-      "empresa": "Curriculum.com.br",
-      "url": "https://www.adzuna.com.br/details/5967240674?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-15T22:05:24Z",
-      "descricao": "Superior completo ou cursando Ciência da Computação, Análise de Sistemas, Banco de Dados, e áreas afins; Experiência como Desenvolvedor React Native e React JS; Conhecimento em modelos ágeis utilizando Scrum, SCP e API's; Desenvolvimento com Webservices (SOAP e REST); Vivência com desenvolvimento Front end em geral (JavaScript, HTML, LESS e CSS; Desejável experiência em práticas DevOps; Desenvolvimento com testes automatizados, design de arquitetura voltadas à cenários de alta escalabilidade e …",
-      "score": 30,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "React Native",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T07:00:54Z",
-      "ultima_vista": "2026-11-17",
-      "expirada": true
-    },
-    {
-      "id": "87ef3a25d32156f220815f8208c0fa6e850e2ac0",
-      "titulo": "Desenvolvedor Web Front End - React",
-      "empresa": "Moot It Consulting",
-      "url": "https://www.adzuna.com.br/details/5967240505?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-15T22:05:23Z",
-      "descricao": "Está em busca de novos desafios e crescimento profissional? Você encontra na MOOT Requisitos necessários para esse novo desafio: - Atuar com desenvolvimento de sistemas Web na área de logística e transportes;: - Programação front-end com React;: - Atuação principal nas áreas de desenvolvimento Front-End: - Experiência em desenvolvimento de sistemas Web utilizando Framework Javascript React: - Familiaridade com os princípios e metodologias ágeis (Scrum, Kanban): - Algoritmos; técnicas de p…",
-      "score": 30,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T07:00:54Z",
-      "ultima_vista": "2026-11-17",
       "expirada": true
     },
     {
