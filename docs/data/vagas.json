@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T09:02:40Z",
+  "atualizado_em": "2026-12-14T11:02:52Z",
   "total": 475,
   "vagas": [
     {
@@ -2343,6 +2343,32 @@
       "expirada": true
     },
     {
+      "id": "441bb31861cee1fca5b362cd56a9827c3b6f0bfc",
+      "titulo": "Analista De Sistemas - Recrutamento Aberto",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6003331655?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T04:08:05Z",
+      "descricao": "ATRIBUIÇÕES: Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS REQUISITOS: Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS JORNADA: Segunda a Sexta ás 9:00 a 18:00 BENEFÍCIOS: CLT V.R PLR VT ou Estacionamento Assistencia Medica e Dental Seguro de vida Gympass Incentivo com relação da avaliação anual Auxilio Creche Vaga aberta e verificada pelo portal Buscar…",
+      "score": 55,
+      "skills_match": [
+        "TypeScript",
+        "Node.js",
+        "Java"
+      ],
+      "lacunas": [
+        "NestJS",
+        "Spring",
+        "AWS"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-03T07:01:17Z",
+      "ultima_vista": "2026-12-14",
+      "expirada": false
+    },
+    {
       "id": "4761e0c68cefdda2a6b38fa2ab61d87a2fb6040f",
       "titulo": "Desenvolvedor UI / React - Recrutamento Aberto",
       "empresa": "",
@@ -2945,32 +2971,6 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-15T11:10:58Z",
-      "ultima_vista": "2026-12-10",
-      "expirada": false
-    },
-    {
-      "id": "441bb31861cee1fca5b362cd56a9827c3b6f0bfc",
-      "titulo": "Analista De Sistemas - Recrutamento Aberto",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5993023439?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-07T04:04:16Z",
-      "descricao": "ATRIBUIÇÕES: Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS REQUISITOS: Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS JORNADA: Segunda a Sexta ás 9:00 a 18:00 BENEFÍCIOS: CLT V.R PLR VT ou Estacionamento Assistencia Medica e Dental Seguro de vida Gympass Incentivo com relação da avaliação anual Auxilio Creche Vaga aberta e verificada pelo portal Buscar…",
-      "score": 55,
-      "skills_match": [
-        "TypeScript",
-        "Node.js",
-        "Java"
-      ],
-      "lacunas": [
-        "NestJS",
-        "Spring",
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-03T07:01:17Z",
       "ultima_vista": "2026-12-10",
       "expirada": false
     },
@@ -4511,6 +4511,27 @@
       "expirada": false
     },
     {
+      "id": "eb284feb2182479fbcd634173f0fc283ff0bb60f",
+      "titulo": "Desenvolvedor Back-end (Node.js e Typescript) Pleno",
+      "empresa": "Inklua Servicos Para Inclusao de Pcd Ltda",
+      "url": "https://www.adzuna.com.br/details/6003004222?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-13T22:18:51Z",
+      "descricao": "Aplicar melhores práticas de programação; Planejamento, desenvolvimento e manutenção de backend de aplicações; Analisar e evidenciar os impactos de mudanças nos módulos antes que elas sejam aplicadas; Investigar a causa de problemas e propor soluções definitivas para eles ou propor soluções de contorno enquanto busca soluções definitivas; Criação e revisão da documentação técnica de aplicações. CARGO: Desenvolvedor Back-end LOCAL: remoto SALÁRIO: a combinar HORÁRIO: flexível BENEFÍCIOS: Salário…",
+      "score": 50,
+      "skills_match": [
+        "TypeScript",
+        "Node.js"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-21T23:01:13Z",
+      "ultima_vista": "2026-12-14",
+      "expirada": false
+    },
+    {
       "id": "4c27bedf777c8f5d70f3e72de362213f2a0d83c7",
       "titulo": "Desenvolvedor Front-end Mobile React Remoto",
       "empresa": "Tecla T",
@@ -4770,27 +4791,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-23T07:00:55Z",
       "ultima_vista": "2026-11-18",
-      "expirada": true
-    },
-    {
-      "id": "eb284feb2182479fbcd634173f0fc283ff0bb60f",
-      "titulo": "Desenvolvedor Back-end (Node.js e Typescript) Pleno",
-      "empresa": "Inklua Servicos Para Inclusao de Pcd Ltda",
-      "url": "https://www.adzuna.com.br/details/5967240507?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-15T22:05:23Z",
-      "descricao": "Aplicar melhores práticas de programação; Planejamento, desenvolvimento e manutenção de backend de aplicações; Analisar e evidenciar os impactos de mudanças nos módulos antes que elas sejam aplicadas; Investigar a causa de problemas e propor soluções definitivas para eles ou propor soluções de contorno enquanto busca soluções definitivas; Criação e revisão da documentação técnica de aplicações. CARGO: Desenvolvedor Back-end LOCAL: remoto SALÁRIO: a combinar HORÁRIO: flexível BENEFÍCIOS: Salário…",
-      "score": 50,
-      "skills_match": [
-        "TypeScript",
-        "Node.js"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-21T23:01:13Z",
-      "ultima_vista": "2026-11-17",
       "expirada": true
     },
     {
