@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-15T13:03:04Z",
-  "total": 478,
+  "atualizado_em": "2026-12-15T15:02:59Z",
+  "total": 481,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -1268,6 +1268,60 @@
       "expirada": true
     },
     {
+      "id": "3eadf9fae4828c6f3b09e283816e2b0bab1105ed",
+      "titulo": "Desenvolvedor Full Stack",
+      "empresa": "Empresa confidencial",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-full-stack-em-sao-paulo__12309500.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-15T14:35:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nDESENVOLVEDOR FULL STACK – PJ\n Localização: Jardim Paulista – São Paulo/SP (próximo ao metrô Oscar Freire).\n Segmento: Franqueadora.\n Modelo de atuação: Presencial | PJ.\n REMUNERAÇÃO:\n• R$ 3.500,00 mensais, com possibilidade de negociação.\n• Contratação mediante emissão de nota fiscal.\n HORÁRIO:\n• Das 08h30 às 18h00.\n• Carga horária de 42 horas semanais.\n• Disponibilidade para demandas adicionais, quando necessário.\n BENEFÍCIOS:\n• Vale-transporte pago em dinheiro, conforme a necessidade do trajeto.\n ATIVIDADES A SEREM EXERCIDAS:\n• Desenvolvimento e manutenção do sistema próprio da empresa.\n• Desenvolvimento de códigos, APIs, interfaces e regras de negócio.\n• Integração de sistemas e serviços.\n• Desenvolvimento de novas funcionalidades e melhorias.\n• Manipulação de bancos de dados, testes automatizados e correção de falhas.\n• Suporte técnico aos franqueados e colaboradores internos, por telefone, WhatsApp e acesso remoto.\n• Atuação em conjunto com a equipe de TI.\n REQUISITOS:\n• Ensino Médio completo.\n• Experiência mínima de 6 meses na área de desenvolvimento.\n• Conhecimentos intermediários a avançados em PHP, JavaScript, MySQL, Node.js, React, Next.js, APIs e integrações de sistemas.\n• Experiência com desenvolvimento de sites, aplicativos e sistemas próprios.\n• Disponibilidade para contratação PJ.\n• Perfil dinâmico, responsável, proativo e criativo.\n DIFERENCIAIS:\n• Ensino Superior.\n Previsão de contratação pa…",
+      "score": 60,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "MySQL"
+      ],
+      "lacunas": [
+        "Next.js",
+        "PHP",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": 1,
+      "data_coleta": "2026-12-15T15:01:36Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "e40236fff40865c970bad2a8787b9cb22ee534f6",
+      "titulo": "Desenvolvedor De TI",
+      "empresa": "Empresa confidencial",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-ti-em-sao-paulo__12309481.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-15T14:32:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nDESENVOLVEDOR DE TI – PJ\n Localização: Jardim Paulista – São Paulo/SP (próximo ao metrô Oscar Freire).\n Segmento: Franqueadora.\n Modelo de atuação: Presencial | PJ.\n REMUNERAÇÃO:\n• R$ 3.500,00 mensais, com possibilidade de negociação.\n• Contratação mediante emissão de nota fiscal.\n HORÁRIO:\n• Das 08h30 às 18h00.\n• Carga horária de 42 horas semanais.\n• Disponibilidade para demandas adicionais, quando necessário.\n BENEFÍCIOS:\n• Vale-transporte pago em dinheiro, conforme a necessidade do trajeto.\n ATIVIDADES A SEREM EXERCIDAS:\n• Desenvolvimento e manutenção do sistema próprio da empresa.\n• Desenvolvimento de códigos, APIs, interfaces e regras de negócio.\n• Integração de sistemas e serviços.\n• Desenvolvimento de novas funcionalidades e melhorias.\n• Manipulação de bancos de dados, testes automatizados e correção de falhas.\n• Suporte técnico aos franqueados e colaboradores internos, por telefone, WhatsApp e acesso remoto.\n• Atuação em conjunto com a equipe de TI.\n REQUISITOS:\n• Ensino Médio completo.\n• Experiência mínima de 6 meses na área de desenvolvimento.\n• Conhecimentos intermediários a avançados em PHP, JavaScript, MySQL, Node.js, React, Next.js, APIs e integrações de sistemas.\n• Experiência com desenvolvimento de sites, aplicativos e sistemas próprios.\n• Disponibilidade para contratação PJ.\n• Perfil dinâmico, responsável, proativo e criativo.\n DIFERENCIAIS:\n• Ensino Superior.\n Previsão de contratação para ja…",
+      "score": 60,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "MySQL"
+      ],
+      "lacunas": [
+        "Next.js",
+        "PHP",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": 1,
+      "data_coleta": "2026-12-15T15:01:36Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
       "id": "37d39e0a7b872ba7200282274ea7466a79f8b515",
       "titulo": "Desenvolvedor Mobile React Native / TypeScript",
       "empresa": "Innolevels",
@@ -2294,6 +2348,33 @@
       "expirada": true
     },
     {
+      "id": "7295967f35d62896ca60cba63f377b904ea9a8a5",
+      "titulo": "DESENVOLVEDOR FRONTEND - ANGULAR",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6005073126?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-15T10:14:49Z",
+      "descricao": "Desenvolvedor FrontEnd - Angular Nível Sênior (2 vagas) - Atuação remota Sólida experiência em desenvolvimento de software, com forte atuação em Angular 10 e versões posteriores; Experiência com gerenciamento de estado utilizando ferramentas como NgRx e/ou Akita; Experiência com versionamento de código utilizando Git e com frameworks de testes, como Jasmine, Karma, Jest e Cypress; Domínio em TypeScript, JavaScript (ES6), HTML5 e CSS3; Vivência com desenvolvimento responsivo e compatibilidade cr…",
+      "score": 55,
+      "skills_match": [
+        "Angular",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "lacunas": [
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-21T11:01:03Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
       "id": "d7bf499e2f4a1ea016b9b9c20d7f7961340fb36b",
       "titulo": "Desenvolvedor FrontEnd - Angular - Recrutamento Aberto",
       "empresa": "",
@@ -3014,33 +3095,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-15T11:11:13Z",
       "ultima_vista": "2026-12-08",
-      "expirada": false
-    },
-    {
-      "id": "7295967f35d62896ca60cba63f377b904ea9a8a5",
-      "titulo": "DESENVOLVEDOR FRONTEND - ANGULAR",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5992355401?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-06T10:11:33Z",
-      "descricao": "Desenvolvedor FrontEnd - Angular Nível Sênior (2 vagas) - Atuação remota Sólida experiência em desenvolvimento de software, com forte atuação em Angular 10 e versões posteriores; Experiência com gerenciamento de estado utilizando ferramentas como NgRx e/ou Akita; Experiência com versionamento de código utilizando Git e com frameworks de testes, como Jasmine, Karma, Jest e Cypress; Domínio em TypeScript, JavaScript (ES6), HTML5 e CSS3; Vivência com desenvolvimento responsivo e compatibilidade cr…",
-      "score": 55,
-      "skills_match": [
-        "Angular",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Git"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-21T11:01:03Z",
-      "ultima_vista": "2026-12-10",
       "expirada": false
     },
     {
@@ -6580,6 +6634,42 @@
       "data_coleta": "2026-09-15T11:11:43Z",
       "ultima_vista": "2026-10-25",
       "expirada": true
+    },
+    {
+      "id": "91df5f7b138c820751aecd18d7ef6045fa6235ae",
+      "titulo": "QA - Vaga Afirmativa (Brasil)",
+      "empresa": "NTT DATA Europe & LATAM",
+      "url": "https://www.infojobs.com.br/vaga-de-qa-vaga-afirmativa-brasil-em-__12309577.aspx",
+      "fonte": "infojobs",
+      "local": "Todo Brasil",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-15T14:44:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nDescrição da Vaga\nEstamos em busca de um(a) Engenheiro(a) Sênior de Automação de Testes para apoiar e liderar o design, desenvolvimento e manutenção da nossa infraestrutura de testes automatizados. Este profissional atuará em parceria próxima com as equipes de Desenvolvimento e DevOps para construir frameworks de automação de testes robustos e escaláveis, garantindo ciclos de entrega ágeis e altos padrões de qualidade.\nTrata-se de uma posição prática (hands-on), ideal para alguém que assume a responsabilidade pela estratégia de qualidade do produto e também apoia o desenvolvimento técnico da equipe por meio de mentoria.\nResponsabilidades\nProjetar, desenvolver e manter frameworks de testes automatizados para aplicações Web, APIs e/ou Mobile.\nApoiar e liderar a estratégia de automação de testes, incluindo decisões sobre ferramentas e definição de prioridades de cobertura de testes.\nIntegrar testes automatizados aos pipelines de CI/CD para viabilizar entregas rápidas e confiáveis.\nIdentificar lacunas na cobertura de testes e propor soluções proativas para mitigá-las.\nInvestigar e analisar falhas em testes automatizados, diferenciando defeitos reais de testes instáveis (flaky tests).\nColaborar com desenvolvedores para melhorar a testabilidade do código.\nMonitorar a saúde da suíte de testes, tempo de execução e métricas de confiabilidade.\nContribuir com iniciativas de testes de performance, carga e segurança quand…",
+      "score": 40,
+      "skills_match": [
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "APIs REST",
+        "Git",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [
+        "Python",
+        "C#",
+        "GraphQL",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "CI/CD",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": 5,
+      "data_coleta": "2026-12-15T15:01:45Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
     },
     {
       "id": "6c67d2381988f5ea6bc17e46b20d4abd8d6088ff",
