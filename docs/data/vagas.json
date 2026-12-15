@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-15T19:03:02Z",
-  "total": 481,
+  "atualizado_em": "2026-12-15T21:03:04Z",
+  "total": 482,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -3044,7 +3044,6 @@
         "C#",
         ".NET",
         "PostgreSQL",
-        "Redis",
         "Docker",
         "Testes automatizados"
       ],
@@ -5191,8 +5190,29 @@
         "APIs REST"
       ],
       "lacunas": [],
-      "experiencia_exigida": 3,
+      "experiencia_exigida": null,
       "data_coleta": "2026-12-14T21:01:44Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "e7be96a505c215c7791ca52c79f58c8d700c2b45",
+      "titulo": "Professor Em Desenvolvimento Web E Mobile",
+      "empresa": "ETAPA",
+      "url": "https://www.infojobs.com.br/vaga-de-professor-desenvolvimento-web-mobile-em-sao-paulo__12307125.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T07:02:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nEstamos em busca de um Professor de Desenvolvimento Web e Mobile para ministrar aulas no ensino superior, contribuindo para a formação acadêmica e profissional de alunos dos cursos de Ciência da Computação, Engenharia de Computação e áreas correlatas.\nO profissional será responsável por compartilhar conhecimentos teóricos e práticos nas áreas de programação web, desenvolvimento de aplicações para dispositivos móveis e Big Data, promovendo o desenvolvimento técnico e a aplicação prática dos conteúdos em projetos acadêmicos.\nResponsabilidades:\nMinistrar aulas teóricas e práticas de disciplinas relacionadas a:\nProgramação Web: Fundamentos de desenvolvimento web, linguagens de programação, desenvolvimento front-end e back-end, estruturação de páginas, integração com banco de dados e desenvolvimento de aplicações web.\nProgramação para Dispositivos Móveis: Desenvolvimento de aplicações mobile utilizando tecnologias e frameworks como Ionic e Angular, integração com APIs REST, consumo de serviços, arquitetura de aplicações e desenvolvimento de soluções para dispositivos móveis.\nBig Data: Fundamentos de Big Data, coleta, armazenamento, processamento e análise de grandes volumes de dados, tecnologias e ferramentas para gerenciamento de dados e aplicações em ambientes corporativos.\nAlém disso, será responsável por:\nElaborar e aplicar avaliações, trabalhos e exercícios para acompanhamento do aprendizado dos alunos.\nOrien…",
+      "score": 45,
+      "skills_match": [
+        "Angular",
+        "APIs REST"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": 3,
+      "data_coleta": "2026-12-15T21:01:48Z",
       "ultima_vista": "2026-12-15",
       "expirada": false
     },
