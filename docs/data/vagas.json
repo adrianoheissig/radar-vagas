@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T15:02:59Z",
+  "atualizado_em": "2026-12-15T19:03:02Z",
   "total": 481,
   "vagas": [
     {
@@ -1322,6 +1322,27 @@
       "expirada": false
     },
     {
+      "id": "0e7e6c47fc2730a98f6192896ba8878ef9a66936",
+      "titulo": "Engenheiro Fullstack Java & Angular Pleno",
+      "empresa": "Serasa Experian",
+      "url": "https://www.adzuna.com.br/details/6004792548?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-15T04:52:24Z",
+      "descricao": "Job Description Estamos em busca de uma Engenheiro de Software FullStack Pleno para se juntar ao nosso time dinâmico e inovador. O candidato ideal terá experiência em desenvolvimento tanto no front-end quanto no back-end, com habilidades para criar soluções escaláveis e de alta performance. Você será responsável por: Desenvolver e manter aplicações web utilizando tecnologias modernas, utilizando Java e Angular; Colaborar com equipes de design e produto para criar interfaces de usuário intuitiva…",
+      "score": 60,
+      "skills_match": [
+        "Angular",
+        "Java"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-05T07:01:05Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
       "id": "37d39e0a7b872ba7200282274ea7466a79f8b515",
       "titulo": "Desenvolvedor Mobile React Native / TypeScript",
       "empresa": "Innolevels",
@@ -1550,27 +1571,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T23:11:22Z",
       "ultima_vista": "2026-12-12",
-      "expirada": false
-    },
-    {
-      "id": "0e7e6c47fc2730a98f6192896ba8878ef9a66936",
-      "titulo": "Engenheiro Fullstack Java & Angular Pleno",
-      "empresa": "Serasa Experian",
-      "url": "https://www.adzuna.com.br/details/5990296399?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-04T22:54:10Z",
-      "descricao": "Job Description Estamos em busca de uma Engenheiro de Software FullStack Pleno para se juntar ao nosso time dinâmico e inovador. O candidato ideal terá experiência em desenvolvimento tanto no front-end quanto no back-end, com habilidades para criar soluções escaláveis e de alta performance. Você será responsável por: Desenvolver e manter aplicações web utilizando tecnologias modernas, utilizando Java e Angular; Colaborar com equipes de design e produto para criar interfaces de usuário intuitiva…",
-      "score": 60,
-      "skills_match": [
-        "Angular",
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-12-05T07:01:05Z",
-      "ultima_vista": "2026-12-10",
       "expirada": false
     },
     {
@@ -5158,9 +5158,9 @@
       "url": "https://www.infojobs.com.br/vaga-de-analista-sistemas-desenvolvedor-em-sao-paulo__12304350.aspx",
       "fonte": "infojobs",
       "local": "São Paulo - SP",
-      "modalidade": "indefinido",
+      "modalidade": "presencial",
       "data_publicacao": "2026-12-14T11:39:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nPrincipais responsabilidades\nPrestar suporte técnico aos usuários dos sistemas corporativos da empresa.\nIdentificar, analisar e solucionar problemas relacionados aos sistemas.\nRealizar consultas, análises e manipulação de dados utilizando SQL Server.\nDesenvolver, manter e aprimorar relatórios e dashboards utilizando SQL Server Reporting Services (SSRS).\nAtuar na manutenção, correção e melhoria de sistemas e aplicações.\nApoiar o desenvolvimento de novas funcionalidades e soluções tecnológicas.\nRealizar testes, validações e documentações de sistemas.\nInteragir com as áreas de negócio para entender necessidades e propor melhorias.\n\nRequisitos e conhecimentos necessários\nConhecimento em SQL Server, incluindo consultas SQL, views, procedures e análise de dados.\nConhecimento em SQL Server Reporting Services (SSRS) para desenvolvimento e manutenção de relatórios.\nConhecimento em lógica de programação e linguagens de programação (Delphi, Java, React).\nExperiência em Integrações via API e Web Services.\nTroca de arquivos XML, JSON e layouts específicos.\nIntegração com sistemas ERP.\nExperiência ou conhecimento em suporte a sistemas e atendimento a usuários.\nCapacidade de análise, diagnóstico e resolução de problemas.\nAbertura e acompanhamento de chamados junto aos fornecedores.\nBoa comunicação, organização e facilidade para trabalhar em equipe.\r\n Benefícios:\r\n -. Restaurante no local\r\n -. Assistência médica\r\n -. Assistê…",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nVaga 100% presencial na região de Santo Amaro-São Paulo/SP.\n\nPrincipais responsabilidades\nPrestar suporte técnico aos usuários dos sistemas corporativos da empresa.\nIdentificar, analisar e solucionar problemas relacionados aos sistemas.\nRealizar consultas, análises e manipulação de dados utilizando SQL Server.\nDesenvolver, manter e aprimorar relatórios e dashboards utilizando SQL Server Reporting Services (SSRS).\nAtuar na manutenção, correção e melhoria de sistemas e aplicações.\nApoiar o desenvolvimento de novas funcionalidades e soluções tecnológicas.\nRealizar testes, validações e documentações de sistemas.\nInteragir com as áreas de negócio para entender necessidades e propor melhorias.\n\nRequisitos e conhecimentos necessários\nConhecimento em SQL Server, incluindo consultas SQL, views, procedures e análise de dados.\nConhecimento em SQL Server Reporting Services (SSRS) para desenvolvimento e manutenção de relatórios.\nConhecimento em lógica de programação e linguagens de programação (Delphi, Java, React).\nExperiência em Integrações via API e Web Services.\nTroca de arquivos XML, JSON e layouts específicos.\nIntegração com sistemas ERP.\nExperiência ou conhecimento em suporte a sistemas e atendimento a usuários.\nCapacidade de análise, diagnóstico e resolução de problemas.\nAbertura e acompanhamento de chamados junto aos fornecedores.\nBoa comunicação, organização e facilidade para trabalhar em equipe.\r\n Benefícios:…",
       "score": 45,
       "skills_match": [
         "React",
