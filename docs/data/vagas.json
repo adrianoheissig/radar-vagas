@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-14T23:03:11Z",
-  "total": 480,
+  "atualizado_em": "2026-12-15T01:02:34Z",
+  "total": 478,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -29,7 +29,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T13:01:07Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -128,7 +128,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-03T19:01:38Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -347,7 +347,7 @@
       ],
       "experiencia_exigida": 5,
       "data_coleta": "2026-09-25T21:01:32Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -615,7 +615,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-24T20:36:05Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -683,7 +683,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-18T18:46:12Z",
       "ultima_vista": "2026-11-30",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "127e43348c204ba82a2166542ea2df80d7e21311",
@@ -786,7 +786,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-10-27T15:01:29Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -950,55 +950,6 @@
       "expirada": false
     },
     {
-      "id": "699b8128aa34c92fbe414eba3aea947ce9d13828",
-      "titulo": "Desenvolvimento Fullstack Pleno (Java Angular ou React) Remota",
-      "empresa": "Gft Brasil",
-      "url": "https://www.adzuna.com.br/details/5926471030?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Barueri, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-10-13T22:21:38Z",
-      "descricao": "O que buscamos: Buscamos um(a) Desenvolvedor(a) Full Stack Java Pleno para atuar no desenvolvimento e evolução de aplicações corporativas, com foco em arquitetura de microsserviços, desenvolvimento de APIs e automação de processos de CI/CD em ambientes Cloud com AWS. Responsabilidades: Atuar no desenvolvimento e manutenção de aplicações utilizando Java e Spring Boot. Desenvolver e evoluir APIs e microsserviços escaláveis e de alta disponibilidade. Colaborar na construção e manutenção de interfa…",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "Java",
-        "Microsserviços"
-      ],
-      "lacunas": [
-        "Spring",
-        "AWS",
-        "CI/CD"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-10-15",
-      "expirada": true
-    },
-    {
-      "id": "7fb1b4c22f2f2f94544fc9745199bf4a8d0924bd",
-      "titulo": "IT Analyst II - Node.js, Angular/React",
-      "empresa": "Banco Santander",
-      "url": "https://www.adzuna.com.br/details/5922300397?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-10-10T12:26:04Z",
-      "descricao": "IT Analyst II - Node.js, Angular/React Country: Brazil A Toro Corretora agora é Santander Investimentos, e o seu DNA de agilidade, tecnologia e Corretagem Zero se une à solidez e credibilidade global do Santander. Nosso propósito é gerar liberdade financeira para as pessoas. Santander Investimentos como a casa completa de investimentos, oferecendo solidez e infraestrutura para operar e a marca Toro como plataforma de trading do Santander Brasil, dedicada a quem respira o mercado. Buscamos inova…",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "Node.js"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-10T15:49:38Z",
-      "ultima_vista": "2026-10-15",
-      "expirada": true
-    },
-    {
       "id": "dc31f221bce620aab4356c806ad086839777a60f",
       "titulo": "Dev Full Stack - Pleno",
       "empresa": "Speedio",
@@ -1031,7 +982,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-10-08T15:01:36Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -1137,7 +1088,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-25T23:01:37Z",
       "ultima_vista": "2026-11-30",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "6726963124bf3335e414a9b1ffe6575457eb40ea",
@@ -1184,7 +1135,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T07:01:03Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -1241,7 +1192,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-17T19:01:39Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -1714,7 +1665,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-11-23T15:01:36Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -1893,7 +1844,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-20T03:00:58Z",
       "ultima_vista": "2026-11-30",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "0a65239d1616eb6b08bf4f40a5efa5a82384b173",
@@ -1923,7 +1874,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-19T13:01:34Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -2210,7 +2161,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T19:01:31Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -2944,7 +2895,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-07T21:01:52Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -3937,7 +3888,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-13T15:01:44Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -4431,7 +4382,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-09-16T11:22:50Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -4460,7 +4411,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T14:47:36Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -4826,7 +4777,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T21:01:35Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -4869,7 +4820,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-31T17:00:59Z",
       "ultima_vista": "2026-11-30",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "845b34bacc32841d73a30c3ace71ab6f7030a000",
@@ -4935,30 +4886,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:29Z",
       "ultima_vista": "2026-10-16",
-      "expirada": true
-    },
-    {
-      "id": "d49a1028b0b7d442e48fd779d896dcb62bc23633",
-      "titulo": "Desenvolvedor Backend Pleno - SP",
-      "empresa": "Capitani group",
-      "url": "https://www.adzuna.com.br/details/5921213782?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-10-09T18:20:53Z",
-      "descricao": "Atuação remota. Resumo da posição: Profissional fullstack pleno com foco em backend para criar e evoluir APIs e serviços em ambiente Extreme Programming (TDD, CI, refactoring), participando de discussões de design, compreendendo o negócio e aplicando agentes de código com critério e responsabilidade. Requisitos obrigatórios: * Experiência em desenvolvimento backend profissional com TypeScript e Node.js. * Fluência no uso e revisão crítica de agentes de código (Claude Code, Cursor, GitHub Copilo…",
-      "score": 50,
-      "skills_match": [
-        "TypeScript",
-        "Node.js",
-        "Git"
-      ],
-      "lacunas": [
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-19T11:00:56Z",
-      "ultima_vista": "2026-10-15",
       "expirada": true
     },
     {
@@ -5038,6 +4965,31 @@
       "expirada": false
     },
     {
+      "id": "d20d828e3dd74f03b302c1edf9fd5ca0b8a3c8dc",
+      "titulo": "Desenvolvedor De Sistemas - Inteligência Artificial E Automação",
+      "empresa": "DELPIM AUTOMACAO",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-sistemas-inteligencia-artificial-automacao-em-sao-paulo__12308154.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "presencial",
+      "data_publicacao": "2026-12-14T11:59:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nA Delpim, empresa de tecnologia e automação comercial, busca um profissional apaixonado por tecnologia, inteligência artificial, desenvolvimento de sistemas e inovação.\r\n\r\nBuscamos alguém com raciocínio lógico, pensamento crítico, atenção aos detalhes, curiosidade tecnológica e capacidade de transformar necessidades de negócio em soluções eficientes.\r\n\r\nMais do que simplesmente programar, esperamos um profissional que saiba investigar, questionar, propor soluções e utilizar inteligência artificial como ferramenta central de desenvolvimento.\r\n\r\nPrincipais responsabilidades:\r\n\r\nDesenvolver e evoluir sistemas utilizando ferramentas de inteligência artificial, como ChatGPT e Claude.\r\n\r\nCompreender regras de negócio e transformá-las em funcionalidades.\r\n\r\nDesenvolver novas aplicações, módulos e integrações.\r\n\r\nTrabalhar com bancos de dados, APIs e serviços em nuvem.\r\n\r\nAnalisar e melhorar continuamente a segurança, performance e arquitetura dos sistemas.\r\n\r\nRealizar testes, identificar falhas e validar implementações.\r\n\r\nDocumentar processos, regras de negócio e soluções desenvolvidas.\r\n\r\nPesquisar novas tecnologias e oportunidades de automação.\r\n\r\nAssumir progressivamente a condução de projetos com autonomia.\r\n\r\nRequisitos:\r\n\r\nConhecimento de lógica de programação e desenvolvimento de sistemas.\r\n\r\nConhecimento de bancos de dados relacionais e SQL.\r\n\r\nFamiliaridade com ferramentas de inteligência artificial aplica…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript",
+        "SQL",
+        "Git"
+      ],
+      "lacunas": [
+        "PostgreSQL"
+      ],
+      "experiencia_exigida": 1,
+      "data_coleta": "2026-12-15T01:01:19Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
       "id": "8bc5f9fb3d92c97c7d85a7eefdd7a46533e8bde9",
       "titulo": "Analista De Sistemas",
       "empresa": "Empresa confidencial",
@@ -5082,7 +5034,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-14T17:01:41Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -5103,7 +5055,7 @@
       "lacunas": [],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-14T21:01:44Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -5228,7 +5180,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-12T13:01:37Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -5779,7 +5731,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-14T13:00:44Z",
       "ultima_vista": "2026-11-30",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "c7d3d53c8b0dd74b9a5794e21c36a0e7f760bb89",
@@ -6179,7 +6131,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T19:01:34Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -6231,7 +6183,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-06T19:01:47Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -7514,7 +7466,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-03T19:01:38Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -7774,7 +7726,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-04T01:00:52Z",
       "ultima_vista": "2026-11-30",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "b63b9bab0bf077b9a7236ab0b14d4753b0bfeeef",
@@ -7794,7 +7746,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-04T01:00:58Z",
       "ultima_vista": "2026-11-30",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "c611bf8f0af83213fc7f5466bd0ec4264f40977e",
@@ -7816,7 +7768,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-04T01:00:52Z",
       "ultima_vista": "2026-11-30",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "cd1e39f67263307d4a0d19bee189dbc6115f8e9c",
@@ -7906,7 +7858,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-27T03:00:49Z",
       "ultima_vista": "2026-11-30",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "c743e6ff11f17bcedf0130403dc4dad404d4545d",
@@ -8498,7 +8450,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-30T19:01:36Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -8821,7 +8773,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T21:01:30Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -8883,7 +8835,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-14T23:01:23Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -9037,7 +8989,7 @@
       "lacunas": [],
       "experiencia_exigida": 1,
       "data_coleta": "2026-11-09T15:01:45Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -9055,7 +9007,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-26T13:02:05Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -9415,7 +9367,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-09T13:01:21Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -10199,7 +10151,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-04T01:00:43Z",
       "ultima_vista": "2026-11-30",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "4ede7a07084afe395a0a37d78027f087f4f5ee45",
@@ -10312,7 +10264,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-26T17:00:54Z",
       "ultima_vista": "2026-11-30",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "1cd5a0bcedb7dc3695b7a28fe49b867dca59b3b2",
@@ -10419,7 +10371,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-22T17:43:57Z",
       "ultima_vista": "2026-11-30",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "8adb61f414e29518dc2a44f84724180868e448c0",
@@ -10847,7 +10799,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-01T13:01:38Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
