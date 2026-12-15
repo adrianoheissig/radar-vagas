@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T03:02:44Z",
+  "atualizado_em": "2026-12-15T05:03:13Z",
   "total": 478,
   "vagas": [
     {
@@ -1268,6 +1268,36 @@
       "expirada": true
     },
     {
+      "id": "c826d66c502fa2584abf60b59ec46a969ba5f74a",
+      "titulo": "Desenvolvedor Front-end",
+      "empresa": "Conquest One",
+      "url": "https://www.adzuna.com.br/details/6004414080?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T22:18:56Z",
+      "descricao": "Atividades: Pesquisar, analisar, projetar, programar, depurar e modificar software, assim como realizar melhorias contínuas em sistemas; Desenvolver sistemas web, focado na camada de front-end; Participar de reuniões com clientes e time de projetos para identificar necessidades e entendimento dos requisitos. Requisitos Mandatóios: Experiência com Angular 2 e React; Conhecimento em HTML, CSS, JavaScript, C#, APIs REST e Git; Conhecimento na utilização de ambiente Cloud (Azure e AWS); Conheciment…",
+      "score": 60,
+      "skills_match": [
+        "React",
+        "Angular",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "APIs REST",
+        "Git"
+      ],
+      "lacunas": [
+        "C#",
+        "AWS",
+        "Azure"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-23T07:00:55Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
       "id": "0c0c9952edd1a48d249670bae006cc49b82a7ce9",
       "titulo": "Pessoa Desenvolvedora Back-end (Java)",
       "empresa": "MJV Innovation",
@@ -1285,6 +1315,57 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-20T01:01:06Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "cb95619b13525ab7d70d068aff98070562256946",
+      "titulo": "Fullstack Developer (Java & Angular)",
+      "empresa": "Decision group",
+      "url": "https://www.adzuna.com.br/details/6004029422?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T16:24:41Z",
+      "descricao": "Nível Acadêmico: Ensino Superior Completo Turno/Horas Áreas de Atuação Profissional: TI - Projetos Descrição: 'Graduação em Ciência da Computação, Engenharia de Software ou áreas correlatas; Inglês avançado (C2), com capacidade de comunicação em ambiente internacional; Experiência em desenvolvimento Java; Forte domínio de Java, Spring Boot e Hibernate; Experiência com Angular e desenvolvimento front-end moderno; Vivência com APIs REST/SOAP e arquitetura de microsserviços; Conhecimento sólido e…",
+      "score": 60,
+      "skills_match": [
+        "Angular",
+        "Java",
+        "APIs REST",
+        "Microsserviços"
+      ],
+      "lacunas": [
+        "Spring",
+        "Inglês"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-16T23:01:08Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "a25677434a3837a18909e280a1465bc96cfb3d62",
+      "titulo": "Desenvolvedor Full Stack",
+      "empresa": "Decision group",
+      "url": "https://www.adzuna.com.br/details/6004029401?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T16:24:41Z",
+      "descricao": "Nível Acadêmico: Ensino Superior Completo Turno/Horas Áreas de Atuação Profissional: TI - Projetos Descrição: Pleno 'Graduação completa ou cursando em Ciência da Computação, Tecnologia da Informação ou área relacionada; Conhecimento em frameworks como Spring, Quarkus, Hibernate, Angular ou React. Experiência comprovada em desenvolvimento Fullstack com Java. Familiaridade com bancos de dados relacionais e não relacionais. Habilidade em trabalhar com controle de versão (Git). Desejável / Diferen…",
+      "score": 60,
+      "skills_match": [
+        "React",
+        "Angular",
+        "Java",
+        "Git"
+      ],
+      "lacunas": [
+        "Spring"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-16T23:01:08Z",
       "ultima_vista": "2026-12-15",
       "expirada": false
     },
@@ -1368,57 +1449,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-12-12T07:00:54Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
-    },
-    {
-      "id": "cb95619b13525ab7d70d068aff98070562256946",
-      "titulo": "Fullstack Developer (Java & Angular)",
-      "empresa": "Decision group",
-      "url": "https://www.adzuna.com.br/details/5999476195?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-11T08:16:13Z",
-      "descricao": "Nível Acadêmico: Ensino Superior Completo Turno/Horas Áreas de Atuação Profissional: TI - Projetos Descrição: 'Graduação em Ciência da Computação, Engenharia de Software ou áreas correlatas; Inglês avançado (C2), com capacidade de comunicação em ambiente internacional; Experiência em desenvolvimento Java; Forte domínio de Java, Spring Boot e Hibernate; Experiência com Angular e desenvolvimento front-end moderno; Vivência com APIs REST/SOAP e arquitetura de microsserviços; Conhecimento sólido e…",
-      "score": 60,
-      "skills_match": [
-        "Angular",
-        "Java",
-        "APIs REST",
-        "Microsserviços"
-      ],
-      "lacunas": [
-        "Spring",
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-16T23:01:08Z",
-      "ultima_vista": "2026-12-12",
-      "expirada": false
-    },
-    {
-      "id": "a25677434a3837a18909e280a1465bc96cfb3d62",
-      "titulo": "Desenvolvedor Full Stack",
-      "empresa": "Decision group",
-      "url": "https://www.adzuna.com.br/details/5999475853?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-11T08:16:10Z",
-      "descricao": "Nível Acadêmico: Ensino Superior Completo Turno/Horas Áreas de Atuação Profissional: TI - Projetos Descrição: Pleno 'Graduação completa ou cursando em Ciência da Computação, Tecnologia da Informação ou área relacionada; Conhecimento em frameworks como Spring, Quarkus, Hibernate, Angular ou React. Experiência comprovada em desenvolvimento Fullstack com Java. Familiaridade com bancos de dados relacionais e não relacionais. Habilidade em trabalhar com controle de versão (Git). Desejável / Diferen…",
-      "score": 60,
-      "skills_match": [
-        "React",
-        "Angular",
-        "Java",
-        "Git"
-      ],
-      "lacunas": [
-        "Spring"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-16T23:01:08Z",
-      "ultima_vista": "2026-12-12",
       "expirada": false
     },
     {
@@ -1975,36 +2005,6 @@
       "expirada": true
     },
     {
-      "id": "c826d66c502fa2584abf60b59ec46a969ba5f74a",
-      "titulo": "Desenvolvedor Front-end",
-      "empresa": "Conquest One",
-      "url": "https://www.adzuna.com.br/details/5968386605?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-16T22:07:51Z",
-      "descricao": "Atividades: Pesquisar, analisar, projetar, programar, depurar e modificar software, assim como realizar melhorias contínuas em sistemas; Desenvolver sistemas web, focado na camada de front-end; Participar de reuniões com clientes e time de projetos para identificar necessidades e entendimento dos requisitos. Requisitos Mandatóios: Experiência com Angular 2 e React; Conhecimento em HTML, CSS, JavaScript, C#, APIs REST e Git; Conhecimento na utilização de ambiente Cloud (Azure e AWS); Conheciment…",
-      "score": 60,
-      "skills_match": [
-        "React",
-        "Angular",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "Git"
-      ],
-      "lacunas": [
-        "C#",
-        "AWS",
-        "Azure"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-23T07:00:55Z",
-      "ultima_vista": "2026-11-18",
-      "expirada": true
-    },
-    {
       "id": "570abf6cf7c0a63ff8cb7472908b8b993a936dd8",
       "titulo": "Desenvolvedor Fullstack",
       "empresa": "Mblabs",
@@ -2335,6 +2335,35 @@
       "expirada": false
     },
     {
+      "id": "c534313f631fa48887b3cf33f5db69d00d6b7257",
+      "titulo": "Typescript/nextjs Frontend Developer - Remote, Latin America",
+      "empresa": "Bluelight Consulting",
+      "url": "https://www.adzuna.com.br/details/6004407581?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Salvador, Bahia",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-14T22:18:07Z",
+      "descricao": "What we are looking for: - 5 years of professional software development experience. - 3 years of professional experience working with Typescript and NextJS - Significant working experience with RESTful APIs, GraphQL, and Tailwind CSS. - Strong knowledge of GCP, AWS, and Azure. - Meaningful experience working on large, complex systems. - Ability to take extreme ownership over your work. Every day is a challenge to ensure you are performing to the expectations you and your team have agreed upon r…",
+      "score": 55,
+      "skills_match": [
+        "TypeScript",
+        "CSS",
+        "APIs REST"
+      ],
+      "lacunas": [
+        "Next.js",
+        "Tailwind",
+        "GraphQL",
+        "AWS",
+        "Azure",
+        "Google Cloud"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T23:01:11Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
       "id": "1a461cfa3d93714a573c4d1af0af24e404445d75",
       "titulo": "Desenvolvedor(a) Full Stack Node.js e Angular",
       "empresa": "Brq Informática",
@@ -2381,7 +2410,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-03T07:01:17Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -2406,7 +2435,55 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-23T07:00:55Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "395929089a714e96ab70a2bb3d3e7996ae00683b",
+      "titulo": "Desenvolvedor Angular - Recrutamento Aberto",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6003324843?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-14T04:07:09Z",
+      "descricao": "ATRIBUIÇÕES: Desenvolvedor Angular Níveis Pleno e Sênior - São Paulo/SP Sólida experiência em desenvolvimento FrontEnd utilizando Angular e TypeScript; Conhecimento em HTML, CSS, Git e integração via APIs; Imprescindível disponibilidade para atuação híbrida na região de Santo Amaro/SP. REQUISITOS: Sólida experiência em desenvolvimento FrontEnd utilizando Angular e TypeScript; Conhecimento em HTML, CSS, Git e integração via APIs; Imprescindível disponibilidade para atuação híbrida na região de S…",
+      "score": 55,
+      "skills_match": [
+        "Angular",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:31Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "5a546f4ac69ffbfa3fd94286662ba65c040c8979",
+      "titulo": "Desenvolvedor Flutter/Angular - Recrutamento Aberto",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6003324834?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-14T04:07:09Z",
+      "descricao": "ATRIBUIÇÕES: Desenvolvedor Flutter/Angular Níveis Pleno e Sênior - São Paulo/SP Sólida experiência em desenvolvilmento mobile com Flutter e Dart; Experiência em Angular, TypeScript e integração via APIs; Conhecimento em HTML, CSS e Git; Imprescindível disponibilidade para atuação híbrida na região de Santo Amaro/SP. REQUISITOS: Sólida experiência em desenvolvilmento mobile com Flutter e Dart; Experiência em Angular, TypeScript e integração via APIs; Conhecimento em HTML, CSS e Git; Imprescindív…",
+      "score": 55,
+      "skills_match": [
+        "Angular",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-15T11:11:09Z",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -2678,36 +2755,6 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T23:00:52Z",
-      "ultima_vista": "2026-12-11",
-      "expirada": false
-    },
-    {
-      "id": "395929089a714e96ab70a2bb3d3e7996ae00683b",
-      "titulo": "Desenvolvedor Angular - Recrutamento Aberto",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5997120149?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-10T04:06:24Z",
-      "descricao": "ATRIBUIÇÕES: Desenvolvedor Angular - Nível Sênior - 90% Remoto Sólida experiência com desenvolvimento de aplicações web utilizando Angular (v12); Experiência com TypeScript, JavaScript, HTML5 e CSS3/SCSS; Experiência com integração e consumo de APIs RESTful; Experiência com troubleshooting, debugging e otimização de aplicações front-end; Vivência com Git e metodologias ágeis (Scrum/Kanban); Desejável conhecimento em Angular Material, NgRx, RxJS, Bootstrap ou PrimeNG; Desejável experiência no se…",
-      "score": 55,
-      "skills_match": [
-        "Angular",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Sass",
-        "Bootstrap"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:31Z",
       "ultima_vista": "2026-12-11",
       "expirada": false
     },
@@ -2994,30 +3041,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T11:01:03Z",
       "ultima_vista": "2026-12-10",
-      "expirada": false
-    },
-    {
-      "id": "5a546f4ac69ffbfa3fd94286662ba65c040c8979",
-      "titulo": "Desenvolvedor Flutter/Angular - Recrutamento Aberto",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5990700871?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-12-05T04:03:11Z",
-      "descricao": "ATRIBUIÇÕES: Desenvolvedor Flutter/Angular Níveis Pleno e Sênior - São Paulo/SP Sólida experiência em desenvolvilmento mobile com Flutter e Dart; Experiência em Angular, TypeScript e integração via APIs; Conhecimento em HTML, CSS e Git; Imprescindível disponibilidade para atuação híbrida na região de Santo Amaro/SP. REQUISITOS: Sólida experiência em desenvolvilmento mobile com Flutter e Dart; Experiência em Angular, TypeScript e integração via APIs; Conhecimento em HTML, CSS e Git; Imprescindív…",
-      "score": 55,
-      "skills_match": [
-        "Angular",
-        "TypeScript",
-        "HTML",
-        "CSS",
-        "Git"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-15T11:11:09Z",
-      "ultima_vista": "2026-12-09",
       "expirada": false
     },
     {
@@ -3761,35 +3784,6 @@
       "expirada": true
     },
     {
-      "id": "c534313f631fa48887b3cf33f5db69d00d6b7257",
-      "titulo": "Typescript/nextjs Frontend Developer - Remote, Latin America",
-      "empresa": "Bluelight Consulting",
-      "url": "https://www.adzuna.com.br/details/5968379787?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Brasilia, Distrito Federal",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-16T22:07:01Z",
-      "descricao": "What we are looking for: - 5 years of professional software development experience. - 3 years of professional experience working with Typescript and NextJS - Significant working experience with RESTful APIs, GraphQL, and Tailwind CSS. - Strong knowledge of GCP, AWS, and Azure. - Meaningful experience working on large, complex systems. - Ability to take extreme ownership over your work. Every day is a challenge to ensure you are performing to the expectations you and your team have agreed upon r…",
-      "score": 55,
-      "skills_match": [
-        "TypeScript",
-        "CSS",
-        "APIs REST"
-      ],
-      "lacunas": [
-        "Next.js",
-        "Tailwind",
-        "GraphQL",
-        "AWS",
-        "Azure",
-        "Google Cloud"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T23:01:11Z",
-      "ultima_vista": "2026-11-18",
-      "expirada": true
-    },
-    {
       "id": "798c526982c852ae199bdf6783b42983ad331b1b",
       "titulo": "Desenvolvedor FullStack - Node e Angular",
       "empresa": "Brq Informática",
@@ -4415,6 +4409,28 @@
       "expirada": false
     },
     {
+      "id": "c4364f1d7be5fb4b34187289bb3c91ee325e6aa0",
+      "titulo": "Desenvolvedor Mobile (React Native E Node.Js)",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6004424317?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-14T22:28:32Z",
+      "descricao": "Desenvolvedor Mobile (React Native E Node.Js) - Estamos presentes em 41 países com mais de 30 mil colaboradores. A Stefanini tem como principal objetivo auxiliar os clientes a encontrar, por meio de soluções personalizadas, a maneira ideal para alcançar seus desafios, impulsionando a inovação digital. E queremos mais!Modelo de Atuação: Hibrido de 1x a 2x por semana, Faria Lima-SP. Responsabilidades:Desenvolver e manter aplicativos mobile para iOS e Android utilizando React Native, garantindo um…",
+      "score": 50,
+      "skills_match": [
+        "Node.js"
+      ],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:25Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
       "id": "f4e876d4f777695793bd3ba9e394e920c5d5e285",
       "titulo": "Desenvolvedor Fullstack",
       "empresa": "",
@@ -4432,6 +4448,29 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:23Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "ea372eae402898341607ec2b0a7b1f648f4aaf95",
+      "titulo": "Desenvolvedor Node.js Júnior",
+      "empresa": "Bluecore",
+      "url": "https://www.adzuna.com.br/details/6004415693?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-14T22:19:09Z",
+      "descricao": "Precisamos de um desenvolvedor com experiência em Node.JS. Desejável também experiência com Vue.JS e React Native. - A vaga é home office. - Salário a combinar. Tipo de vaga: Autônomo / PJ Salário: R$2.000,00 - R$2.500,00 por mês Horário de trabalho: - De segunda à sexta-feira - Turno de 8 horas Experiência: - Node.js (obrigatório) - Vue.js (preferencial) - React Native (preferencial)",
+      "score": 50,
+      "skills_match": [
+        "Node.js"
+      ],
+      "lacunas": [
+        "React Native",
+        "Vue.js"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-23T07:00:55Z",
       "ultima_vista": "2026-12-15",
       "expirada": false
     },
@@ -4577,28 +4616,6 @@
       "expirada": false
     },
     {
-      "id": "c4364f1d7be5fb4b34187289bb3c91ee325e6aa0",
-      "titulo": "Desenvolvedor Mobile (React Native E Node.Js)",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5996751096?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-12-09T22:27:42Z",
-      "descricao": "Desenvolvedor Mobile (React Native E Node.Js) - Estamos presentes em 41 países com mais de 30 mil colaboradores. A Stefanini tem como principal objetivo auxiliar os clientes a encontrar, por meio de soluções personalizadas, a maneira ideal para alcançar seus desafios, impulsionando a inovação digital. E queremos mais!Modelo de Atuação: Hibrido de 1x a 2x por semana, Faria Lima-SP. Responsabilidades:Desenvolver e manter aplicativos mobile para iOS e Android utilizando React Native, garantindo um…",
-      "score": 50,
-      "skills_match": [
-        "Node.js"
-      ],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-11",
-      "expirada": false
-    },
-    {
       "id": "e7e5236919314856036644fb916d627204ed88b8",
       "titulo": "Principal Full Stack Developer with React (Remote)",
       "empresa": "Teramind",
@@ -4720,29 +4737,6 @@
       "data_coleta": "2026-10-04T07:00:56Z",
       "ultima_vista": "2026-12-01",
       "expirada": false
-    },
-    {
-      "id": "ea372eae402898341607ec2b0a7b1f648f4aaf95",
-      "titulo": "Desenvolvedor Node.js Júnior",
-      "empresa": "Bluecore",
-      "url": "https://www.adzuna.com.br/details/5968388168?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-16T22:08:02Z",
-      "descricao": "Precisamos de um desenvolvedor com experiência em Node.JS. Desejável também experiência com Vue.JS e React Native. - A vaga é home office. - Salário a combinar. Tipo de vaga: Autônomo / PJ Salário: R$2.000,00 - R$2.500,00 por mês Horário de trabalho: - De segunda à sexta-feira - Turno de 8 horas Experiência: - Node.js (obrigatório) - Vue.js (preferencial) - React Native (preferencial)",
-      "score": 50,
-      "skills_match": [
-        "Node.js"
-      ],
-      "lacunas": [
-        "React Native",
-        "Vue.js"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-23T07:00:55Z",
-      "ultima_vista": "2026-11-18",
-      "expirada": true
     },
     {
       "id": "30d725fc07f8c1f8c9ca945acd900ba3562e6d4d",
@@ -4979,6 +4973,28 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T23:01:00Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "1e9f335680a926b6ea42465eb7359af88d2d0704",
+      "titulo": "Desenvolvedor Front End",
+      "empresa": "Decision group",
+      "url": "https://www.adzuna.com.br/details/6004029597?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T16:24:43Z",
+      "descricao": "Nível Acadêmico: Ensino Superior Completo Turno/Horas Áreas de Atuação Profissional: TI - Projetos Descrição: 'Responsabilidades: Como Pessoa Desenvolvedora Front-end Associate, você será responsável por projetar, codificar e testar aplicações web utilizando Angular, colaborando em equipes ágeis e participando de reuniões diárias, revisões de código e planejamento de sprints. Atuará na integração com APIs RESTful, manutenção e otimização de código, documentação técnica e desenvolvimento de tes…",
+      "score": 45,
+      "skills_match": [
+        "Angular",
+        "APIs REST",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-16T23:01:08Z",
       "ultima_vista": "2026-12-15",
       "expirada": false
     },
@@ -5347,28 +5363,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-15T11:11:04Z",
       "ultima_vista": "2026-12-13",
-      "expirada": false
-    },
-    {
-      "id": "1e9f335680a926b6ea42465eb7359af88d2d0704",
-      "titulo": "Desenvolvedor Front End",
-      "empresa": "Decision group",
-      "url": "https://www.adzuna.com.br/details/5999476007?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-11T08:16:11Z",
-      "descricao": "Nível Acadêmico: Ensino Superior Completo Turno/Horas Áreas de Atuação Profissional: TI - Projetos Descrição: 'Responsabilidades: Como Pessoa Desenvolvedora Front-end Associate, você será responsável por projetar, codificar e testar aplicações web utilizando Angular, colaborando em equipes ágeis e participando de reuniões diárias, revisões de código e planejamento de sprints. Atuará na integração com APIs RESTful, manutenção e otimização de código, documentação técnica e desenvolvimento de tes…",
-      "score": 45,
-      "skills_match": [
-        "Angular",
-        "APIs REST",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-16T23:01:08Z",
-      "ultima_vista": "2026-12-12",
       "expirada": false
     },
     {
@@ -6608,6 +6602,30 @@
       "expirada": false
     },
     {
+      "id": "461a3c987a459abe62389d677d025eba0e8cf3e0",
+      "titulo": "Technical Lead Fullstack Java, Aws",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6004424611?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-14T22:28:34Z",
+      "descricao": "Technical Lead Fullstack Java, Aws - REMOTE Payrate: 70 - 90 per hour Full stack Java / React (JavaScript) lead developer. Must have leadership skills, as well as hands on design and development skills. Must have strong AWS services skills, having previously implemented AWS based solutions. Financial services experience is preferred. Tech Lead in our Individual Product journey in the Retirement Strategies Business Unit, you will partner with product owners, designers, engineers and delivery pro…",
+      "score": 40,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "Java"
+      ],
+      "lacunas": [
+        "AWS"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-14T20:32:34Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
       "id": "990f84524f9b1888c2f051d7227c8d8b943e29c2",
       "titulo": "Desenvolvedores .Net/React",
       "empresa": "",
@@ -6747,6 +6765,34 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "55da4689502354e5c400e69f236b36feb29040b9",
+      "titulo": "Desenvolvedor Backend Pleno (Full Stack)",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6004422608?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T22:28:18Z",
+      "descricao": "Desenvolvedor Backend Pleno (Full Stack) - Conteinerização e Orquestração: Implementar e gerenciar containers com Docker e Kubernetes (administração, criação de pods, serviços, ingress, etc. ). Integrações de Sistemas: Desenvolver integrações entre o assistente virtual e os sistemas dos clientes utilizando APIs REST e JSON, além de OpenAPI/Swagger. Desenvolvimento Backend: Trabalhar principalmente com JavaScript, Node. Js, Promises, HTML5, CSS e TypeScript para criar funcionalidades robustas e …",
+      "score": 40,
+      "skills_match": [
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Node.js",
+        "APIs REST"
+      ],
+      "lacunas": [
+        "Docker",
+        "Kubernetes"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:36Z",
       "ultima_vista": "2026-12-15",
       "expirada": false
     },
@@ -6944,58 +6990,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T23:00:52Z",
       "ultima_vista": "2026-12-11",
-      "expirada": false
-    },
-    {
-      "id": "461a3c987a459abe62389d677d025eba0e8cf3e0",
-      "titulo": "Technical Lead Fullstack Java, Aws",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5996751579?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-09T22:27:47Z",
-      "descricao": "Technical Lead Fullstack Java, Aws - REMOTE Payrate: 70 - 90 per hour Full stack Java / React (JavaScript) lead developer. Must have leadership skills, as well as hands on design and development skills. Must have strong AWS services skills, having previously implemented AWS based solutions. Financial services experience is preferred. Tech Lead in our Individual Product journey in the Retirement Strategies Business Unit, you will partner with product owners, designers, engineers and delivery pro…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "Java"
-      ],
-      "lacunas": [
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-12-14",
-      "expirada": false
-    },
-    {
-      "id": "55da4689502354e5c400e69f236b36feb29040b9",
-      "titulo": "Desenvolvedor Backend Pleno (Full Stack)",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5996751116?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-09T22:27:43Z",
-      "descricao": "Desenvolvedor Backend Pleno (Full Stack) - Conteinerização e Orquestração: Implementar e gerenciar containers com Docker e Kubernetes (administração, criação de pods, serviços, ingress, etc. ). Integrações de Sistemas: Desenvolver integrações entre o assistente virtual e os sistemas dos clientes utilizando APIs REST e JSON, além de OpenAPI/Swagger. Desenvolvimento Backend: Trabalhar principalmente com JavaScript, Node. Js, Promises, HTML5, CSS e TypeScript para criar funcionalidades robustas e …",
-      "score": 40,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Node.js",
-        "APIs REST"
-      ],
-      "lacunas": [
-        "Docker",
-        "Kubernetes"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-12",
       "expirada": false
     },
     {
@@ -9029,6 +9023,52 @@
       "expirada": true
     },
     {
+      "id": "92419a31dcf096c2e013b49c84dc3e27a10aa1d5",
+      "titulo": "Data Scientist",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6004424672?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T22:28:34Z",
+      "descricao": "Data Scientist - If you have solid experience in Machine Learning, hold certifications in AWS and GCP, and are comfortable working with Python and TypeScript, this might be the perfect opportunity for you. We’re especially interested in professionals with an academic background in Physics or Mathematics, who know how to navigate ambiguity with analytical rigor and a builder’s mindset. Join a fast-growing company where data is at the core of every decision — and where your impact will go far bey…",
+      "score": 30,
+      "skills_match": [
+        "TypeScript",
+        "Clean Code"
+      ],
+      "lacunas": [
+        "Python",
+        "AWS",
+        "Google Cloud"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:36Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "e7b91c9ce435fc171d9ae0c2f01721a1bd5578a6",
+      "titulo": "Frontend Developer",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6004424522?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T22:28:33Z",
+      "descricao": "Frontend Developer - You do not have to relocate to join us. Responsibilities:Develop and deliver high-quality, user-facing features. Translate UI/UX designs into functional, responsive web interfaces. Write clean, efficient, and maintainable code. Implement automated tests. Participate in code reviews, offering constructive feedback to peers. Collaborate with the team to enhance development processes. Requirements:4 years working as a Frontend Engineer. Proficient in JavaScript and TypeScript.…",
+      "score": 30,
+      "skills_match": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:36Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
       "id": "0e21f897297c925d1a0c8f7e403b43c74a65ba3d",
       "titulo": "Principal.Net Engineer",
       "empresa": "",
@@ -9048,6 +9088,74 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:31Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "f9789c45064346e0ad075e4a1ae5cdfc4713691e",
+      "titulo": "Vaga: Desenvolvedor(A) Backend",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6004424326?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T22:28:32Z",
+      "descricao": "Vaga: Desenvolvedor(A) Backend - Aqui, você vai encontrar um ambiente colaborativo, com liberdade para inovar e oportunidades reais de crescimento técnico e pessoal. Estamos procurando um(a) Desenvolvedor(a) Backend com foco em JavaScript e conhecimento em Java, que também tenha familiaridade com práticas DevOps e queira crescer junto com um time que valoriza boas práticas, autonomia e resultados. ??? O que você vai fazer por aqui:Desenvolver e manter APIs robustas, seguras e escaláveis com JS …",
+      "score": 30,
+      "skills_match": [
+        "JavaScript",
+        "Java"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:36Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "21d5a528ec3914b435c9fd35bf504665e27ac01c",
+      "titulo": "Desenvolvedor(A) Flutter/React Native Pleno",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6004422766?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T22:28:20Z",
+      "descricao": "Desenvolvedor(A) Flutter/React Native Pleno - Hooks, context API, navegação (React Navigation), APIs REST, GraphQL, WebSockets, integração com serviços nativos, Context API, Debugging; Consumo e integração deAPIs via REST, GraphQL e WebSockets para comunicação em tempo real; Acesso a funcionalidades nativas: câmera, localização, sensores, notificações, biometria (via Expo ou React Native CLI Native Modules); Publicação: processos de publicação na Play Store e App Store, Fastlane, gerenciamento…",
+      "score": 30,
+      "skills_match": [
+        "React",
+        "APIs REST"
+      ],
+      "lacunas": [
+        "React Native",
+        "GraphQL"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:25Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "bd5c8bdb4c8d5ce03f7ff7572d47834d0cef1418",
+      "titulo": "Desenvolvedor(A) Pleno (Java/Kotlin )",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6004422716?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T22:28:19Z",
+      "descricao": "Desenvolvedor(A) Pleno (Java/Kotlin ) - Descrição da vaga Realizar e orientar a equipe nas atividades de análise, desenvolvimento, manutenção, implantação, sustentação e documentação de software garantindo a qualidade das entregas. Responsabilidades e atribuições Desenvolvimento de sistemas; Apoiar o timede desenvolvimento júnior. Requisitos e qualificações: Superior completo em Tecnologia. Habilidades Necessárias: Experiência sólida com Kotlin e/ou Java Conhecimento em SQL; Experiência com CI/…",
+      "score": 30,
+      "skills_match": [
+        "Java",
+        "SQL"
+      ],
+      "lacunas": [
+        "Kotlin"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:25Z",
       "ultima_vista": "2026-12-15",
       "expirada": false
     },
@@ -9094,6 +9202,76 @@
       "expirada": false
     },
     {
+      "id": "c799202a5b234f2f3ad9b56ce7c8371b1adc745b",
+      "titulo": "Desenvolvedor Front-end",
+      "empresa": "SUPER ENSINO",
+      "url": "https://www.adzuna.com.br/details/6004414693?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T22:19:02Z",
+      "descricao": "Descrição do trabalho Estamos buscando por desenvolvedores front-end qualificados para se juntar ao nosso time de desenvolvimento. Você será responsável por construir o cliente-side para as nossas aplicações React JS e React JS native. Você deve ser capaz de traduzir as necessidades de nossos clientes e colaboradores em aplicações funcionais e atraentes. Esperamos que você seja um profissional experiente em tecnologia, que seja curioso sobre novas tecnologias digitais e aspire combinar usabilid…",
+      "score": 30,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T23:33:44Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "85866562549a341818fc9bd0485dd101ad0cf8f2",
+      "titulo": "Staff Software Engineer, Search Content Platforms",
+      "empresa": "Google",
+      "url": "https://www.adzuna.com.br/details/6004399820?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T22:17:04Z",
+      "descricao": "Minimum qualifications: - Bachelor's degree or equivalent practical experience. - 8 years of experience in software development. - 5 years of experience with full stack development, across back-end such as Java, Python, Golang, or C++ codebases, and front-end experience including JavaScript or TypeScript, HTML, CSS or equivalent. - 3 years of experience with software design and architecture. - Experience with extract, transform, and load (ETL), data architecture, and system integration. Preferr…",
+      "score": 30,
+      "skills_match": [
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Java"
+      ],
+      "lacunas": [
+        "Python",
+        "Go"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T23:33:55Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
+      "id": "135d05fb6b311dc379aceb1cb770d74ba4d67e25",
+      "titulo": "Desenvolvedor PJ",
+      "empresa": "Élin Duxus Consultoria",
+      "url": "https://www.adzuna.com.br/details/6004011117?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-14T16:22:17Z",
+      "descricao": "Atuar na manutenção e desenvolvimento de funcionalidades nos sistemas da empresa. Necessário experiência técnica sólida. Trabalho em equipe e disponibilidade para orientação dos devs com menor experiência, sempre que necessário, compartilhando conhecimento e experiências. Habilidades em Engenharia de Software Básica - documentação, planejamento, arquiteturas de sistemas, gerenciamento de projetos, testes de qualidade básicos, etc.JAVA EE 11 ou superior Spring Framework SQL (bancos de dados rela…",
+      "score": 30,
+      "skills_match": [
+        "Java",
+        "SQL"
+      ],
+      "lacunas": [
+        "Spring"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-05T07:01:16Z",
+      "ultima_vista": "2026-12-15",
+      "expirada": false
+    },
+    {
       "id": "a53804ad195fefa4856a617c2a42c873e653bf79",
       "titulo": "Desenvolvedor Java",
       "empresa": "Montreal informática",
@@ -9110,7 +9288,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-11T13:01:21Z",
-      "ultima_vista": "2026-12-14",
+      "ultima_vista": "2026-12-15",
       "expirada": false
     },
     {
@@ -9380,29 +9558,6 @@
       "expirada": false
     },
     {
-      "id": "135d05fb6b311dc379aceb1cb770d74ba4d67e25",
-      "titulo": "Desenvolvedor PJ",
-      "empresa": "Élin Duxus Consultoria",
-      "url": "https://www.adzuna.com.br/details/5999454011?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-11T08:13:51Z",
-      "descricao": "Atuar na manutenção e desenvolvimento de funcionalidades nos sistemas da empresa. Necessário experiência técnica sólida. Trabalho em equipe e disponibilidade para orientação dos devs com menor experiência, sempre que necessário, compartilhando conhecimento e experiências. Habilidades em Engenharia de Software Básica - documentação, planejamento, arquiteturas de sistemas, gerenciamento de projetos, testes de qualidade básicos, etc.JAVA EE 11 ou superior Spring Framework SQL (bancos de dados rela…",
-      "score": 30,
-      "skills_match": [
-        "Java",
-        "SQL"
-      ],
-      "lacunas": [
-        "Spring"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-12-05T07:01:16Z",
-      "ultima_vista": "2026-12-12",
-      "expirada": false
-    },
-    {
       "id": "b7bd017e7e37e04084d862d975ebcebe0bf1046d",
       "titulo": "Desenvolvedor(A) Full Stack .NET",
       "empresa": "MONTANARI TECNOLOGIA",
@@ -9479,120 +9634,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T23:00:36Z",
       "ultima_vista": "2026-12-12",
-      "expirada": false
-    },
-    {
-      "id": "92419a31dcf096c2e013b49c84dc3e27a10aa1d5",
-      "titulo": "Data Scientist",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5996751949?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-09T22:27:51Z",
-      "descricao": "Data Scientist - If you have solid experience in Machine Learning, hold certifications in AWS and GCP, and are comfortable working with Python and TypeScript, this might be the perfect opportunity for you. We’re especially interested in professionals with an academic background in Physics or Mathematics, who know how to navigate ambiguity with analytical rigor and a builder’s mindset. Join a fast-growing company where data is at the core of every decision — and where your impact will go far bey…",
-      "score": 30,
-      "skills_match": [
-        "TypeScript",
-        "Clean Code"
-      ],
-      "lacunas": [
-        "Python",
-        "AWS",
-        "Google Cloud"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-13",
-      "expirada": false
-    },
-    {
-      "id": "e7b91c9ce435fc171d9ae0c2f01721a1bd5578a6",
-      "titulo": "Frontend Developer",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5996751614?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-09T22:27:48Z",
-      "descricao": "Frontend Developer - You do not have to relocate to join us. Responsibilities:Develop and deliver high-quality, user-facing features. Translate UI/UX designs into functional, responsive web interfaces. Write clean, efficient, and maintainable code. Implement automated tests. Participate in code reviews, offering constructive feedback to peers. Collaborate with the team to enhance development processes. Requirements:4 years working as a Frontend Engineer. Proficient in JavaScript and TypeScript.…",
-      "score": 30,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-13",
-      "expirada": false
-    },
-    {
-      "id": "f9789c45064346e0ad075e4a1ae5cdfc4713691e",
-      "titulo": "Vaga: Desenvolvedor(A) Backend",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5996750447?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-09T22:27:35Z",
-      "descricao": "Vaga: Desenvolvedor(A) Backend - Aqui, você vai encontrar um ambiente colaborativo, com liberdade para inovar e oportunidades reais de crescimento técnico e pessoal. Estamos procurando um(a) Desenvolvedor(a) Backend com foco em JavaScript e conhecimento em Java, que também tenha familiaridade com práticas DevOps e queira crescer junto com um time que valoriza boas práticas, autonomia e resultados. ??? O que você vai fazer por aqui:Desenvolver e manter APIs robustas, seguras e escaláveis com JS …",
-      "score": 30,
-      "skills_match": [
-        "JavaScript",
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-12",
-      "expirada": false
-    },
-    {
-      "id": "21d5a528ec3914b435c9fd35bf504665e27ac01c",
-      "titulo": "Desenvolvedor(A) Flutter/React Native Pleno",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5996750187?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-09T22:27:33Z",
-      "descricao": "Desenvolvedor(A) Flutter/React Native Pleno - Hooks, context API, navegação (React Navigation), APIs REST, GraphQL, WebSockets, integração com serviços nativos, Context API, Debugging; Consumo e integração deAPIs via REST, GraphQL e WebSockets para comunicação em tempo real; Acesso a funcionalidades nativas: câmera, localização, sensores, notificações, biometria (via Expo ou React Native CLI Native Modules); Publicação: processos de publicação na Play Store e App Store, Fastlane, gerenciamento…",
-      "score": 30,
-      "skills_match": [
-        "React",
-        "APIs REST"
-      ],
-      "lacunas": [
-        "React Native",
-        "GraphQL"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-11",
-      "expirada": false
-    },
-    {
-      "id": "bd5c8bdb4c8d5ce03f7ff7572d47834d0cef1418",
-      "titulo": "Desenvolvedor(A) Pleno (Java/Kotlin )",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/5996750270?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-09T22:27:33Z",
-      "descricao": "Desenvolvedor(A) Pleno (Java/Kotlin ) - Descrição da vaga Realizar e orientar a equipe nas atividades de análise, desenvolvimento, manutenção, implantação, sustentação e documentação de software garantindo a qualidade das entregas. Responsabilidades e atribuições Desenvolvimento de sistemas; Apoiar o timede desenvolvimento júnior. Requisitos e qualificações: Superior completo em Tecnologia. Habilidades Necessárias: Experiência sólida com Kotlin e/ou Java Conhecimento em SQL; Experiência com CI/…",
-      "score": 30,
-      "skills_match": [
-        "Java",
-        "SQL"
-      ],
-      "lacunas": [
-        "Kotlin"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-11",
       "expirada": false
     },
     {
@@ -10500,53 +10541,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-08T05:00:50Z",
       "ultima_vista": "2026-11-29",
-      "expirada": true
-    },
-    {
-      "id": "c799202a5b234f2f3ad9b56ce7c8371b1adc745b",
-      "titulo": "Desenvolvedor Front-end",
-      "empresa": "SUPER ENSINO",
-      "url": "https://www.adzuna.com.br/details/5968387231?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-16T22:07:55Z",
-      "descricao": "Descrição do trabalho Estamos buscando por desenvolvedores front-end qualificados para se juntar ao nosso time de desenvolvimento. Você será responsável por construir o cliente-side para as nossas aplicações React JS e React JS native. Você deve ser capaz de traduzir as necessidades de nossos clientes e colaboradores em aplicações funcionais e atraentes. Esperamos que você seja um profissional experiente em tecnologia, que seja curioso sobre novas tecnologias digitais e aspire combinar usabilid…",
-      "score": 30,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T23:33:44Z",
-      "ultima_vista": "2026-11-18",
-      "expirada": true
-    },
-    {
-      "id": "85866562549a341818fc9bd0485dd101ad0cf8f2",
-      "titulo": "Staff Software Engineer, Search Content Platforms",
-      "empresa": "Google",
-      "url": "https://www.adzuna.com.br/details/5968371752?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-16T22:05:57Z",
-      "descricao": "Minimum qualifications: - Bachelor's degree or equivalent practical experience. - 8 years of experience in software development. - 5 years of experience with full stack development, across back-end such as Java, Python, Golang, or C++ codebases, and front-end experience including JavaScript or TypeScript, HTML, CSS or equivalent. - 3 years of experience with software design and architecture. - Experience with extract, transform, and load (ETL), data architecture, and system integration. Preferr…",
-      "score": 30,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Java"
-      ],
-      "lacunas": [
-        "Python",
-        "Go"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T23:33:55Z",
-      "ultima_vista": "2026-11-18",
       "expirada": true
     },
     {
