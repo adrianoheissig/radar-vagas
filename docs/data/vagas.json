@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T04:44:56Z",
+  "atualizado_em": "2026-12-16T05:02:56Z",
   "total": 473,
   "vagas": [
     {
@@ -6611,6 +6611,34 @@
       "expirada": true
     },
     {
+      "id": "1e6b70a5c7e8140f1b47149aabbe3aae8e4a220c",
+      "titulo": "Desenvolvedor Front-end Júnior",
+      "empresa": "Infotera Tecnologia",
+      "url": "https://www.adzuna.com.br/details/6005644464?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-15T22:21:28Z",
+      "descricao": "Atuar no desenvolvimento de softwares para o setor de hotelaria e turismo, utilizando: HTML, CSS, PHP, JavaScript/TypeScript, NodeJS, MongoDB, Integração com Api REST. Tipo de vaga: Efetivo CLT, Autônomo / PJ Salário: R$3.000,00 - R$4.000,00 por mês Benefícios: - Assistência médica - Vale-refeição - Vale-transporte Horário de trabalho: - De segunda à sexta-feira Pergunta(s) de seleção: - Qual é a sua pretensão salarial? - Você tem experiência em programação Front-End? - Aceita trabalhar em perf…",
+      "score": 40,
+      "skills_match": [
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Node.js",
+        "APIs REST"
+      ],
+      "lacunas": [
+        "PHP",
+        "MongoDB"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-21T07:01:15Z",
+      "ultima_vista": "2026-12-16",
+      "expirada": false
+    },
+    {
       "id": "e26e5e92479d8d7aa95626f99a8a29f9ba0b8a04",
       "titulo": "Desenvolvedor Front-end React Remoto",
       "empresa": "W1",
@@ -6628,6 +6656,26 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-21T03:00:54Z",
+      "ultima_vista": "2026-12-16",
+      "expirada": false
+    },
+    {
+      "id": "01acac7bf620f843f2b1742f72e710ad1933e1e3",
+      "titulo": "Junior React Native Developer - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/6005626690?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Porto Alegre, Rio Grande do Sul",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-15T22:19:09Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. Junior React Native Developer at BairesDev What you will do - Implement user interfaces based on design specifications, ensuring compatibility across different devices. Wh…",
+      "score": 40,
+      "skills_match": [],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-17T14:50:20Z",
       "ultima_vista": "2026-12-16",
       "expirada": false
     },
@@ -7235,26 +7283,6 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T23:37:08Z",
-      "ultima_vista": "2026-12-10",
-      "expirada": false
-    },
-    {
-      "id": "01acac7bf620f843f2b1742f72e710ad1933e1e3",
-      "titulo": "Junior React Native Developer - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5995207212?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Joinville, Santa Catarina",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-08T22:14:26Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. Junior React Native Developer at BairesDev What you will do - Implement user interfaces based on design specifications, ensuring compatibility across different devices. Wh…",
-      "score": 40,
-      "skills_match": [],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-17T14:50:20Z",
       "ultima_vista": "2026-12-10",
       "expirada": false
     },
@@ -8286,34 +8314,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-18T18:46:18Z",
       "ultima_vista": "2026-11-25",
-      "expirada": true
-    },
-    {
-      "id": "1e6b70a5c7e8140f1b47149aabbe3aae8e4a220c",
-      "titulo": "Desenvolvedor Front-end Júnior",
-      "empresa": "Infotera Tecnologia",
-      "url": "https://www.adzuna.com.br/details/5969558423?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-17T22:09:40Z",
-      "descricao": "Atuar no desenvolvimento de softwares para o setor de hotelaria e turismo, utilizando: HTML, CSS, PHP, JavaScript/TypeScript, NodeJS, MongoDB, Integração com Api REST. Tipo de vaga: Efetivo CLT, Autônomo / PJ Salário: R$3.000,00 - R$4.000,00 por mês Benefícios: - Assistência médica - Vale-refeição - Vale-transporte Horário de trabalho: - De segunda à sexta-feira Pergunta(s) de seleção: - Qual é a sua pretensão salarial? - Você tem experiência em programação Front-End? - Aceita trabalhar em perf…",
-      "score": 40,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Node.js",
-        "APIs REST"
-      ],
-      "lacunas": [
-        "PHP",
-        "MongoDB"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-21T07:01:15Z",
-      "ultima_vista": "2026-11-18",
       "expirada": true
     },
     {
