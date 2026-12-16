@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-16T11:02:52Z",
-  "total": 473,
+  "atualizado_em": "2026-12-16T13:02:53Z",
+  "total": 474,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -1266,6 +1266,33 @@
       "data_coleta": "2026-09-27T09:00:36Z",
       "ultima_vista": "2026-10-26",
       "expirada": true
+    },
+    {
+      "id": "b3432f8acad06ef63063374c7f22975423237ef9",
+      "titulo": "Desenvolvedor TI",
+      "empresa": "Empresa confidencial",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-ti-em-sao-paulo__12312287.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-16T12:09:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nDESENVOLVEDOR FULL STACK – PJ\n Localização: Jardim Paulista – São Paulo/SP (próximo ao metrô Oscar Freire).\n Segmento: Franqueadora.\n Modelo de atuação: Presencial | PJ.\n REMUNERAÇÃO:\n• R$ 3.500,00 mensais, com possibilidade de negociação.\n• Contratação mediante emissão de nota fiscal.\n HORÁRIO:\n• Das 08h30 às 18h00.\n• Carga horária de 42 horas semanais.\n• Disponibilidade para demandas adicionais, quando necessário.\n BENEFÍCIOS:\n• Vale-transporte pago em dinheiro, conforme a necessidade do trajeto.\n ATIVIDADES A SEREM EXERCIDAS:\n• Desenvolvimento e manutenção do sistema próprio da empresa.\n• Desenvolvimento de códigos, APIs, interfaces e regras de negócio.\n• Integração de sistemas e serviços.\n• Desenvolvimento de novas funcionalidades e melhorias.\n• Manipulação de bancos de dados, testes automatizados e correção de falhas.\n• Suporte técnico aos franqueados e colaboradores internos, por telefone, WhatsApp e acesso remoto.\n• Atuação em conjunto com a equipe de TI.\n REQUISITOS:\n• Ensino Médio completo.\n• Experiência mínima de 6 meses na área de desenvolvimento.\n• Conhecimentos intermediários a avançados em PHP, JavaScript, MySQL, Node.js, React, Next.js, APIs e integrações de sistemas.\n• Experiência com desenvolvimento de sites, aplicativos e sistemas próprios.\n• Disponibilidade para contratação PJ.\n• Perfil dinâmico, responsável, proativo e criativo.\n DIFERENCIAIS:\n• Ensino Superior.\n Previsão de contratação pa…",
+      "score": 60,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "MySQL"
+      ],
+      "lacunas": [
+        "Next.js",
+        "PHP",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": 1,
+      "data_coleta": "2026-12-16T13:01:31Z",
+      "ultima_vista": "2026-12-16",
+      "expirada": false
     },
     {
       "id": "8956f93afe16ec47427595ea73d5e751095a4b46",
