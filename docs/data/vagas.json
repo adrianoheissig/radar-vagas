@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T05:02:56Z",
+  "atualizado_em": "2026-12-16T11:02:52Z",
   "total": 473,
   "vagas": [
     {
@@ -4411,24 +4411,16 @@
         "JavaScript",
         "Node.js",
         "APIs REST",
-        "Microsserviços",
         "Git",
         "Metodologias ágeis",
         "Clean Code"
       ],
       "lacunas": [
-        "React Native",
         "GraphQL",
         "PostgreSQL",
-        "MongoDB",
-        "Docker",
-        "AWS",
-        "Azure",
-        "Google Cloud",
-        "CI/CD",
-        "Testes automatizados"
+        "MongoDB"
       ],
-      "experiencia_exigida": 3,
+      "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:50Z",
       "ultima_vista": "2026-12-16",
       "expirada": false
