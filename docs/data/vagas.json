@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T09:03:01Z",
+  "atualizado_em": "2026-12-17T15:02:51Z",
   "total": 474,
   "vagas": [
     {
@@ -583,40 +583,6 @@
       "data_coleta": "2026-10-06T01:00:49Z",
       "ultima_vista": "2026-12-02",
       "expirada": true
-    },
-    {
-      "id": "25edb5cdf445a17fb395891f440c68d0d2e8b81f",
-      "titulo": "DESENVOLVEDOR FULL STACK JR NÍVEL II",
-      "empresa": "Empresa confidencial",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-full-stack-jr-nivel-ii-em-sao-paulo__12247145.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-24T07:04:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nMISSÃO DO CARGO \nA missão do Desenvolvedor Fullstack Pleno Nível II é projetar, desenvolver e manter aplicações completas, atuando tanto no front-end quanto no back-end, com foco em performance, segurança e escalabilidade. Colabora com equipes multidisciplinares para entregar soluções eficazes, alinhadas aos objetivos do negócio. Buscar constantemente a melhoria contínua, boas práticas de desenvolvimento e atualização com as tendências tecnológicas do mercado. \nDESCRIÇÃO E RESPONSABILIDADES DO CARGO \n- Desenvolver e manter funcionalidades no front-end e back-end de aplicações web, sob a orientação de desenvolvedores mais experientes.\n - Implementar funcionalidades, corrigir bugs, otimizar desempenho garantindo a segurança e escalabilidade das soluções. - Colaborar com as equipes de design, produto e QA para atender às necessidades do projeto.\n - Aplicar boas práticas de revisão de código e testes. \n- Cumprir prazos e entregas estabelecidas pela equipe \n- Aperfeiçoar-se continuamente, aprendendo novas tecnologias e acompanhando tendências do mercado. \n- Seguir a metodologia como Scrum ou Kanban. \n- Executar outras tarefas relacionadas com o cargo a critério do superior. \nCONHECIMENTOS TÉCNICOS E EXPERIÊNCIAS PROFISSIONAIS \nEducação: Cursando ensino superior na área de tecnologia de informação, ciência da computação, análise e desenvolvimento de software/sistemas. \nTreinamentos: Conhecimentos intermediarios nas…",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "APIs REST",
-        "SQL",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Vue.js",
-        "Express",
-        "Python",
-        "GraphQL",
-        "CI/CD"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-24T20:36:05Z",
-      "ultima_vista": "2026-12-17",
-      "expirada": false
     },
     {
       "id": "5a38d903d11b4be497c5e87fc6605f58a0e0a89d",
@@ -11291,6 +11257,26 @@
       "data_coleta": "2026-09-16T11:22:57Z",
       "ultima_vista": "2026-10-26",
       "expirada": true
+    },
+    {
+      "id": "25edb5cdf445a17fb395891f440c68d0d2e8b81f",
+      "titulo": "DESENVOLVEDOR FULL STACK JR NÍVEL II",
+      "empresa": "Empresa confidencial",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-full-stack-jr-nivel-ii-em-sao-paulo__12247145.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-24T07:04:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nMISSÃO DO CARGO \nA missão do Desenvolvedor Fullstack Pleno Nível II é projetar, desenvolver e manter aplicações completas, atuando tanto no front-end quanto no back-end, com foco em performance, segurança e escalabilidade. Colabora com equipes multidisciplinares para entregar soluções eficazes, alinhadas aos objetivos do negócio. Buscar constantemente a melhoria contínua, boas práticas de desenvolvimento e atualização com as tendências tecnológicas do mercado. \nDESCRIÇÃO E RESPONSABILIDADES DO CARGO \n- Desenvolver e manter funcionalidades no front-end e back-end de aplicações web, sob a orientação de desenvolvedores mais experientes.\n - Implementar funcionalidades, corrigir bugs, otimizar desempenho garantindo a segurança e escalabilidade das soluções. - Colaborar com as equipes de design, produto e QA para atender às necessidades do projeto.\n - Aplicar boas práticas de revisão de código e testes. \n- Cumprir prazos e entregas estabelecidas pela equipe \n- Aperfeiçoar-se continuamente, aprendendo novas tecnologias e acompanhando tendências do mercado. \n- Seguir a metodologia como Scrum ou Kanban. \n- Executar outras tarefas relacionadas com o cargo a critério do superior. \nCONHECIMENTOS TÉCNICOS E EXPERIÊNCIAS PROFISSIONAIS \nEducação: Cursando ensino superior na área de tecnologia de informação, ciência da computação, análise e desenvolvimento de software/sistemas. \nTreinamentos: Conhecimentos intermediarios nas…",
+      "score": 15,
+      "skills_match": [
+        "Metodologias ágeis"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-24T20:36:05Z",
+      "ultima_vista": "2026-12-17",
+      "expirada": false
     },
     {
       "id": "8989dda86a19abe7b22a882eb7cc7803f7653252",
