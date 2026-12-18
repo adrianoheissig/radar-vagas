@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T07:03:09Z",
+  "atualizado_em": "2026-12-18T16:11:01Z",
   "total": 473,
   "vagas": [
     {
@@ -1234,6 +1234,31 @@
       "expirada": true
     },
     {
+      "id": "37d39e0a7b872ba7200282274ea7466a79f8b515",
+      "titulo": "Desenvolvedor Mobile React Native / TypeScript",
+      "empresa": "Innolevels",
+      "url": "https://www.adzuna.com.br/details/6009882284?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-18T12:39:07Z",
+      "descricao": "Estamos contratando Desenvolvedor(a) Mobile Pleno/Sênior com experiência React Native e TypeScript, em desenvolvimento nativo para iOS (Swift/Objective-C) e Android (Kotlin/Java). Você vai trabalhar junto com Product Owners, Scrum Masters, Designers e o time de Quality Assurance para definir e entregar novas funcionalidades. O foco é o desenvolvimento e a manutenção de uma aplicação mobile com forte integração com a camada nativa, garantindo funcionalidade, confiabilidade e desempenho Atividade…",
+      "score": 60,
+      "skills_match": [
+        "TypeScript",
+        "Java",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [
+        "React Native",
+        "Kotlin"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-11T13:01:21Z",
+      "ultima_vista": "2026-12-18",
+      "expirada": false
+    },
+    {
       "id": "233587cd981f71f88edf0935109fd3957da56fcf",
       "titulo": "Desenvolvedor Front-end Angular/react",
       "empresa": "SeedTS Seed Technology Solutions",
@@ -1409,31 +1434,6 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-12-15T15:01:36Z",
-      "ultima_vista": "2026-12-18",
-      "expirada": false
-    },
-    {
-      "id": "37d39e0a7b872ba7200282274ea7466a79f8b515",
-      "titulo": "Desenvolvedor Mobile React Native / Typescript",
-      "empresa": "innolevels",
-      "url": "https://www.adzuna.com.br/details/6005010324?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-15T09:53:49Z",
-      "descricao": "Desenvolvedor Mobile React Native / TypeScript ← Voltar para vagas Estamos contratando Desenvolvedor(a) Mobile Pleno/Sênior com experiência robusta em React Native e TypeScript, aliada a sólida vivência em desenvolvimento nativo para iOS (Swift/Objective-C) e Android (Kotlin/Java). Você vai trabalhar junto com Product Owners, Scrum Masters, Designers e o time de Quality Assurance para definir e entregar novas funcionalidades. O foco é o desenvolvimento e a manutenção de uma aplicação mobile co…",
-      "score": 60,
-      "skills_match": [
-        "TypeScript",
-        "Java",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "React Native",
-        "Kotlin"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-12-11T13:01:21Z",
       "ultima_vista": "2026-12-18",
       "expirada": false
     },
