@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T03:02:50Z",
+  "atualizado_em": "2026-12-18T05:02:46Z",
   "total": 473,
   "vagas": [
     {
@@ -1234,6 +1234,28 @@
       "expirada": true
     },
     {
+      "id": "233587cd981f71f88edf0935109fd3957da56fcf",
+      "titulo": "Desenvolvedor Front-end Angular/react",
+      "empresa": "SeedTS Seed Technology Solutions",
+      "url": "https://www.adzuna.com.br/details/6009026437?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-17T22:20:43Z",
+      "descricao": "Nós gostamos de inovar com IA, Microsserviços e APIs, transformando empresas e criando produtos fantásticos! Temos muito orgulho de formar um time de profissionais que atua em colaboração e que é cada vez mais incentivado a buscar soluções fantásticas, sem ser do quarteto fantástico! Somos early adopters desde a fundação. Buscamos pessoas com vontade e disponibilidade para trabalhar em ambientes desafiadores na transformação de clientes. By the way os clientes são bem grandinhos e a gente super…",
+      "score": 60,
+      "skills_match": [
+        "React",
+        "Angular",
+        "Microsserviços"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-24T23:50:19Z",
+      "ultima_vista": "2026-12-18",
+      "expirada": false
+    },
+    {
       "id": "62384a7de76b008e9e34bd04c74627e8d1d4015a",
       "titulo": "Desenvolvedor Front-end Pleno",
       "empresa": "INEX",
@@ -1943,28 +1965,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-15T13:00:42Z",
       "ultima_vista": "2026-11-24",
-      "expirada": true
-    },
-    {
-      "id": "233587cd981f71f88edf0935109fd3957da56fcf",
-      "titulo": "Desenvolvedor Front-end Angular/react",
-      "empresa": "SeedTS Seed Technology Solutions",
-      "url": "https://www.adzuna.com.br/details/5972255048?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-19T22:09:24Z",
-      "descricao": "Nós gostamos de inovar com IA, Microsserviços e APIs, transformando empresas e criando produtos fantásticos! Temos muito orgulho de formar um time de profissionais que atua em colaboração e que é cada vez mais incentivado a buscar soluções fantásticas, sem ser do quarteto fantástico! Somos early adopters desde a fundação. Buscamos pessoas com vontade e disponibilidade para trabalhar em ambientes desafiadores na transformação de clientes. By the way os clientes são bem grandinhos e a gente super…",
-      "score": 60,
-      "skills_match": [
-        "React",
-        "Angular",
-        "Microsserviços"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-24T23:50:19Z",
-      "ultima_vista": "2026-11-21",
       "expirada": true
     },
     {
@@ -4957,6 +4957,35 @@
       "expirada": false
     },
     {
+      "id": "479bc227a135130c67deff0c3c4a33634cdb3f9a",
+      "titulo": "Desenvolvedor ReactJS e React Native",
+      "empresa": "Taking",
+      "url": "https://www.adzuna.com.br/details/6009026083?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-17T22:20:40Z",
+      "descricao": "Cód. 2603 - Desenvolvedor ReactJS e React Native Sr. - Contratação PJ_ - Horário de Trabalho Comercial_ - Atuação 100% Home_ Requisitos da vaga: - Experiência em desenvolvimento de aplicações Web utilizando React, Javascript, HTML e CSS e/ou mobile utilizando React Native; - Experiência com Typescript e Next.JS; - Experiência em consumo de APIs RESTFul; - Experiência com versionamento de código, utilizando Github; - Habilidade e preocupação com a excelência técnica e boas práticas de desenvolvi…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "APIs REST",
+        "Git"
+      ],
+      "lacunas": [
+        "React Native",
+        "Next.js"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-24T23:50:19Z",
+      "ultima_vista": "2026-12-18",
+      "expirada": false
+    },
+    {
       "id": "349365ba14d859ed5085c5500ea19de78378b73f",
       "titulo": "Desenvolvedor Fullstack IA - SP",
       "empresa": "Innolevels",
@@ -6071,35 +6100,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-19T07:00:51Z",
       "ultima_vista": "2026-11-29",
-      "expirada": true
-    },
-    {
-      "id": "479bc227a135130c67deff0c3c4a33634cdb3f9a",
-      "titulo": "Desenvolvedor ReactJS e React Native",
-      "empresa": "Taking",
-      "url": "https://www.adzuna.com.br/details/5972254798?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-19T22:09:22Z",
-      "descricao": "Cód. 2603 - Desenvolvedor ReactJS e React Native Sr. - Contratação PJ_ - Horário de Trabalho Comercial_ - Atuação 100% Home_ Requisitos da vaga: - Experiência em desenvolvimento de aplicações Web utilizando React, Javascript, HTML e CSS e/ou mobile utilizando React Native; - Experiência com Typescript e Next.JS; - Experiência em consumo de APIs RESTFul; - Experiência com versionamento de código, utilizando Github; - Habilidade e preocupação com a excelência técnica e boas práticas de desenvolvi…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "Git"
-      ],
-      "lacunas": [
-        "React Native",
-        "Next.js"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-24T23:50:19Z",
-      "ultima_vista": "2026-11-21",
       "expirada": true
     },
     {
