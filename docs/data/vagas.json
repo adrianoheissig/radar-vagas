@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-18T21:03:10Z",
-  "total": 473,
+  "atualizado_em": "2026-12-19T00:16:52Z",
+  "total": 468,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -128,7 +128,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-03T19:01:38Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -347,7 +347,7 @@
       ],
       "experiencia_exigida": 5,
       "data_coleta": "2026-09-25T21:01:32Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -603,7 +603,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-21T19:01:07Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "f186fb12f3c33252a3fd6c0f8831c09329586b55",
@@ -752,7 +752,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-10-27T15:01:29Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -948,30 +948,8 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-10-08T15:01:36Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
-    },
-    {
-      "id": "4d467fe52107053211c4370ef2c5caebbcde798b",
-      "titulo": "‍ | Fullstack Developer (Java Angular/React) | Mid-level",
-      "empresa": "Vem ser GX2",
-      "url": "https://www.adzuna.com.br/details/5911628611?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Brasil",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-10-04T12:33:00Z",
-      "descricao": "[Fullstack Developer (Java Angular/React) | Mid-level] Remoto | 44h semanais Para você nos conhecer melhor Desenvolvemos pessoas, softwares & negócios 16 anos de experiência desenvolvendo software em 4 continentes com NPS 84, nos colocando em zona de excelência! Atuamos no desenvolvimento de soluções digitais (web, mobile, BI, RPA, entre outros), com sedes em São Paulo, Porto Alegre, Belo Horizonte e EUA. Overview da oportunidade: Estamos em busca de uma Pessoa Desenvolvedor(a) FullStack Java…",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-04T17:01:03Z",
-      "ultima_vista": "2026-10-19",
-      "expirada": true
     },
     {
       "id": "93972e4fcb0fe7744b88d4b794f17bdbed9c2746",
@@ -1158,7 +1136,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-17T19:01:39Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -1251,7 +1229,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-05T07:01:05Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -1276,7 +1254,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-11T13:01:21Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -1298,7 +1276,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T23:50:19Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -1321,7 +1299,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T23:50:19Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -1374,7 +1352,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-12-16T13:01:31Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -1428,7 +1406,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-12-15T15:01:36Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -1455,7 +1433,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-12-15T15:01:36Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -1726,7 +1704,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-03T05:00:48Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -1861,7 +1839,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-11-23T15:01:36Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -1943,7 +1921,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-29T01:56:47Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "26f7baa1393106d8db7b995eef2e9f402157c556",
@@ -2025,7 +2003,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-19T13:01:34Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -2208,7 +2186,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T19:01:31Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -2361,7 +2339,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-25T07:01:06Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -2391,7 +2369,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:31Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -2443,7 +2421,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-13T15:01:07Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -2563,7 +2541,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -3125,7 +3103,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-07T21:01:52Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -3261,7 +3239,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-08T03:01:08Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "0b655f628448ffd5824ad7cfaf8efc25f4685983",
@@ -3281,7 +3259,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-08T03:00:59Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "9b071cce343b7e4767b7c203aa632acf20b4aa05",
@@ -3301,7 +3279,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-08T03:00:59Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "f12b75bd18203ab658901d827549dcdca33ad5bb",
@@ -3321,7 +3299,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-02T19:01:12Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -3539,7 +3517,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:01:09Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -3585,7 +3563,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:01:09Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -3935,7 +3913,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-13T15:01:44Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -4349,30 +4327,6 @@
       "expirada": true
     },
     {
-      "id": "1be40d27e5611731af3247fce5f2fa2d431ff160",
-      "titulo": "Desenvolvedor Fullstack",
-      "empresa": "Thera Consulting",
-      "url": "https://www.adzuna.com.br/details/5917341052?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Brasil",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-10-07T13:17:22Z",
-      "descricao": "Desenvolvedor Fullstack Atuação remota; Inicio imediato; Período de 3 meses iniciais com extensão; Contratação PJ; Perfil : Com 5 ou anos com domínio de front e back-end; Capacidade de definir soluções arquiteturais; Profissional responsável pelo desenvolvimento e manutenção de aplicações ponta a ponta, atuando tanto no front-end quanto no back-end; Integração de APIs, banco de dados e práticas de DevOps; Conhecimentos Técnicos (em ordem de prioridade): TypeScript, JavaScript, React, AWS, Banc…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript"
-      ],
-      "lacunas": [
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-07T17:22:48Z",
-      "ultima_vista": "2026-10-19",
-      "expirada": true
-    },
-    {
       "id": "1ac0f4e5995a47eb16c93d2104cb733514d97bcf",
       "titulo": "Desenvolvedor de Sistemas Fullstack | Java e React | Crédito 1 | CSC (remoto)",
       "empresa": "Cresol",
@@ -4517,7 +4471,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:23Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -4757,7 +4711,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-27T23:44:29Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "7e8d2103db4ddb354486d608ed5fb46a74bd8242",
@@ -4816,7 +4770,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T21:01:35Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -4954,7 +4908,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:40Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "479bc227a135130c67deff0c3c4a33634cdb3f9a",
@@ -4982,7 +4936,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T23:50:19Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -5079,7 +5033,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -5172,7 +5126,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-12-15T01:01:19Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -5220,7 +5174,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-14T17:01:41Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -5262,7 +5216,7 @@
       "lacunas": [],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-15T21:01:48Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -5387,7 +5341,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-12T13:01:37Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -5628,7 +5582,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-04T18:53:32Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -5700,7 +5654,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-08T03:01:08Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "c99d26ce759136e6e33c92522593da1fa1cdadb3",
@@ -5842,7 +5796,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-29T05:00:37Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -5962,7 +5916,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-12-04T03:01:17Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "4f17a7bff615b4d321385d5a2954545227d509b5",
@@ -6048,7 +6002,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:00:52Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "36f295eb4595dcfde1f150e132a901ee062fd7fa",
@@ -6196,7 +6150,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T19:01:34Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -6248,7 +6202,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-06T19:01:47Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -6548,32 +6502,6 @@
       "expirada": true
     },
     {
-      "id": "a8a6b2b6ff9935a6ab21e893a6d68d09aa71354e",
-      "titulo": "Desenvolvedor .NET Pleno",
-      "empresa": "Região Sudeste - PM",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-net-pleno-em-sao-paulo__12031070.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-09-18T13:12:00Z",
-      "descricao": "Sua adequação\nVisualizar\nTotal de inscritos\nVisualizar\nDesenvolvedor .NET Pleno #1147\nAtividades: O profissional participará diretamente da evolução da plataforma da empresa, ajudando no desenvolvimento, sustentação e contribuindo para o desenvolvimento de soluções utilizadas em operações estratégicas de mercado com elevados requisitos de segurança, performance e escalabilidade.\nSegmento: Plataforma modelo SaaS para área de Inteligência de Mercado\nTecnologias Obrigatórias\nC#\n.NET 10\nhttp://ASP.NET Core\nAngular SPA v20\nSQL Server\nModelagem de Banco de Dados\nStored Procedures\nViews\nAzure DevOps\n\nDiferenciais\nAzure App Services\nAzure Key Vault\nAzure Redis\nAzure OpenAI\nIA Generativa\nEngenharia de Prompts\nSoluções baseadas em LLMs\nRequisitos: \nExperiencia em desenvolvimento de aplicações corporativas utilizando .NET;\nConhecimento com Inteligência Artificial e inovação tecnológica;\nConhecimento com as tecnologias C#, .NET10, .NETCORE, Angular SPA v20, SQLServer, modelagem de banco de dados, Azure DevOps, views, Stored Procedures\nNúmero de vagas:\n1\nTipo de contrato e Jornada:\nPrestador de Serviços (PJ) - Período Integral\nÁrea Profissional:\nEspecialista em Informática, TI, Telecomunicações - Programador / Desenvolvedor\nExigências\nEscolaridade Mínima:  Ensino Superior\nValorizado\nExperiência desejada: Entre 1 e 3 anos\nHabilidades\n.net core\nAngular\nAsp.net\nAzure devops\nc#\nSql server",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "SQL Server",
-        "Redis",
-        "Azure"
-      ],
-      "experiencia_exigida": 1,
-      "data_coleta": "2026-09-18T14:20:37Z",
-      "ultima_vista": "2026-10-19",
-      "expirada": true
-    },
-    {
       "id": "23f609ba8b71eace8e0d7f9c904b1486de5a7647",
       "titulo": "Desenvolvedor Full Stack .Net Core",
       "empresa": "Prysmo",
@@ -6835,7 +6763,7 @@
       ],
       "experiencia_exigida": 5,
       "data_coleta": "2026-12-15T15:01:45Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -6855,7 +6783,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -6879,7 +6807,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -6927,7 +6855,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -6970,7 +6898,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -6994,7 +6922,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -7156,7 +7084,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-15T09:01:02Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -7447,7 +7375,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-08T07:01:07Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -7491,7 +7419,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-08T03:00:51Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -7783,7 +7711,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-03T19:01:38Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -7814,7 +7742,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-08T05:00:50Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "47146ca74bcc5a7a06dae3264b56e768f80920aa",
@@ -7836,7 +7764,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-08T05:00:50Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "336d63ee842f8123b99bcbcef8a0a438854cb7d9",
@@ -7856,7 +7784,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-08T05:00:56Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "8c41012dedfc60095b56017153a59e9720b7ddac",
@@ -8196,7 +8124,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T19:00:52Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "9d6431ea01758e0d6de813d85d62be681ec9c9c9",
@@ -8526,7 +8454,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-30T19:01:36Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -8838,7 +8766,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T23:50:30Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -8930,7 +8858,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-08T03:01:08Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "0e714c21e65ca523e18a0d2391d40d1713ad6c24",
@@ -8989,7 +8917,7 @@
       "lacunas": [],
       "experiencia_exigida": 1,
       "data_coleta": "2026-11-09T15:01:45Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -9007,7 +8935,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-26T13:02:05Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -9094,7 +9022,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -9115,7 +9043,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -9138,7 +9066,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:31Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -9159,7 +9087,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -9228,7 +9156,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:23Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -9593,7 +9521,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-09T13:01:21Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -9683,7 +9611,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-10T09:00:44Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -9794,7 +9722,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-07T21:00:42Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -9966,7 +9894,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-02T19:00:51Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -10152,7 +10080,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-30T05:00:55Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "4cd95ccb036ccbd395da98c111b55604c344df86",
@@ -10178,7 +10106,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-29T18:38:10Z",
       "ultima_vista": "2026-12-04",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "1abfdd066dbdcf2800e53efb1c40d9a898554152",
@@ -10799,7 +10727,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-01T13:01:38Z",
-      "ultima_vista": "2026-12-18",
+      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -11096,29 +11024,6 @@
       "expirada": true
     },
     {
-      "id": "6eaa029d033628e9f2b4fb00d1cef24631053f29",
-      "titulo": "Desenvolvedor(a) Front-End Pleno — Vue / Nuxt / React",
-      "empresa": "Quickin",
-      "url": "https://www.adzuna.com.br/details/5930778011?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-10-16T12:15:58Z",
-      "descricao": "Sobre a vaga Buscamos uma pessoa Desenvolvedora Front-End Pleno para atuar na manutenção e evolução de uma plataforma SaaS, além de contribuir em projetos paralelos desenvolvidos em Nuxt e React. A pessoa irá trabalhar em um produto maduro, com autonomia para entregar features de ponta a ponta, colaborando com o time técnico e contribuindo para a qualidade da experiência do usuário. É importante ter boa noção de UX/UI, atenção a detalhes de interface e familiaridade com bibliotecas de componen…",
-      "score": 30,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [
-        "Vue.js",
-        "Nuxt"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-16T17:00:57Z",
-      "ultima_vista": "2026-10-19",
-      "expirada": true
-    },
-    {
       "id": "e96e489062a6397fdb606ffef85b527a0f295516",
       "titulo": "Analista de Tecnologia - Desenvolvedor(a) Mobile React Native",
       "empresa": "Algar",
@@ -11279,33 +11184,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-10T00:41:14Z",
       "ultima_vista": "2026-10-23",
-      "expirada": true
-    },
-    {
-      "id": "0beb3b04e66491eeb6ee39582b6a582325d1d868",
-      "titulo": "Analista Devops",
-      "empresa": "MK BR S.A",
-      "url": "https://www.infojobs.com.br/vaga-de-analista-devops-em-sao-paulo__12088237.aspx",
-      "fonte": "infojobs",
-      "local": "Barueri - SP",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-10-06T11:44:00Z",
-      "descricao": "Sua adequação\nVisualizar\nTotal de inscritos\nVisualizar\nEstamos em busca de um(a) profissional DevOps para atuar presencialmente, em Barueri/Alphaville-SP, contribuindo na sustentação, automação e evolução de ambientes em nuvem, infraestrutura como código, pipelines de CI/CD e tecnologias de containers.\nBuscamos alguém com sólida experiência em AWS, Terraform ou CloudFormation, GitHub Actions, ArgoCD, Linux, Docker e automação, que tenha perfil técnico, analítico e orientação para melhoria contínua dos ambientes e processos.\nPrincipais responsabilidades e conhecimentos\n?? AWS / Cloud\nExperiência com os principais serviços da AWS, incluindo:\nComputação e Containers: Amazon EC2, AWS Lambda, Amazon ECS e Amazon EKS (Kubernetes).\nRedes e Segurança: configuração e administração de VPC, IAM, Route 53 e AWS CloudTrail.\nArmazenamento e Bancos de Dados: Amazon S3, Amazon RDS e Amazon FSx.\n??? Infraestrutura como Código – IaC\nExperiência com Terraform ou AWS CloudFormation.\nAutomação e gerenciamento de infraestrutura de forma padronizada e versionada.\n?? CI/CD\nExperiência na construção e manutenção de pipelines de Integração e Entrega Contínua.\nConhecimento em GitHub Actions.\nConhecimento em ArgoCD e processos de entrega contínua.\n?? Sistemas, Automação e Containers\nSólidos conhecimentos em Linux.\nDesenvolvimento de scripts e automações utilizando Python ou Bash.\nDomínio de Docker e empacotamento de aplicações em containers.\n? Diferenciais\nSerá considerado diferencial:\nConhecimento em…",
-      "score": 15,
-      "skills_match": [
-        "Git"
-      ],
-      "lacunas": [
-        "Python",
-        "Docker",
-        "Kubernetes",
-        "AWS",
-        "CI/CD",
-        "Linux"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-06T13:01:34Z",
-      "ultima_vista": "2026-10-19",
       "expirada": true
     },
     {
