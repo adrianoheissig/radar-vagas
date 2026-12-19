@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-19T00:16:52Z",
-  "total": 468,
+  "atualizado_em": "2026-12-19T01:02:51Z",
+  "total": 469,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -8955,6 +8955,29 @@
       "data_coleta": "2026-10-06T21:01:39Z",
       "ultima_vista": "2026-10-27",
       "expirada": true
+    },
+    {
+      "id": "43eca389765f9b25c568148a12210c659569cfc0",
+      "titulo": "Desenvolvedor(A) Full Stack GIS (Java / Vue.Js)",
+      "empresa": "3AM IT SERVICES LTDA",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-full-stack-gis-java-vuejs-em-parana__12321248.aspx",
+      "fonte": "infojobs",
+      "local": "Curitiba - PR",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-18T12:32:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nDescrição da Vaga:\nVaga : Desenvolvedor(a) Full Stack GIS (Java / Vue.js)\nModelo : PJ\nHíbrido : 2 x presencial | 3 x remoto\nLocal: Centro de Curitiba / PR\nEnsino Superior Completo na área de Tecnologia da Informação ou Nível Superior em qualquer área de formação com pós-graduação da área de Tecnologia da Informação.\nRequisitos em nível pleno:\nPostgreSQL + PostGIS\nJAVA - BackEnd\nGEOSERVER (serviços de mapas)\nPadrões OGC (WMS,WFS,WCS)\nVUE.JS - FrontEnd\nJAVASCRITP Frameworks GEO\n- GEOEXT\n- OPENLAYERS\n- LEAFLET\nAPI's Google Maps\nNúmero de vagas:\n1\nTipo de contrato e Jornada:\nPrestador de Serviços (PJ) - Período Integral\nÁrea Profissional:\nAnalista em Informática, TI, Telecomunicações - Programador / Desenvolvedor\nExigências\nEscolaridade Mínima:  Ensino Superior\nValorizado\nExperiência desejada: Entre 3 e 5 anos",
+      "score": 30,
+      "skills_match": [
+        "Java"
+      ],
+      "lacunas": [
+        "Vue.js",
+        "PostgreSQL"
+      ],
+      "experiencia_exigida": 3,
+      "data_coleta": "2026-12-19T01:01:32Z",
+      "ultima_vista": "2026-12-19",
+      "expirada": false
     },
     {
       "id": "94d060080c095bb485f5b72bbc97fab67d20fadf",
