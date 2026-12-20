@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-20T03:02:42Z",
-  "total": 467,
+  "atualizado_em": "2026-12-20T05:02:46Z",
+  "total": 468,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -2319,6 +2319,34 @@
       "expirada": true
     },
     {
+      "id": "257de9e587208bb9f3914b480f993a11ac61b349",
+      "titulo": "React Native Developer (Latin America, Remote Position)",
+      "empresa": "Bluelight Consulting",
+      "url": "https://www.adzuna.com.br/details/6011751810?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Recife, Pernambuco",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-19T22:19:36Z",
+      "descricao": "Job Summary: Required Skills & Qualifications: - 4 years of professional experience in React Native development - Strong proficiency in JavaScript / TypeScript - Solid understanding of React hooks, state management (Redux, Context API, etc.) - Experience with REST APIs and asynchronous programming - Familiarity with Android and iOS build processes, including Expo / EAS builds - Experience with version control systems like Git - Knowledge of mobile UI/UX best practices in both Android and iOS - …",
+      "score": 55,
+      "skills_match": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "APIs REST",
+        "Git",
+        "Clean Code"
+      ],
+      "lacunas": [
+        "React Native",
+        "Redux"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T01:01:01Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
       "id": "f024511a8469dac79f5dfcaff7cdae79561f05e6",
       "titulo": "Analista Desenvolvedor Java Pl",
       "empresa": "",
@@ -3643,34 +3671,6 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-27T09:01:17Z",
-      "ultima_vista": "2026-11-25",
-      "expirada": true
-    },
-    {
-      "id": "257de9e587208bb9f3914b480f993a11ac61b349",
-      "titulo": "React Native Developer (Latin America, Remote Position)",
-      "empresa": "Bluelight Consulting",
-      "url": "https://www.adzuna.com.br/details/5974536244?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Recife, Pernambuco",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-21T22:11:44Z",
-      "descricao": "Job Summary: Required Skills & Qualifications: - 4 years of professional experience in React Native development - Strong proficiency in JavaScript / TypeScript - Solid understanding of React hooks, state management (Redux, Context API, etc.) - Experience with REST APIs and asynchronous programming - Familiarity with Android and iOS build processes, including Expo / EAS builds - Experience with version control systems like Git - Knowledge of mobile UI/UX best practices in both Android and iOS - …",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "APIs REST",
-        "Git",
-        "Clean Code"
-      ],
-      "lacunas": [
-        "React Native",
-        "Redux"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T01:01:01Z",
       "ultima_vista": "2026-11-25",
       "expirada": true
     },
@@ -6510,6 +6510,26 @@
       "expirada": true
     },
     {
+      "id": "07e42b1305c7e955f89a1092a6e6f29ce790d882",
+      "titulo": "React Developer Remote",
+      "empresa": "Outlier Ai",
+      "url": "https://www.adzuna.com.br/details/6011747729?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Belo Horizonte, Minas Gerais",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-19T22:18:57Z",
+      "descricao": "Overview Outlier is committed to improving the intelligence & safety of AI models. Owned and operated by Scale AI, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs …",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T01:01:01Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
       "id": "c6c294c18fc29d86b708f324b13199bf496683b2",
       "titulo": "Desenvolvedor(a) Fullstack React/Python (Pleno) - Remoto",
       "empresa": "Mesha",
@@ -6532,6 +6552,30 @@
       "expirada": false
     },
     {
+      "id": "da75b8e1ce04602f245f2bc4f10074e649a36bc6",
+      "titulo": "Desenvolvedor Fullstack PL - Remoto",
+      "empresa": "Amplimed",
+      "url": "https://www.adzuna.com.br/details/6011433786?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Brasil",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-19T14:22:12Z",
+      "descricao": "Responsabilidades e atribuições Desenvolver e manter aplicações web utilizando PHP, Laravel, React e Vue.js; Atuar no planejamento de arquitetura da aplicação; Colaborar com a equipe para implementar novas funcionalidades e melhorias; Realizar testes e depurações para assegurar a qualidade do software; Participar de reuniões de equipe e sessões de planejamento de versões; Aplicar as melhores práticas de desenvolvimento e padrões de codificação; Contribuir para a documentação técnica e manuais d…",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [
+        "Vue.js",
+        "PHP",
+        "Laravel"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-20T05:00:43Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
       "id": "87549725a1b43527ba124c6412ce280574360791",
       "titulo": "Remote React Developer",
       "empresa": "",
@@ -6541,6 +6585,26 @@
       "modalidade": "remoto",
       "data_publicacao": "2026-12-18T22:32:27Z",
       "descricao": "Remote React Developer - Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives. Join us in shaping the future of work. Overview of the role:We are looking for React Senior Developers to join our Development team to design and implement user interface components for web and mobile applications using the React open-source library ecosystem. Key responsibilities:- Design practical solutions to solve problems. - Participate i…",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-14T20:32:32Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
+      "id": "8655cd889fa5444ed06a48a7178e55f4ed0a2095",
+      "titulo": "Remote Junior React Developer",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6010440592?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-18T22:32:27Z",
+      "descricao": "Remote Junior React Developer - Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives. Join us in shaping the future of work. Overview of the role:We are looking for Junior React Developers to join our Development team to design and implement user interface components for web and mobile applications using the React open-source library ecosystem. Key responsibilities:- Design practical solutions to solve problems. - Partic…",
       "score": 40,
       "skills_match": [
         "React"
@@ -6591,6 +6655,30 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
+      "id": "2599d5b6b682289b868a8c5ff43fbc01987e04e0",
+      "titulo": "Desenvolvedor.Net",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6010436146?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-18T22:31:45Z",
+      "descricao": "Desenvolvedor.Net - NET | React | AWS?? Atuação 100% remota?? Modelo de contratação: CLT Benefícios Estamos em busca de um(a) Desenvolvedor(a) Full Stack para fazer parte de um time de alta performance no desenvolvimento de produtos inovadores para o setor bancário. Atividades a serem executadas:Desenvolver e manter aplicações web utilizando React, C# e . NETProjetar e implementar integrações com bancos de dados PostgreSQLConstruir e manter serviços em ambientes cloud (preferencialmente AWS), …",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [
+        "C#",
+        ".NET",
+        "AWS"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-14T20:32:32Z",
       "ultima_vista": "2026-12-20",
       "expirada": false
     },
@@ -6928,50 +7016,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
       "ultima_vista": "2026-12-18",
-      "expirada": false
-    },
-    {
-      "id": "8655cd889fa5444ed06a48a7178e55f4ed0a2095",
-      "titulo": "Remote Junior React Developer",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/6004423959?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-14T22:28:29Z",
-      "descricao": "Remote Junior React Developer - Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives. Join us in shaping the future of work. Overview of the role:We are looking for Junior React Developers to join our Development team to design and implement user interface components for web and mobile applications using the React open-source library ecosystem. Key responsibilities:- Design practical solutions to solve problems. - Partic…",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-19",
-      "expirada": false
-    },
-    {
-      "id": "2599d5b6b682289b868a8c5ff43fbc01987e04e0",
-      "titulo": "Desenvolvedor.Net",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/6004423319?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-14T22:28:24Z",
-      "descricao": "Desenvolvedor.Net - NET | React | AWS?? Atuação 100% remota?? Modelo de contratação: CLT Benefícios Estamos em busca de um(a) Desenvolvedor(a) Full Stack para fazer parte de um time de alta performance no desenvolvimento de produtos inovadores para o setor bancário. Atividades a serem executadas:Desenvolver e manter aplicações web utilizando React, C# e . NETProjetar e implementar integrações com bancos de dados PostgreSQLConstruir e manter serviços em ambientes cloud (preferencialmente AWS), …",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-19",
       "expirada": false
     },
     {
@@ -8195,26 +8239,6 @@
       "expirada": true
     },
     {
-      "id": "07e42b1305c7e955f89a1092a6e6f29ce790d882",
-      "titulo": "React Developer Remote",
-      "empresa": "Outlier Ai",
-      "url": "https://www.adzuna.com.br/details/5974532165?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Belo Horizonte, Minas Gerais",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-21T22:11:17Z",
-      "descricao": "Overview Outlier is committed to improving the intelligence & safety of AI models. Owned and operated by Scale AI, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs …",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T01:01:01Z",
-      "ultima_vista": "2026-11-25",
-      "expirada": true
-    },
-    {
       "id": "670741cb5a16e83edde7540a39341ac30c1841cf",
       "titulo": "Engenheiro de Software",
       "empresa": "Paketa Servicos Financeiros Sa",
@@ -8681,6 +8705,28 @@
       "expirada": true
     },
     {
+      "id": "3c953c11a872ff5be522adbbf33ea5216dcca6f2",
+      "titulo": "Desenvolvedor(a) Fullstack - Remoto",
+      "empresa": "Gateware",
+      "url": "https://www.adzuna.com.br/details/6011755321?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Curitiba, Paraná",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-19T22:20:09Z",
+      "descricao": "Revisar e refatorar os códigos existentes em códigos de alta qualidade. - Projetar e desenhar códigos que sejam confiáveis e reutilizáveis. - Garantir a melhor performance e usabilidade das aplicações. - Saber identificar e corrigir gargalos, realizar debugs e fixes. - Junto com o restante da equipe, ajudar a manter a qualidade, organização e automação de toda a aplicação. Experiências e qualificações: - PHP7 - MySQL - Laravel - Experiência em projetos Web (Hotsites, Intranets, E-Commerce e Int…",
+      "score": 35,
+      "skills_match": [
+        "MySQL"
+      ],
+      "lacunas": [
+        "Laravel"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T01:00:42Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
       "id": "2ce15735b60e19dbb1a27331621fb760176e06d4",
       "titulo": "Operador de dobradeira",
       "empresa": "Premium talents",
@@ -8810,28 +8856,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-05T07:01:15Z",
       "ultima_vista": "2026-12-01",
-      "expirada": true
-    },
-    {
-      "id": "3c953c11a872ff5be522adbbf33ea5216dcca6f2",
-      "titulo": "Desenvolvedor(a) Fullstack - Remoto",
-      "empresa": "Gateware",
-      "url": "https://www.adzuna.com.br/details/5974539727?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Curitiba, Paraná",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-21T22:12:04Z",
-      "descricao": "Revisar e refatorar os códigos existentes em códigos de alta qualidade. - Projetar e desenhar códigos que sejam confiáveis e reutilizáveis. - Garantir a melhor performance e usabilidade das aplicações. - Saber identificar e corrigir gargalos, realizar debugs e fixes. - Junto com o restante da equipe, ajudar a manter a qualidade, organização e automação de toda a aplicação. Experiências e qualificações: - PHP7 - MySQL - Laravel - Experiência em projetos Web (Hotsites, Intranets, E-Commerce e Int…",
-      "score": 35,
-      "skills_match": [
-        "MySQL"
-      ],
-      "lacunas": [
-        "Laravel"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T01:00:42Z",
-      "ultima_vista": "2026-11-25",
       "expirada": true
     },
     {
