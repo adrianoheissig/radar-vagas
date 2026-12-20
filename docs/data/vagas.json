@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-20T13:02:53Z",
-  "total": 469,
+  "atualizado_em": "2026-12-20T19:02:50Z",
+  "total": 470,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -4863,6 +4863,26 @@
       "data_coleta": "2026-09-14T20:32:40Z",
       "ultima_vista": "2026-12-04",
       "expirada": true
+    },
+    {
+      "id": "108d08a87fb7c70c9ccf2cd5cfa597ceb0806737",
+      "titulo": "Dev Front End",
+      "empresa": "Domvs IT",
+      "url": "https://www.adzuna.com.br/details/6012619962?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-20T13:58:06Z",
+      "descricao": "Descrição Prazer, somos a DOMVS iT! Na DOMVS iT, nossos colaboradores são protagonistas de suas carreiras, e oferecemos todo o suporte necessário para que alcancem o sucesso profissional. E adivinha? Estamos com uma oportunidade incrível para você se juntar ao nosso time! ✨ O que buscamos? Estamos em busca de um(a) Desenvolvedor(a) Front-End Angular Sênior para atuar em projetos estratégicos no segmento financeiro, desenvolvendo soluções modernas, escaláveis e de alta performance. Você fará pa…",
+      "score": 45,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-20T19:01:11Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
     },
     {
       "id": "1e9f335680a926b6ea42465eb7359af88d2d0704",
