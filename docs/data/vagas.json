@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-20T05:02:46Z",
-  "total": 468,
+  "atualizado_em": "2026-12-20T07:02:59Z",
+  "total": 469,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -1212,6 +1212,27 @@
       "expirada": true
     },
     {
+      "id": "e90e083b6655c437b4cbec4516b8400511841143",
+      "titulo": "Desenvolvedor Java Jr",
+      "empresa": "Capgemini",
+      "url": "https://www.adzuna.com.br/details/6011754935?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-19T22:20:05Z",
+      "descricao": "Que tal desenvolver a sua carreira em uma das maiores consultorias de TI do mundo? A Capgemini é uma empresa internacionalmente premiada e reconhecida pela condução da transformação digital. Somos guiados por sete valores principais: honestidade, audácia, confiança, liberdade, espírito de equipe, modéstia e _fun_. Se você compartilha dos mesmos valores, aqui é o seu lugar. O que esperamos de você: Desenvolvedor Java com Angular Junior/Pleno Ensino superior completo ou cursando em TI; - Atuação …",
+      "score": 60,
+      "skills_match": [
+        "Angular",
+        "Java"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T09:01:07Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
       "id": "a25677434a3837a18909e280a1465bc96cfb3d62",
       "titulo": "Desenvolvedor Full Stack",
       "empresa": "Decision group",
@@ -1843,27 +1864,6 @@
       "expirada": false
     },
     {
-      "id": "e90e083b6655c437b4cbec4516b8400511841143",
-      "titulo": "Desenvolvedor Java Jr",
-      "empresa": "Capgemini",
-      "url": "https://www.adzuna.com.br/details/5974539386?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-21T22:12:02Z",
-      "descricao": "Que tal desenvolver a sua carreira em uma das maiores consultorias de TI do mundo? A Capgemini é uma empresa internacionalmente premiada e reconhecida pela condução da transformação digital. Somos guiados por sete valores principais: honestidade, audácia, confiança, liberdade, espírito de equipe, modéstia e _fun_. Se você compartilha dos mesmos valores, aqui é o seu lugar. O que esperamos de você: Desenvolvedor Java com Angular Junior/Pleno Ensino superior completo ou cursando em TI; - Atuação …",
-      "score": 60,
-      "skills_match": [
-        "Angular",
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T09:01:07Z",
-      "ultima_vista": "2026-11-25",
-      "expirada": true
-    },
-    {
       "id": "e361f9397200763ae29f9facfa9dc43ee7e50cb5",
       "titulo": "Assistente de Desenvolvimento de Sistemas",
       "empresa": "Empresa com nome confidencial",
@@ -2319,6 +2319,54 @@
       "expirada": true
     },
     {
+      "id": "085fc3e2826c77e6df8cf1ec499722d889d28bdd",
+      "titulo": "Desenvolvedor Front End Jr",
+      "empresa": "Stefanini",
+      "url": "https://www.adzuna.com.br/details/6011754731?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-19T22:20:03Z",
+      "descricao": "Desenvolvedor Front End JR Somos a maior multinacional brasileira e estamos entre as 100 maiores empresas de TI do mundo. Estamos presentes em 41 países com 30k colaboradores. A Stefanini tem como principal objetivo auxiliar os clientes a encontrar, por meio de soluções personalizadas, a maneira ideal para alcançar seus desafios, impulsionando a inovação digital. E queremos mais! (Modelo remoto) (P4844343) Essencial: - Dev Front: TypeScript - JavaScript - Angular CLI - RXJS - Roteamento - Servi…",
+      "score": 55,
+      "skills_match": [
+        "Angular",
+        "TypeScript",
+        "JavaScript"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T01:01:07Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
+      "id": "b738531653ed166363c43e33a2d912c824f10a1c",
+      "titulo": "Analista de Sistemas",
+      "empresa": "BuscarVagas - Empregos e Consultoria Brasil",
+      "url": "https://www.adzuna.com.br/details/6011753668?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-19T22:19:54Z",
+      "descricao": "Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS Salário a Combinar Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS Carga Horária: Segunda a Sexta ás 9:00 a 18:00 Sem informação Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS",
+      "score": 55,
+      "skills_match": [
+        "TypeScript",
+        "Node.js",
+        "Java"
+      ],
+      "lacunas": [
+        "NestJS",
+        "Spring",
+        "AWS"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T09:01:17Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
       "id": "257de9e587208bb9f3914b480f993a11ac61b349",
       "titulo": "React Native Developer (Latin America, Remote Position)",
       "empresa": "Bluelight Consulting",
@@ -2343,6 +2391,32 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-27T01:01:01Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
+      "id": "0d31faab148f399ae8a2dbe17dc8bcf15ba2c3f9",
+      "titulo": "Desenvolvedor Fullstack Pleno",
+      "empresa": "INEX",
+      "url": "https://www.adzuna.com.br/details/6011745776?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-19T22:18:43Z",
+      "descricao": "Desenvolver e manter serviços backend em Golang e NestJS Atuar em integrações entre sistemas Trabalhar com mensageria e processamento assíncrono (Amazon SQS) Modelar e consultar dados em PostgreSQL Participar de melhorias técnicas e manutenção da arquitetura Desenvolver e manter aplicações front-end de alta performance utilizando React (hooks, state management moderno e foco em UX) Requisitos: Experiência com desenvolvimento backend (Golang e Node.js) Experiência na construção de APIs REST Conh…",
+      "score": 55,
+      "skills_match": [
+        "React",
+        "Node.js",
+        "APIs REST"
+      ],
+      "lacunas": [
+        "NestJS",
+        "Go",
+        "PostgreSQL"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T01:00:38Z",
       "ultima_vista": "2026-12-20",
       "expirada": false
     },
@@ -3624,80 +3698,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-25T13:01:38Z",
       "ultima_vista": "2026-12-02",
-      "expirada": true
-    },
-    {
-      "id": "085fc3e2826c77e6df8cf1ec499722d889d28bdd",
-      "titulo": "Desenvolvedor Front End Jr",
-      "empresa": "Stefanini",
-      "url": "https://www.adzuna.com.br/details/5974539126?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-21T22:11:59Z",
-      "descricao": "Desenvolvedor Front End JR Somos a maior multinacional brasileira e estamos entre as 100 maiores empresas de TI do mundo. Estamos presentes em 41 países com 30k colaboradores. A Stefanini tem como principal objetivo auxiliar os clientes a encontrar, por meio de soluções personalizadas, a maneira ideal para alcançar seus desafios, impulsionando a inovação digital. E queremos mais! (Modelo remoto) (P4844343) Essencial: - Dev Front: TypeScript - JavaScript - Angular CLI - RXJS - Roteamento - Servi…",
-      "score": 55,
-      "skills_match": [
-        "Angular",
-        "TypeScript",
-        "JavaScript"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T01:01:07Z",
-      "ultima_vista": "2026-11-25",
-      "expirada": true
-    },
-    {
-      "id": "b738531653ed166363c43e33a2d912c824f10a1c",
-      "titulo": "Analista de Sistemas",
-      "empresa": "BuscarVagas - Empregos e Consultoria Brasil",
-      "url": "https://www.adzuna.com.br/details/5974538097?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-21T22:11:53Z",
-      "descricao": "Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS Salário a Combinar Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS Carga Horária: Segunda a Sexta ás 9:00 a 18:00 Sem informação Perfil Técnico - Java Web, Framework Spring; - NodeJs (Framework NestJs), framework typescript - Conhecimento DB - AWS",
-      "score": 55,
-      "skills_match": [
-        "TypeScript",
-        "Node.js",
-        "Java"
-      ],
-      "lacunas": [
-        "NestJS",
-        "Spring",
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T09:01:17Z",
-      "ultima_vista": "2026-11-25",
-      "expirada": true
-    },
-    {
-      "id": "0d31faab148f399ae8a2dbe17dc8bcf15ba2c3f9",
-      "titulo": "Desenvolvedor Fullstack Pleno",
-      "empresa": "INEX",
-      "url": "https://www.adzuna.com.br/details/5974530630?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-21T22:11:08Z",
-      "descricao": "Desenvolver e manter serviços backend em Golang e NestJS Atuar em integrações entre sistemas Trabalhar com mensageria e processamento assíncrono (Amazon SQS) Modelar e consultar dados em PostgreSQL Participar de melhorias técnicas e manutenção da arquitetura Desenvolver e manter aplicações front-end de alta performance utilizando React (hooks, state management moderno e foco em UX) Requisitos: Experiência com desenvolvimento backend (Golang e Node.js) Experiência na construção de APIs REST Conh…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "Node.js",
-        "APIs REST"
-      ],
-      "lacunas": [
-        "NestJS",
-        "Go",
-        "PostgreSQL"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T01:00:38Z",
-      "ultima_vista": "2026-11-25",
       "expirada": true
     },
     {
@@ -6530,6 +6530,27 @@
       "expirada": false
     },
     {
+      "id": "097d6c9613db76ff364c84f4161bd3c898d61730",
+      "titulo": "Desenvolvedor Fullstack React Node JS Pleno (4859)",
+      "empresa": "Keep Simple",
+      "url": "https://www.adzuna.com.br/details/6011459354?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-19T14:39:04Z",
+      "descricao": "Description Venha fazer parte do time de tecnologia da Compass Avaliações . Criamos uma plataforma que conecta toda a operação de avaliações imobiliárias, do agendamento da vistoria à entrega do laudo. Buscamos uma pessoa desenvolvedora full stack pleno para evoluir nossas aplicações web e mobile, integrar sistemas e desenvolver automações, skills e agentes de IA que resolvam problemas da operação. Você vai trabalhar perto das equipes que usam nossas aplicações e conduzir entregas de ponta a po…",
+      "score": 40,
+      "skills_match": [
+        "React",
+        "Node.js"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-20T07:00:56Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
       "id": "c6c294c18fc29d86b708f324b13199bf496683b2",
       "titulo": "Desenvolvedor(a) Fullstack React/Python (Pleno) - Remoto",
       "empresa": "Mesha",
@@ -6639,6 +6660,34 @@
       "expirada": false
     },
     {
+      "id": "990f84524f9b1888c2f051d7227c8d8b943e29c2",
+      "titulo": "Desenvolvedores .Net/React",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6010440079?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-18T22:32:23Z",
+      "descricao": "Desenvolvedores .Net/React - Net/React - Nível Pleno Belo Horizonte Sólida experiência em desenvolvimento utilizando C# e React; Conhecimento com bancos de dados relacionais e SQL; Experiência com ferramentas de versionamento de código como Git (Azure); Habilidades em design e implementação de APIs (Rest e Soap); Desejável vivênciacom Python; Disponibilidade para atuação híbrida em Belo Horizonte/MG. Certificação Conhecimento Desenvolvedores . Net/React - Nível Pleno Belo Horizonte Sólida exper…",
+      "score": 40,
+      "skills_match": [
+        "React",
+        "APIs REST",
+        "SQL",
+        "Git"
+      ],
+      "lacunas": [
+        "Python",
+        "C#",
+        ".NET",
+        "Azure"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:25Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
       "id": "6c67d2381988f5ea6bc17e46b20d4abd8d6088ff",
       "titulo": "Remote Typescript Developer",
       "empresa": "",
@@ -6679,6 +6728,34 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
+      "id": "55da4689502354e5c400e69f236b36feb29040b9",
+      "titulo": "Desenvolvedor Backend Pleno (Full Stack)",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6010435762?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-18T22:31:43Z",
+      "descricao": "Desenvolvedor Backend Pleno (Full Stack) - Conteinerização e Orquestração: Implementar e gerenciar containers com Docker e Kubernetes (administração, criação de pods, serviços, ingress, etc. ). Integrações de Sistemas: Desenvolver integrações entre o assistente virtual e os sistemas dos clientes utilizando APIs REST e JSON, além de OpenAPI/Swagger. Desenvolvimento Backend: Trabalhar principalmente com JavaScript, Node. Js, Promises, HTML5, CSS e TypeScript para criar funcionalidades robustas e …",
+      "score": 40,
+      "skills_match": [
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Node.js",
+        "APIs REST"
+      ],
+      "lacunas": [
+        "Docker",
+        "Kubernetes"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:36Z",
       "ultima_vista": "2026-12-20",
       "expirada": false
     },
@@ -6988,62 +7065,6 @@
       "experiencia_exigida": 5,
       "data_coleta": "2026-12-15T15:01:45Z",
       "ultima_vista": "2026-12-20",
-      "expirada": false
-    },
-    {
-      "id": "990f84524f9b1888c2f051d7227c8d8b943e29c2",
-      "titulo": "Desenvolvedores .Net/React",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/6004424334?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-12-14T22:28:32Z",
-      "descricao": "Desenvolvedores .Net/React - Net/React - Nível Pleno Belo Horizonte Sólida experiência em desenvolvimento utilizando C# e React; Conhecimento com bancos de dados relacionais e SQL; Experiência com ferramentas de versionamento de código como Git (Azure); Habilidades em design e implementação de APIs (Rest e Soap); Desejável vivênciacom Python; Disponibilidade para atuação híbrida em Belo Horizonte/MG. Certificação Conhecimento Desenvolvedores . Net/React - Nível Pleno Belo Horizonte Sólida exper…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "APIs REST",
-        "SQL",
-        "Git"
-      ],
-      "lacunas": [
-        "Python",
-        "C#",
-        ".NET",
-        "Azure"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-18",
-      "expirada": false
-    },
-    {
-      "id": "55da4689502354e5c400e69f236b36feb29040b9",
-      "titulo": "Desenvolvedor Backend Pleno (Full Stack)",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/6004422608?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-14T22:28:18Z",
-      "descricao": "Desenvolvedor Backend Pleno (Full Stack) - Conteinerização e Orquestração: Implementar e gerenciar containers com Docker e Kubernetes (administração, criação de pods, serviços, ingress, etc. ). Integrações de Sistemas: Desenvolver integrações entre o assistente virtual e os sistemas dos clientes utilizando APIs REST e JSON, além de OpenAPI/Swagger. Desenvolvimento Backend: Trabalhar principalmente com JavaScript, Node. Js, Promises, HTML5, CSS e TypeScript para criar funcionalidades robustas e …",
-      "score": 40,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Node.js",
-        "APIs REST"
-      ],
-      "lacunas": [
-        "Docker",
-        "Kubernetes"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-18",
       "expirada": false
     },
     {
@@ -8913,6 +8934,30 @@
       "expirada": true
     },
     {
+      "id": "8adb61f414e29518dc2a44f84724180868e448c0",
+      "titulo": "Desenvolvedor Junior Pl/SQL com (Asp Clássico E/ou",
+      "empresa": "Softtek",
+      "url": "https://www.adzuna.com.br/details/6011754685?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-19T22:20:03Z",
+      "descricao": "Junte-se a Softtek Brasil! Se procuras oportunidades como Desenvolvedor Junior PL/SQL com (Asp clássico e/ou.NET e/ou Java), na Softtek te damos essa oportunidade! Queremos contar com o seu talento, apoiá-lo no seu desenvolvimento profissional e que você faça parte da SofttekLife. O que precisamos? Atribuições Entender as necessidades do negócio, acompanhando as mesmas com os PO’s das áreas; Desenhar soluções de tecnologia para atender às necessidades levantadas; Alinhar as soluções e acompanha…",
+      "score": 30,
+      "skills_match": [
+        "Java",
+        "SQL"
+      ],
+      "lacunas": [
+        ".NET",
+        "Oracle"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T01:00:55Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
       "id": "f2aba0a09712e99abe3f331fd199582af48bebc2",
       "titulo": "Desenvolvedor Front-End",
       "empresa": "Innolevels",
@@ -8974,6 +9019,93 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-11T13:01:21Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
+      "id": "92419a31dcf096c2e013b49c84dc3e27a10aa1d5",
+      "titulo": "Data Scientist",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6010441402?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-18T22:32:31Z",
+      "descricao": "Data Scientist - If you have solid experience in Machine Learning, hold certifications in AWS and GCP, and are comfortable working with Python and TypeScript, this might be the perfect opportunity for you. We’re especially interested in professionals with an academic background in Physics or Mathematics, who know how to navigate ambiguity with analytical rigor and a builder’s mindset. Join a fast-growing company where data is at the core of every decision — and where your impact will go far bey…",
+      "score": 30,
+      "skills_match": [
+        "TypeScript",
+        "Clean Code"
+      ],
+      "lacunas": [
+        "Python",
+        "AWS",
+        "Google Cloud"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:36Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
+      "id": "e7b91c9ce435fc171d9ae0c2f01721a1bd5578a6",
+      "titulo": "Frontend Developer",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6010441197?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-18T22:32:30Z",
+      "descricao": "Frontend Developer - You do not have to relocate to join us. Responsibilities:Develop and deliver high-quality, user-facing features. Translate UI/UX designs into functional, responsive web interfaces. Write clean, efficient, and maintainable code. Implement automated tests. Participate in code reviews, offering constructive feedback to peers. Collaborate with the team to enhance development processes. Requirements:4 years working as a Frontend Engineer. Proficient in JavaScript and TypeScript.…",
+      "score": 30,
+      "skills_match": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:36Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
+      "id": "9de948a7663ce91a3ee0eb1d59d3e7c17b7896aa",
+      "titulo": "Desenvolvedor(A) React Jr",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6010439949?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-18T22:32:22Z",
+      "descricao": "Desenvolvedor(A) React Jr - Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global. Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma …",
+      "score": 30,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:25Z",
+      "ultima_vista": "2026-12-20",
+      "expirada": false
+    },
+    {
+      "id": "f9789c45064346e0ad075e4a1ae5cdfc4713691e",
+      "titulo": "Vaga: Desenvolvedor(A) Backend",
+      "empresa": "",
+      "url": "https://www.adzuna.com.br/details/6010439826?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-18T22:32:20Z",
+      "descricao": "Vaga: Desenvolvedor(A) Backend - Aqui, você vai encontrar um ambiente colaborativo, com liberdade para inovar e oportunidades reais de crescimento técnico e pessoal. Estamos procurando um(a) Desenvolvedor(a) Backend com foco em JavaScript e conhecimento em Java, que também tenha familiaridade com práticas DevOps e queira crescer junto com um time que valoriza boas práticas, autonomia e resultados. ??? O que você vai fazer por aqui:Desenvolver e manter APIs robustas, seguras e escaláveis com JS …",
+      "score": 30,
+      "skills_match": [
+        "JavaScript",
+        "Java"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T11:22:36Z",
       "ultima_vista": "2026-12-20",
       "expirada": false
     },
@@ -9180,73 +9312,6 @@
       "expirada": false
     },
     {
-      "id": "92419a31dcf096c2e013b49c84dc3e27a10aa1d5",
-      "titulo": "Data Scientist",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/6004424672?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-14T22:28:34Z",
-      "descricao": "Data Scientist - If you have solid experience in Machine Learning, hold certifications in AWS and GCP, and are comfortable working with Python and TypeScript, this might be the perfect opportunity for you. We’re especially interested in professionals with an academic background in Physics or Mathematics, who know how to navigate ambiguity with analytical rigor and a builder’s mindset. Join a fast-growing company where data is at the core of every decision — and where your impact will go far bey…",
-      "score": 30,
-      "skills_match": [
-        "TypeScript",
-        "Clean Code"
-      ],
-      "lacunas": [
-        "Python",
-        "AWS",
-        "Google Cloud"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-19",
-      "expirada": false
-    },
-    {
-      "id": "e7b91c9ce435fc171d9ae0c2f01721a1bd5578a6",
-      "titulo": "Frontend Developer",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/6004424522?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-14T22:28:33Z",
-      "descricao": "Frontend Developer - You do not have to relocate to join us. Responsibilities:Develop and deliver high-quality, user-facing features. Translate UI/UX designs into functional, responsive web interfaces. Write clean, efficient, and maintainable code. Implement automated tests. Participate in code reviews, offering constructive feedback to peers. Collaborate with the team to enhance development processes. Requirements:4 years working as a Frontend Engineer. Proficient in JavaScript and TypeScript.…",
-      "score": 30,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-19",
-      "expirada": false
-    },
-    {
-      "id": "f9789c45064346e0ad075e4a1ae5cdfc4713691e",
-      "titulo": "Vaga: Desenvolvedor(A) Backend",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/6004424326?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-14T22:28:32Z",
-      "descricao": "Vaga: Desenvolvedor(A) Backend - Aqui, você vai encontrar um ambiente colaborativo, com liberdade para inovar e oportunidades reais de crescimento técnico e pessoal. Estamos procurando um(a) Desenvolvedor(a) Backend com foco em JavaScript e conhecimento em Java, que também tenha familiaridade com práticas DevOps e queira crescer junto com um time que valoriza boas práticas, autonomia e resultados. ??? O que você vai fazer por aqui:Desenvolver e manter APIs robustas, seguras e escaláveis com JS …",
-      "score": 30,
-      "skills_match": [
-        "JavaScript",
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-19",
-      "expirada": false
-    },
-    {
       "id": "f213acb9f813b675dd90ced61f85e2a4728f6fa6",
       "titulo": "Desenvolvedor Fullstack .Net/React",
       "empresa": "",
@@ -9266,26 +9331,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:23Z",
       "ultima_vista": "2026-12-19",
-      "expirada": false
-    },
-    {
-      "id": "9de948a7663ce91a3ee0eb1d59d3e7c17b7896aa",
-      "titulo": "Desenvolvedor(A) React Jr",
-      "empresa": "",
-      "url": "https://www.adzuna.com.br/details/6004422413?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-14T22:28:17Z",
-      "descricao": "Desenvolvedor(A) React Jr - Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global. Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma …",
-      "score": 30,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-16",
       "expirada": false
     },
     {
@@ -10412,30 +10457,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-22T17:43:57Z",
       "ultima_vista": "2026-11-30",
-      "expirada": true
-    },
-    {
-      "id": "8adb61f414e29518dc2a44f84724180868e448c0",
-      "titulo": "Desenvolvedor Junior Pl/SQL com (Asp Clássico E/ou",
-      "empresa": "Softtek",
-      "url": "https://www.adzuna.com.br/details/5974539113?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-21T22:11:59Z",
-      "descricao": "Junte-se a Softtek Brasil! Se procuras oportunidades como Desenvolvedor Junior PL/SQL com (Asp clássico e/ou.NET e/ou Java), na Softtek te damos essa oportunidade! Queremos contar com o seu talento, apoiá-lo no seu desenvolvimento profissional e que você faça parte da SofttekLife. O que precisamos? Atribuições Entender as necessidades do negócio, acompanhando as mesmas com os PO’s das áreas; Desenhar soluções de tecnologia para atender às necessidades levantadas; Alinhar as soluções e acompanha…",
-      "score": 30,
-      "skills_match": [
-        "Java",
-        "SQL"
-      ],
-      "lacunas": [
-        ".NET",
-        "Oracle"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T01:00:55Z",
-      "ultima_vista": "2026-11-25",
       "expirada": true
     },
     {
