@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T03:02:47Z",
+  "atualizado_em": "2026-12-21T05:02:53Z",
   "total": 466,
   "vagas": [
     {
@@ -1210,6 +1210,27 @@
       "data_coleta": "2026-09-27T09:00:36Z",
       "ultima_vista": "2026-10-26",
       "expirada": true
+    },
+    {
+      "id": "9b7b7dc68ab59da38306d37155b5cd2a08747dfa",
+      "titulo": "Desenvolvedor Full Stack",
+      "empresa": "Curriculum.com.br",
+      "url": "https://www.adzuna.com.br/details/6014407242?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-20T22:19:32Z",
+      "descricao": "Pessoa Desenvolvedora Fullstack (Java/Angular) - Pleno/Sênior: Atuar no desenvolvimento de uma plataforma de automação de performance e inteligência artificial para o marketing digital; Implementar novas demandas e funcionalidades; Aprimorar a experiência do usuário; Sugerir e implementar melhorias funcionais e de arquitetura; Sugerir e implementar melhorias de segurança de acesso e dados. O que você precisa ter: Obrigatório experiência em desenvolvimento Java (versão 8); Obrigatório experiênci…",
+      "score": 60,
+      "skills_match": [
+        "Angular",
+        "Java"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T23:44:29Z",
+      "ultima_vista": "2026-12-21",
+      "expirada": false
     },
     {
       "id": "e90e083b6655c437b4cbec4516b8400511841143",
@@ -4612,31 +4633,6 @@
       "expirada": true
     },
     {
-      "id": "9b7b7dc68ab59da38306d37155b5cd2a08747dfa",
-      "titulo": "Desenvolvedor Full Stack",
-      "empresa": "Curriculum.com.br",
-      "url": "https://www.adzuna.com.br/details/5987003706?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-02T22:16:21Z",
-      "descricao": "Experiência em JavaScript; - Experiência em NodeJs; - Experiência em React js; - Conhecimento em AWS; - Conhecimento em AuroraDB. Desejáveis: - WCF; - C#. Local: Home Office Graduação Completa em TI; Experiência como ABAP em sustentação (AMS) e projetos de melhorias; Desejável Criação e manutenção de WorkFlow; PI/PO: conhecimento de criação/manutenção/monitoramento de interfaces PI/PO; Conhecimento em Interface Thomson Reuters com Mastersaf DW / Onesource / DFE Conhecimento Solução Fiscal Guepa…",
-      "score": 50,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "Node.js"
-      ],
-      "lacunas": [
-        "C#",
-        "AWS"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T23:44:29Z",
-      "ultima_vista": "2026-12-04",
-      "expirada": true
-    },
-    {
       "id": "7e8d2103db4ddb354486d608ed5fb46a74bd8242",
       "titulo": "Desenvolvedores Mobile - 100% Remoto",
       "empresa": "HrSoul -",
@@ -4828,6 +4824,32 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-27T23:44:45Z",
+      "ultima_vista": "2026-12-21",
+      "expirada": false
+    },
+    {
+      "id": "b234fa8bc068f94c74f16978cacb6afc8212752f",
+      "titulo": "Desenvolvedor Fullstack",
+      "empresa": "Inovation IT",
+      "url": "https://www.adzuna.com.br/details/6014409163?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-20T22:19:41Z",
+      "descricao": "Responsabilidades e atribuições: - Desenvolvimento full-stack de sistemas: Java 8, Javascript, React (jsx), React Hooks, HTML, CSS/SASS, ES6; - Apoiar na análise de demandas de negócio, especificação de soluções técnicas e implementação backend; - Suporte na implementação do frontend; - Analisar técnicamente a performance, qualidade de codificação, cobertura de testes, preparação para deploy e outros aspectos técnicos; - Elaborar, especificar, desenvolver e validar modelos de dados; - Desenvolv…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Java"
+      ],
+      "lacunas": [
+        "Sass"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T23:44:29Z",
       "ultima_vista": "2026-12-21",
       "expirada": false
     },
@@ -6306,32 +6328,6 @@
       "expirada": true
     },
     {
-      "id": "b234fa8bc068f94c74f16978cacb6afc8212752f",
-      "titulo": "Desenvolvedor Fullstack",
-      "empresa": "Inovation IT",
-      "url": "https://www.adzuna.com.br/details/5941799382?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-10-25T22:01:57Z",
-      "descricao": "Responsabilidades e atribuições: - Desenvolvimento full-stack de sistemas: Java 8, Javascript, React (jsx), React Hooks, HTML, CSS/SASS, ES6; - Apoiar na análise de demandas de negócio, especificação de soluções técnicas e implementação backend; - Suporte na implementação do frontend; - Analisar técnicamente a performance, qualidade de codificação, cobertura de testes, preparação para deploy e outros aspectos técnicos; - Elaborar, especificar, desenvolver e validar modelos de dados; - Desenvolv…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Java"
-      ],
-      "lacunas": [
-        "Sass"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T23:44:29Z",
-      "ultima_vista": "2026-10-27",
-      "expirada": true
-    },
-    {
       "id": "08e3f7d70ff3f061e6ea8f6dcd9187d999356468",
       "titulo": "Desenvolvedor(a) Full Stack",
       "empresa": "Avanade Inc.",
@@ -6473,6 +6469,29 @@
       "data_coleta": "2026-09-15T11:11:43Z",
       "ultima_vista": "2026-10-25",
       "expirada": true
+    },
+    {
+      "id": "0475717d3c23130c59b941889b6f589fe4434c6a",
+      "titulo": "Desenvolvedor(a) React/node",
+      "empresa": "CodegTech",
+      "url": "https://www.adzuna.com.br/details/6014407233?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-20T22:19:32Z",
+      "descricao": "Você gosta de tecnologia com Inteligência Artificial? Junte-se a uma startup inovadora e mergulhe no mundo da tecnologia, obtendo conhecimento e experiência valiosos no mercado! Estamos em busca de um estagiário apaixonado por IA para trabalhar com as seguintes tecnologias: - React: - Node.js: - Python O que você vai fazer: - Contribuir para o desenvolvimento de soluções baseadas em IA. - Participar de projetos desafiadores, colaborando com uma equipe experiente. - Aprender na prática, aplicand…",
+      "score": 40,
+      "skills_match": [
+        "React",
+        "Node.js"
+      ],
+      "lacunas": [
+        "Python"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T23:44:39Z",
+      "ultima_vista": "2026-12-21",
+      "expirada": false
     },
     {
       "id": "07e42b1305c7e955f89a1092a6e6f29ce790d882",
@@ -8444,29 +8463,6 @@
       "expirada": false
     },
     {
-      "id": "0475717d3c23130c59b941889b6f589fe4434c6a",
-      "titulo": "Desenvolvedor(a) React/node",
-      "empresa": "CodegTech",
-      "url": "https://www.adzuna.com.br/details/5941798302?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-10-25T22:01:51Z",
-      "descricao": "Você gosta de tecnologia com Inteligência Artificial? Junte-se a uma startup inovadora e mergulhe no mundo da tecnologia, obtendo conhecimento e experiência valiosos no mercado! Estamos em busca de um estagiário apaixonado por IA para trabalhar com as seguintes tecnologias: - React: - Node.js: - Python O que você vai fazer: - Contribuir para o desenvolvimento de soluções baseadas em IA. - Participar de projetos desafiadores, colaborando com uma equipe experiente. - Aprender na prática, aplicand…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "Node.js"
-      ],
-      "lacunas": [
-        "Python"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T23:44:39Z",
-      "ultima_vista": "2026-10-26",
-      "expirada": true
-    },
-    {
       "id": "05102becf623782813c84b64f1caae004284b1d8",
       "titulo": "Remote Full-time Contractor - Full Stack TypeScript Software Developer - Brazil",
       "empresa": "Stack Builders",
@@ -8873,6 +8869,26 @@
       "data_coleta": "2026-10-06T21:01:39Z",
       "ultima_vista": "2026-10-27",
       "expirada": true
+    },
+    {
+      "id": "59c196e05446061e07800a3e9b0aaab3135cc581",
+      "titulo": "Desenvolvedor Front-end React",
+      "empresa": "Leal Experts",
+      "url": "https://www.adzuna.com.br/details/6014408168?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-20T22:19:36Z",
+      "descricao": "Se você busca fazer parte de uma empresa de tecnologia inovadora, focada em criar novos produtos para o mercado digital, esta é a sua oportunidade! Estamos em busca de um Desenvolvedor Front-end React para integrar nossa equipe apaixonada por tecnologia e inovação. Sobre Nós: Somos uma empresa dedicada ao desenvolvimento de soluções digitais que impactam positivamente diversos setores. Nosso time é altamente comprometido em criar produtos de ponta e proporcionar experiências incríveis aos nosso…",
+      "score": 30,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-27T23:44:39Z",
+      "ultima_vista": "2026-12-21",
+      "expirada": false
     },
     {
       "id": "8adb61f414e29518dc2a44f84724180868e448c0",
@@ -10781,26 +10797,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-15T11:11:04Z",
       "ultima_vista": "2026-10-28",
-      "expirada": true
-    },
-    {
-      "id": "59c196e05446061e07800a3e9b0aaab3135cc581",
-      "titulo": "Desenvolvedor Front-end React",
-      "empresa": "Leal Experts",
-      "url": "https://www.adzuna.com.br/details/5941798958?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-10-25T22:01:54Z",
-      "descricao": "Se você busca fazer parte de uma empresa de tecnologia inovadora, focada em criar novos produtos para o mercado digital, esta é a sua oportunidade! Estamos em busca de um Desenvolvedor Front-end React para integrar nossa equipe apaixonada por tecnologia e inovação. Sobre Nós: Somos uma empresa dedicada ao desenvolvimento de soluções digitais que impactam positivamente diversos setores. Nosso time é altamente comprometido em criar produtos de ponta e proporcionar experiências incríveis aos nosso…",
-      "score": 30,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-27T23:44:39Z",
-      "ultima_vista": "2026-10-26",
       "expirada": true
     },
     {
