@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-22T07:02:56Z",
-  "total": 462,
+  "atualizado_em": "2026-12-22T09:02:55Z",
+  "total": 463,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -6403,6 +6403,27 @@
       "data_coleta": "2026-09-15T11:11:43Z",
       "ultima_vista": "2026-10-25",
       "expirada": true
+    },
+    {
+      "id": "d53b891ea367937b97fe51f5e3938e7ead35b700",
+      "titulo": "Desenvolvedor Fullstack React Node JS Pleno - SP",
+      "empresa": "KEEP SIMPLE",
+      "url": "https://www.adzuna.com.br/details/6016807984?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-22T04:37:50Z",
+      "descricao": "Descrição da vaga Venha fazer parte do time de tecnologia da Compass Avaliações . Criamos uma plataforma que conecta toda a operação de avaliações imobiliárias, do agendamento da vistoria à entrega do laudo. Buscamos uma pessoa desenvolvedora full stack pleno para evoluir nossas aplicações web e mobile, integrar sistemas e desenvolver automações, skills e agentes de IA que resolvam problemas da operação. Você vai trabalhar perto das equipes que usam nossas aplicações e conduzir entregas de pont…",
+      "score": 40,
+      "skills_match": [
+        "React",
+        "Node.js"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-22T09:00:53Z",
+      "ultima_vista": "2026-12-22",
+      "expirada": false
     },
     {
       "id": "0475717d3c23130c59b941889b6f589fe4434c6a",
