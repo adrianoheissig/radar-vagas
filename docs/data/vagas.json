@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-23T13:02:55Z",
-  "total": 460,
+  "atualizado_em": "2026-12-23T21:02:58Z",
+  "total": 461,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -387,6 +387,27 @@
       "data_coleta": "2026-09-16T11:23:04Z",
       "ultima_vista": "2026-10-29",
       "expirada": true
+    },
+    {
+      "id": "025301a143f795ed209ba34a952f866aa5b67163",
+      "titulo": "Pessoa Desenvolvedora Java E Angular - (Remoto)",
+      "empresa": "Pitang",
+      "url": "https://www.adzuna.com.br/details/6018653259?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Brasil",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-23T14:48:37Z",
+      "descricao": "Pitang | Tecnologia feita por pessoas Desde 2004, a Pitang desenvolve soluções inovadoras em Tecnologia da Informação para clientes públicos e privados, de médio e grande porte, com atuação nacional. Nosso propósito é criar projetos com qualidade, criatividade e foco em resultados, sempre colocando as pessoas no centro. Com sede em Recife–PE , no Porto Digital , somos mais de 350 Pessoas Pitangueiras espalhadas pelo Brasil e pelo mundo. Somos certificados pelo Great Place to Work (GPTW) desde …",
+      "score": 70,
+      "skills_match": [
+        "Angular",
+        "Java"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-23T21:01:13Z",
+      "ultima_vista": "2026-12-23",
+      "expirada": false
     },
     {
       "id": "a4ab7fa6efeffe5d5278e965cb2feacfa6222749",
