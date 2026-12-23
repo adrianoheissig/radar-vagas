@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T01:14:20Z",
+  "atualizado_em": "2026-12-23T03:03:22Z",
   "total": 459,
   "vagas": [
     {
@@ -1348,7 +1348,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-05T07:01:05Z",
-      "ultima_vista": "2026-12-22",
+      "ultima_vista": "2026-12-23",
       "expirada": false
     },
     {
@@ -1660,7 +1660,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-12T07:00:54Z",
-      "ultima_vista": "2026-12-19",
+      "ultima_vista": "2026-12-23",
       "expirada": false
     },
     {
@@ -3007,7 +3007,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-12T19:01:04Z",
-      "ultima_vista": "2026-12-19",
+      "ultima_vista": "2026-12-23",
       "expirada": false
     },
     {
@@ -4784,6 +4784,33 @@
       "expirada": true
     },
     {
+      "id": "36f295eb4595dcfde1f150e132a901ee062fd7fa",
+      "titulo": "Desenvolvedor Front End Vtex",
+      "empresa": "DNA Comunicação",
+      "url": "https://www.adzuna.com.br/details/6017669597?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-22T22:22:40Z",
+      "descricao": "Estamos buscando um(a) Desenvolvedor(a) Front-End com experiência em VTEX para freelancer de projetos de implantação, migração e evolução de e-commerces, visando sempre a otimização do código e agilidade no desenvolvimento. Requisitos - Experiência com VTEX CMS e IO; - Sólidos conhecimentos em HTML, CSS e JavaScript; - Conhecimento Ajax, JQuery, Typescript, React e JSON; - Responsabilidade com prazos e entregas. Desejável Conhecimento em Git; Conhecimento em consumo de APIs; Conhecimentos em ou…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "lacunas": [
+        "jQuery"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-30T01:00:57Z",
+      "ultima_vista": "2026-12-23",
+      "expirada": false
+    },
+    {
       "id": "349365ba14d859ed5085c5500ea19de78378b73f",
       "titulo": "Desenvolvedor Fullstack IA - SP",
       "empresa": "Innolevels",
@@ -5398,7 +5425,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-11T23:01:11Z",
-      "ultima_vista": "2026-12-19",
+      "ultima_vista": "2026-12-23",
       "expirada": false
     },
     {
@@ -5966,33 +5993,6 @@
       "expirada": true
     },
     {
-      "id": "36f295eb4595dcfde1f150e132a901ee062fd7fa",
-      "titulo": "Desenvolvedor Front End Vtex",
-      "empresa": "DNA Comunicação",
-      "url": "https://www.adzuna.com.br/details/5977676552?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-24T22:12:50Z",
-      "descricao": "Estamos buscando um(a) Desenvolvedor(a) Front-End com experiência em VTEX para freelancer de projetos de implantação, migração e evolução de e-commerces, visando sempre a otimização do código e agilidade no desenvolvimento. Requisitos - Experiência com VTEX CMS e IO; - Sólidos conhecimentos em HTML, CSS e JavaScript; - Conhecimento Ajax, JQuery, Typescript, React e JSON; - Responsabilidade com prazos e entregas. Desejável Conhecimento em Git; Conhecimento em consumo de APIs; Conhecimentos em ou…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Git"
-      ],
-      "lacunas": [
-        "jQuery"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-30T01:00:57Z",
-      "ultima_vista": "2026-11-26",
-      "expirada": true
-    },
-    {
       "id": "dfab670837b6b8f8f778b446fbeaa7139d7f2ca7",
       "titulo": "Consultor(a) FullStack",
       "empresa": "Avanade Inc.",
@@ -6385,6 +6385,93 @@
       "expirada": true
     },
     {
+      "id": "9d6431ea01758e0d6de813d85d62be681ec9c9c9",
+      "titulo": "React Developer Intern - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/6017665212?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Rio de Janeiro, Estado do Rio de Janeiro",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-22T22:21:58Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. React Developer Intern at BairesDev What you will do: - Assist with the development of simple React components. - Participate in code reviews and team meetings. - Collabor…",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-30T03:01:00Z",
+      "ultima_vista": "2026-12-23",
+      "expirada": false
+    },
+    {
+      "id": "9eba4eebfba566f2c69930e8903077bc87c6aba9",
+      "titulo": "Full Stack Laravel React Developer - Remote, Latin America",
+      "empresa": "Bluelight Consulting",
+      "url": "https://www.adzuna.com.br/details/6017655580?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Fortaleza, Ceará",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-22T22:20:54Z",
+      "descricao": "What we are looking for: - 4 years of experience with Laravel, specifically with Laravel 8 and above. - Experience with: Eloquent ORM, Laravel Authentication, Laravel Query Builder. - Experience with testing tools, such as Pest PHP, PHPUnit, Laravel Dusk, Playwright. - Experience with Inertia.js and RESTful API in Laravel. - Experience with frontend development (React, Vue.js, Laravel Livewire, etc). - Bonus points if you have experience with Tailwind CSS. - Ability to take extreme ownership ov…",
+      "score": 40,
+      "skills_match": [
+        "React",
+        "CSS",
+        "APIs REST"
+      ],
+      "lacunas": [
+        "Vue.js",
+        "Tailwind",
+        "PHP",
+        "Laravel"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-14T20:32:32Z",
+      "ultima_vista": "2026-12-23",
+      "expirada": false
+    },
+    {
+      "id": "0e6864270fc6d2e998dae980bcf93002ee7ada65",
+      "titulo": "React Native Developer - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/6017647557?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Jaboatão dos Guararapes, Pernambuco",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-22T22:20:11Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. React Native Developer at BairesDev Being a React Native Developer in our Development Team is just like being a full-time problem solver. We expect your abilities to be a …",
+      "score": 40,
+      "skills_match": [],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-24T01:00:55Z",
+      "ultima_vista": "2026-12-23",
+      "expirada": false
+    },
+    {
+      "id": "7fa3346baa2c8a35da705749c08cbf75a91b8190",
+      "titulo": "Junior/midlevel React Developer - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/6017647667?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Fortaleza, Ceará",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-22T22:20:11Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. Being a Junior/MidLevel React Developer in our Development Team is just like being a full-time problem solver. We expect your abilities to be a combination of experience, …",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-14T23:49:20Z",
+      "ultima_vista": "2026-12-23",
+      "expirada": false
+    },
+    {
       "id": "d53b891ea367937b97fe51f5e3938e7ead35b700",
       "titulo": "Desenvolvedor Fullstack React Node JS Pleno - SP",
       "empresa": "KEEP SIMPLE",
@@ -6773,26 +6860,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-25T23:55:33Z",
       "ultima_vista": "2026-12-20",
-      "expirada": false
-    },
-    {
-      "id": "0e6864270fc6d2e998dae980bcf93002ee7ada65",
-      "titulo": "React Native Developer - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/6007490293?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Palhoça, Santa Catarina",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-16T22:20:32Z",
-      "descricao": "Who We are BairesDev is proud to be the fastest-growing company in America. With people in five continents and world-class clients, we are only as strong as the multicultural teams at the heart of our business. To consistently deliver the highest quality solutions to our clients, we only hire the Top 1% of the best talents and nurture their professional growth on exciting projects. React Native Developer at BairesDev Being a React Native Senior Developer in our Development Team is just like bei…",
-      "score": 40,
-      "skills_match": [],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-24T01:00:55Z",
-      "ultima_vista": "2026-12-18",
       "expirada": false
     },
     {
@@ -7278,26 +7345,6 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T23:37:05Z",
-      "ultima_vista": "2026-12-10",
-      "expirada": false
-    },
-    {
-      "id": "7fa3346baa2c8a35da705749c08cbf75a91b8190",
-      "titulo": "Junior/midlevel React Developer - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5995210237?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Joinville, Santa Catarina",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-08T22:14:40Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. Being a Junior/MidLevel React Developer in our Development Team is just like being a full-time problem solver. We expect your abilities to be a combination of experience, …",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T23:49:20Z",
       "ultima_vista": "2026-12-10",
       "expirada": false
     },
@@ -8132,53 +8179,6 @@
       "expirada": true
     },
     {
-      "id": "9d6431ea01758e0d6de813d85d62be681ec9c9c9",
-      "titulo": "React Developer Intern - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5977670118?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Rio de Janeiro, Estado do Rio de Janeiro",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-24T22:12:09Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. React Developer Intern at BairesDev What you will do: - Assist with the development of simple React components. - Participate in code reviews and team meetings. - Collabor…",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-30T03:01:00Z",
-      "ultima_vista": "2026-11-26",
-      "expirada": true
-    },
-    {
-      "id": "9eba4eebfba566f2c69930e8903077bc87c6aba9",
-      "titulo": "Full Stack Laravel React Developer - Remote, Latin America",
-      "empresa": "Bluelight Consulting",
-      "url": "https://www.adzuna.com.br/details/5977660618?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Salvador, Bahia",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-24T22:10:37Z",
-      "descricao": "What we are looking for: - 4 years of experience with Laravel, specifically with Laravel 8 and above. - Experience with: Eloquent ORM, Laravel Authentication, Laravel Query Builder. - Experience with testing tools, such as Pest PHP, PHPUnit, Laravel Dusk, Playwright. - Experience with Inertia.js and RESTful API in Laravel. - Experience with frontend development (React, Vue.js, Laravel Livewire, etc). - Bonus points if you have experience with Tailwind CSS. - Ability to take extreme ownership ov…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "CSS",
-        "APIs REST"
-      ],
-      "lacunas": [
-        "Vue.js",
-        "Tailwind",
-        "PHP",
-        "Laravel"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-11-26",
-      "expirada": true
-    },
-    {
       "id": "670741cb5a16e83edde7540a39341ac30c1841cf",
       "titulo": "Engenheiro de Software",
       "empresa": "Paketa Servicos Financeiros Sa",
@@ -8742,6 +8742,47 @@
       "expirada": true
     },
     {
+      "id": "5bde0e641f3fe831cc814a0abf07b31d528193df",
+      "titulo": "Desenvolvedor React Native Junior",
+      "empresa": "Mayo Company Ltda",
+      "url": "https://www.adzuna.com.br/details/6017670025?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-22T22:22:43Z",
+      "descricao": "Buscamos Desenvolvedor React Native para compor nosso time! Somos uma healthtech de Ribeirão Preto - SP. Atividades e responsabilidades: Trabalho em equipe: compartilhar experiências entre colegas de trabalho, enxergar o projeto como um todo e não só a parte específica de desenvolvimento; Gestão de tempo: entregar as atividades dentro do prazo proposto com qualidade e conseguir se organizar com as entregas; Criatividade: entender as tarefas de forma profunda e trazer soluções criativas tanto em…",
+      "score": 30,
+      "skills_match": [],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-30T07:01:05Z",
+      "ultima_vista": "2026-12-23",
+      "expirada": false
+    },
+    {
+      "id": "3df83c95ba03a3b20de9cf8ba29986e0510b0750",
+      "titulo": "Desenvolvedor(a) React",
+      "empresa": "Take and Go",
+      "url": "https://www.adzuna.com.br/details/6017669012?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-22T22:22:34Z",
+      "descricao": "TECNOLOGIA: Desenvolvedor(a) React Ribeirão Preto, SP Observação: Se você encontrar algum problema no envio do currículo através do formulário ao lado, por favor, entre em contato com a gente através do Linkedin - . Dia a Dia: - Desenvolverá interfaces completas em colaboração com times de Back-End e Produto; - Participará de ciclos de desenvolvimento, através de metodologia ágil, em integração com outros times; - Deverá escrever código limpo, testável e de fácil manutenção. São requisitos míni…",
+      "score": 30,
+      "skills_match": [
+        "React",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-30T07:01:05Z",
+      "ultima_vista": "2026-12-23",
+      "expirada": false
+    },
+    {
       "id": "94d060080c095bb485f5b72bbc97fab67d20fadf",
       "titulo": "Desenvolvedor Front-End - SP",
       "empresa": "Innolevels",
@@ -9178,7 +9219,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-19T05:00:54Z",
-      "ultima_vista": "2026-12-19",
+      "ultima_vista": "2026-12-23",
       "expirada": false
     },
     {
@@ -10244,47 +10285,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-01T01:00:55Z",
       "ultima_vista": "2026-11-27",
-      "expirada": true
-    },
-    {
-      "id": "5bde0e641f3fe831cc814a0abf07b31d528193df",
-      "titulo": "Desenvolvedor React Native Junior",
-      "empresa": "Mayo Company Ltda",
-      "url": "https://www.adzuna.com.br/details/5977677102?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-24T22:12:52Z",
-      "descricao": "Buscamos Desenvolvedor React Native para compor nosso time! Somos uma healthtech de Ribeirão Preto - SP. Atividades e responsabilidades: Trabalho em equipe: compartilhar experiências entre colegas de trabalho, enxergar o projeto como um todo e não só a parte específica de desenvolvimento; Gestão de tempo: entregar as atividades dentro do prazo proposto com qualidade e conseguir se organizar com as entregas; Criatividade: entender as tarefas de forma profunda e trazer soluções criativas tanto em…",
-      "score": 30,
-      "skills_match": [],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-30T07:01:05Z",
-      "ultima_vista": "2026-11-25",
-      "expirada": true
-    },
-    {
-      "id": "3df83c95ba03a3b20de9cf8ba29986e0510b0750",
-      "titulo": "Desenvolvedor(a) React",
-      "empresa": "Take and Go",
-      "url": "https://www.adzuna.com.br/details/5977675777?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-24T22:12:46Z",
-      "descricao": "TECNOLOGIA: Desenvolvedor(a) React Ribeirão Preto, SP Observação: Se você encontrar algum problema no envio do currículo através do formulário ao lado, por favor, entre em contato com a gente através do Linkedin - . Dia a Dia: - Desenvolverá interfaces completas em colaboração com times de Back-End e Produto; - Participará de ciclos de desenvolvimento, através de metodologia ágil, em integração com outros times; - Deverá escrever código limpo, testável e de fácil manutenção. São requisitos míni…",
-      "score": 30,
-      "skills_match": [
-        "React",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-30T07:01:05Z",
-      "ultima_vista": "2026-11-25",
       "expirada": true
     },
     {
