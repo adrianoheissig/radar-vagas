@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-25T03:02:54Z",
-  "total": 459,
+  "atualizado_em": "2026-12-25T05:02:51Z",
+  "total": 461,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -387,6 +387,52 @@
       "data_coleta": "2026-09-16T11:23:04Z",
       "ultima_vista": "2026-10-29",
       "expirada": true
+    },
+    {
+      "id": "0c04839bc02b6adf48b7228a0204d972e70442d3",
+      "titulo": "Vaga | Software Developer Fullstack Jr",
+      "empresa": "Avantti",
+      "url": "https://www.adzuna.com.br/details/6020113963?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-24T14:40:33Z",
+      "descricao": "Descrição Contratante: Avantti Tecnologia Localização: São Paulo – SP Modelo de trabalho : Híbrido (2x presencial por semana) Senioridade : Júnior Sobre a oportunidade Buscamos um(a) Software Developer Fullstack Jr para atuar no desenvolvimento, manutenção e evolução de aplicações Frontend e Backend. O profissional fará parte de um ambiente colaborativo, trabalhando com tecnologias como Java, Spring Boot, Angular e TypeScript, contribuindo para a qualidade, estabilidade e evolução das soluções,…",
+      "score": 70,
+      "skills_match": [
+        "Angular",
+        "TypeScript",
+        "Java"
+      ],
+      "lacunas": [
+        "Spring"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-25T05:01:09Z",
+      "ultima_vista": "2026-12-25",
+      "expirada": false
+    },
+    {
+      "id": "5d82df507d18c6150faabf5caee4c0b03fd98f32",
+      "titulo": "‍ | FullStack Developer (Java 6 React/Angular) | Mid-level",
+      "empresa": "Vem ser GX2",
+      "url": "https://www.adzuna.com.br/details/6020093269?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Brasil",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-24T14:26:38Z",
+      "descricao": "[FullStack Developer (Java 6 React/Angular) | Mid-level] Remoto | Full-time Para você nos conhecer melhor Desenvolvemos pessoas, softwares & negócios 17 anos de experiência desenvolvendo software em 4 continentes com NPS 84, nos colocando em zona de excelência! Atuamos no desenvolvimento de soluções digitais (web, mobile, BI, RPA, entre outros), com sedes em São Paulo, Porto Alegre, Belo Horizonte e EUA. Overview da oportunidade: Estamos em busca de uma Pessoa Desenvolvedora Fullstack Pleno, …",
+      "score": 70,
+      "skills_match": [
+        "React",
+        "Angular",
+        "Java"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-25T05:01:01Z",
+      "ultima_vista": "2026-12-25",
+      "expirada": false
     },
     {
       "id": "025301a143f795ed209ba34a952f866aa5b67163",
@@ -1212,6 +1258,31 @@
       "expirada": true
     },
     {
+      "id": "070ea100bd6208c08ab5fbfda636d86145a8c577",
+      "titulo": "Desenvolvedor(a) Fullstack",
+      "empresa": "Avanade",
+      "url": "https://www.adzuna.com.br/details/6020271962?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-24T22:22:58Z",
+      "descricao": "Job Description Estamos em busca de um(a) Desenvolvedor(a) Full Stack, com experiência em Angular e Spring Boot. Aqui, você terá a oportunidade de aprimorar suas habilidades com C#,.NET, Angular, Spring Boot e Azure DevOps, além de trabalhar em um ambiente colaborativo e inovador. Bem-vindo ao universo do desenvolvimento FullStack! Aqui você construirá e automatizará funcionalidades empresariais, modelando soluções complexas e potencializando sistemas de grande escala. Você será parte essencial…",
+      "score": 60,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [
+        "Spring",
+        "C#",
+        ".NET",
+        "Azure"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-26T17:01:23Z",
+      "ultima_vista": "2026-12-25",
+      "expirada": false
+    },
+    {
       "id": "707da17fdbb9255644e3a42449554c9d6d606e41",
       "titulo": "Desenvolvedor Mobile React Native / TypeScript - SP",
       "empresa": "Innolevels",
@@ -1798,31 +1869,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T21:01:14Z",
       "ultima_vista": "2026-12-02",
-      "expirada": true
-    },
-    {
-      "id": "070ea100bd6208c08ab5fbfda636d86145a8c577",
-      "titulo": "Desenvolvedor(a) Fullstack",
-      "empresa": "Avanade",
-      "url": "https://www.adzuna.com.br/details/5980184545?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-26T22:10:51Z",
-      "descricao": "Job Description Estamos em busca de um(a) Desenvolvedor(a) Full Stack, com experiência em Angular e Spring Boot. Aqui, você terá a oportunidade de aprimorar suas habilidades com C#,.NET, Angular, Spring Boot e Azure DevOps, além de trabalhar em um ambiente colaborativo e inovador. Bem-vindo ao universo do desenvolvimento FullStack! Aqui você construirá e automatizará funcionalidades empresariais, modelando soluções complexas e potencializando sistemas de grande escala. Você será parte essencial…",
-      "score": 60,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [
-        "Spring",
-        "C#",
-        ".NET",
-        "Azure"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-26T17:01:23Z",
-      "ultima_vista": "2026-11-28",
       "expirada": true
     },
     {
@@ -3299,6 +3345,7 @@
         "C#",
         ".NET",
         "PostgreSQL",
+        "Redis",
         "Docker",
         "Testes automatizados"
       ],
