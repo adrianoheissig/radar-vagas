@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T01:14:19Z",
+  "atualizado_em": "2026-12-25T03:02:54Z",
   "total": 459,
   "vagas": [
     {
@@ -3299,7 +3299,6 @@
         "C#",
         ".NET",
         "PostgreSQL",
-        "Redis",
         "Docker",
         "Testes automatizados"
       ],
@@ -4783,6 +4782,57 @@
       "expirada": true
     },
     {
+      "id": "c561c3700ddaf990110c201d3c56afcabe3bd9d4",
+      "titulo": "Jr Front End Developer",
+      "empresa": "MATH",
+      "url": "https://www.adzuna.com.br/details/6020280554?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-24T22:23:50Z",
+      "descricao": "/O dia a dia consiste em: - Desenvolver pequenos elementos em HTML, CSS e JavaScript; - Desenvolver relatórios de acompanhamento da frente de sustentação; - Desenvolver elementos em HTM, CSS e JavaScript que acelerem a atualização de conteúdo; - Desenvolver páginas web. /O que você precisa ter: - Superior completo em Tecnologia, Marketing ou áreas correlatas a atuação da MATH; - Conhecimento em CMS; - Conhecimento em linguagens de programação (HTML, Javascript, Angular, Python etc.); - Conhecim…",
+      "score": 45,
+      "skills_match": [
+        "Angular",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "lacunas": [
+        "Python"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-02T07:01:11Z",
+      "ultima_vista": "2026-12-25",
+      "expirada": false
+    },
+    {
+      "id": "05f9fd97f8314c2b6ee17b1daee1a41a53e8b203",
+      "titulo": "Desenvolvedor Front-end React.js",
+      "empresa": "Tailorit",
+      "url": "https://www.adzuna.com.br/details/6020280259?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-24T22:23:48Z",
+      "descricao": "React - Typescript - HTML, CSS, Javascript - Git Requisitos API Rest Experiência com React Hooks, Context API, entre outros",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "APIs REST",
+        "Git"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-02T03:01:22Z",
+      "ultima_vista": "2026-12-25",
+      "expirada": false
+    },
+    {
       "id": "a91551db45deeee53791a26136102135d6979fec",
       "titulo": "Developer Fullstack .Net Angular",
       "empresa": "",
@@ -5896,57 +5946,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-27T19:00:45Z",
       "ultima_vista": "2026-12-01",
-      "expirada": true
-    },
-    {
-      "id": "c561c3700ddaf990110c201d3c56afcabe3bd9d4",
-      "titulo": "Jr Front End Developer",
-      "empresa": "MATH",
-      "url": "https://www.adzuna.com.br/details/5980193178?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-26T22:12:02Z",
-      "descricao": "/O dia a dia consiste em: - Desenvolver pequenos elementos em HTML, CSS e JavaScript; - Desenvolver relatórios de acompanhamento da frente de sustentação; - Desenvolver elementos em HTM, CSS e JavaScript que acelerem a atualização de conteúdo; - Desenvolver páginas web. /O que você precisa ter: - Superior completo em Tecnologia, Marketing ou áreas correlatas a atuação da MATH; - Conhecimento em CMS; - Conhecimento em linguagens de programação (HTML, Javascript, Angular, Python etc.); - Conhecim…",
-      "score": 45,
-      "skills_match": [
-        "Angular",
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ],
-      "lacunas": [
-        "Python"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-02T07:01:11Z",
-      "ultima_vista": "2026-11-28",
-      "expirada": true
-    },
-    {
-      "id": "05f9fd97f8314c2b6ee17b1daee1a41a53e8b203",
-      "titulo": "Desenvolvedor Front-end React.js",
-      "empresa": "Tailorit",
-      "url": "https://www.adzuna.com.br/details/5980192858?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-26T22:12:00Z",
-      "descricao": "React - Typescript - HTML, CSS, Javascript - Git Requisitos API Rest Experiência com React Hooks, Context API, entre outros",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "APIs REST",
-        "Git"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-02T03:01:22Z",
-      "ultima_vista": "2026-11-28",
       "expirada": true
     },
     {
