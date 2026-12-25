@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-25T05:02:51Z",
-  "total": 461,
+  "atualizado_em": "2026-12-25T07:02:59Z",
+  "total": 462,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -4395,6 +4395,30 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T14:47:36Z",
       "ultima_vista": "2026-12-17",
+      "expirada": false
+    },
+    {
+      "id": "b41fa6bd855ff48340aa670786303a7efe5f01fa",
+      "titulo": "Desenvolvedor Fullstack",
+      "empresa": "Addvisor",
+      "url": "https://www.adzuna.com.br/details/6020077703?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Campinas, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-24T14:20:33Z",
+      "descricao": "Descrição Desenvolvedor Fullstack 100% Remoto Inglês Avançado para conversação Requisitos Requisitos técnicos • Experiência sólida em desenvolvimento Back-end com Node.js. • Experiência em desenvolvimento Front-end com React. • Conhecimento em desenvolvimento e integração de APIs REST. • Experiência com bancos de dados relacionais e/ou não relacionais. • Conhecimento em arquitetura de software, boas práticas de desenvolvimento e versionamento de código. • Capacidade de atuar de ponta a ponta no…",
+      "score": 50,
+      "skills_match": [
+        "React",
+        "Node.js",
+        "APIs REST"
+      ],
+      "lacunas": [
+        "Inglês"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-25T07:00:44Z",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
