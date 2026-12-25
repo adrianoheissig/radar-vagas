@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-25T01:02:54Z",
-  "total": 458,
+  "atualizado_em": "2026-12-25T01:14:19Z",
+  "total": 459,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -1233,7 +1233,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-09T03:01:05Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -1259,7 +1259,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T01:00:59Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -2379,7 +2379,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-01T03:00:57Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -2452,7 +2452,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-13T15:01:07Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -3501,7 +3501,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-02T19:01:12Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -4803,7 +4803,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -4848,7 +4848,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-01T01:00:55Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -4868,7 +4868,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-01T03:00:57Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -4945,7 +4945,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-19T21:01:06Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -6547,7 +6547,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -6591,7 +6591,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T23:49:20Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -6611,7 +6611,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-17T14:50:20Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -6785,7 +6785,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-19T19:00:46Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -6809,7 +6809,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-20T05:00:43Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -7131,7 +7131,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-15T09:01:02Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -7402,7 +7402,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-08T07:01:07Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -8509,6 +8509,28 @@
       "expirada": true
     },
     {
+      "id": "5193ce248510eb577d8a4f7f8135ce9dbe762cb2",
+      "titulo": "Desenvolvedor Fullstack (agents)",
+      "empresa": "Addvisor",
+      "url": "https://www.adzuna.com.br/details/6020089040?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Campinas, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-24T14:23:00Z",
+      "descricao": "Descrição Desenvolvedor Fullstack (agents) 100% Remoto Inglês Avançado para conversação Requisitos • Experiência sólida com Node.js. • Experiência no desenvolvimento, customização e implementação de AI Agents (Agentes de IA). • Conhecimento prático em OpenAI Codex e desenvolvimento de soluções utilizando LLMs. • Experiência com integração de APIs e desenvolvimento de aplicações customizadas. • Conhecimento em arquitetura de agentes, ferramentas (tools), workflows e automações. • Experiência com…",
+      "score": 35,
+      "skills_match": [
+        "Node.js"
+      ],
+      "lacunas": [
+        "Inglês"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-25T01:12:19Z",
+      "ultima_vista": "2026-12-25",
+      "expirada": false
+    },
+    {
       "id": "40e3cdd8e196944581050c05e5a59077f0420bc0",
       "titulo": "Operador de dobradeira - SP",
       "empresa": "Premium talents",
@@ -8756,7 +8778,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -8777,7 +8799,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -8823,7 +8845,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:31Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -8844,7 +8866,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -8930,7 +8952,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-01T01:00:55Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
@@ -9019,7 +9041,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-02T19:01:07Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-25",
       "expirada": false
     },
     {
