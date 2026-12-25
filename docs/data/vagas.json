@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-25T17:02:51Z",
-  "total": 462,
+  "atualizado_em": "2026-12-25T17:12:09Z",
+  "total": 463,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -6428,6 +6428,30 @@
       "data_coleta": "2026-09-17T23:30:06Z",
       "ultima_vista": "2026-12-07",
       "expirada": true
+    },
+    {
+      "id": "77d285bef3b02ee1849e9e00ebdb629259465fa6",
+      "titulo": "11435 - Desenvolvedor Fullstack Node React",
+      "empresa": "Talent Group",
+      "url": "https://www.adzuna.com.br/details/6020981965?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-25T14:07:27Z",
+      "descricao": "Detalhes da vaga Oportunidade em uma das maiores operadoras de Saúde do Brasil!Se você busca desafios reais, ambiente colaborativo e a chance de atuar em soluções de grande impacto nacional, essa vaga é para você!Responsabilidades:Desenvolver e manter aplicações web utilizando Node.js no backend e React no frontend.Projetar, modelar e administrar bancos de dados MongoDB com foco em performance e escalabilidade.Criar, evoluir e consumir APIs RESTful.Garantir boas práticas de versionamento, teste…",
+      "score": 40,
+      "skills_match": [
+        "React",
+        "Node.js",
+        "APIs REST"
+      ],
+      "lacunas": [
+        "MongoDB"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-25T17:10:14Z",
+      "ultima_vista": "2026-12-25",
+      "expirada": false
     },
     {
       "id": "6c67d2381988f5ea6bc17e46b20d4abd8d6088ff",
