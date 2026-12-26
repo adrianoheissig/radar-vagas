@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T05:03:03Z",
+  "atualizado_em": "2026-12-26T07:03:04Z",
   "total": 456,
   "vagas": [
     {
@@ -2333,6 +2333,27 @@
       "expirada": false
     },
     {
+      "id": "663c645ce3ecd89c1e45d5b6441c8c7f71bbaed3",
+      "titulo": "Programador Fullstack Java - React 100% Remoto",
+      "empresa": "SAAM Auditoria",
+      "url": "https://www.adzuna.com.br/details/6021339826?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Anápolis, Goiás",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-25T22:24:20Z",
+      "descricao": "Sobre a empresa: Somos a SISAUDCON! Fundada em 2011 na cidade de Anápolis/GO. Somos a detentora dos direitos de desenvolvimento e inteligência do sistema SAAM Auditoria. Buscamos e oferecemos inovação em soluções tecnológicas no âmbito fiscal e contábil. Sobre a vaga: - Desenvolvimento e manutenção do sistema; - Colaboração com equipes multidisciplinares para definir requesitos e arquitetura de software; - Implementação de melhores práticas de engenharia de software; - Avaliação e implementação…",
+      "score": 55,
+      "skills_match": [
+        "React",
+        "Java"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-03T07:01:03Z",
+      "ultima_vista": "2026-12-26",
+      "expirada": false
+    },
+    {
       "id": "f024511a8469dac79f5dfcaff7cdae79561f05e6",
       "titulo": "Analista Desenvolvedor Java Pl",
       "empresa": "",
@@ -3595,27 +3616,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-05T01:01:02Z",
       "ultima_vista": "2026-12-01",
-      "expirada": true
-    },
-    {
-      "id": "663c645ce3ecd89c1e45d5b6441c8c7f71bbaed3",
-      "titulo": "Programador Fullstack Java - React 100% Remoto",
-      "empresa": "SAAM Auditoria",
-      "url": "https://www.adzuna.com.br/details/5981184745?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Anápolis, Goiás",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-27T22:11:18Z",
-      "descricao": "Sobre a empresa: Somos a SISAUDCON! Fundada em 2011 na cidade de Anápolis/GO. Somos a detentora dos direitos de desenvolvimento e inteligência do sistema SAAM Auditoria. Buscamos e oferecemos inovação em soluções tecnológicas no âmbito fiscal e contábil. Sobre a vaga: - Desenvolvimento e manutenção do sistema; - Colaboração com equipes multidisciplinares para definir requesitos e arquitetura de software; - Implementação de melhores práticas de engenharia de software; - Avaliação e implementação…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-03T07:01:03Z",
-      "ultima_vista": "2026-11-29",
       "expirada": true
     },
     {
