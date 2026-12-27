@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27T03:02:55Z",
+  "atualizado_em": "2026-12-27T07:02:58Z",
   "total": 451,
   "vagas": [
     {
@@ -6324,6 +6324,26 @@
       "expirada": false
     },
     {
+      "id": "b63b9bab0bf077b9a7236ab0b14d4753b0bfeeef",
+      "titulo": "Vt/ajuda de Custo.desenvolvedor React (Pj) Remoto",
+      "empresa": "BuscarVagas",
+      "url": "https://www.adzuna.com.br/details/6022353412?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Canoas, Rio Grande do Sul",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-26T22:27:02Z",
+      "descricao": "Atribuições: Trabalho Remoto Experiência Comprovada com a tecnologia; Desejável mais de 2 anos em contato com a tecnologia ou comprovação em portfólio. Salário a combinar Carga Horária: Horário a combinar Sem informação",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-04T01:00:58Z",
+      "ultima_vista": "2026-12-27",
+      "expirada": false
+    },
+    {
       "id": "c611bf8f0af83213fc7f5466bd0ec4264f40977e",
       "titulo": "Pessoa Desenvolvedora Full Stack Júnior",
       "empresa": "Digital Republic",
@@ -8013,26 +8033,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T23:00:56Z",
       "ultima_vista": "2026-12-02",
-      "expirada": true
-    },
-    {
-      "id": "b63b9bab0bf077b9a7236ab0b14d4753b0bfeeef",
-      "titulo": "Vt/ajuda de Custo.desenvolvedor React (Pj) Remoto",
-      "empresa": "BuscarVagas",
-      "url": "https://www.adzuna.com.br/details/5982197457?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Canoas, Rio Grande do Sul",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-28T22:10:14Z",
-      "descricao": "Atribuições: Trabalho Remoto Experiência Comprovada com a tecnologia; Desejável mais de 2 anos em contato com a tecnologia ou comprovação em portfólio. Salário a combinar Carga Horária: Horário a combinar Sem informação",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-04T01:00:58Z",
-      "ultima_vista": "2026-11-30",
       "expirada": true
     },
     {
