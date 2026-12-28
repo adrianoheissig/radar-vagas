@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T00:53:43Z",
+  "atualizado_em": "2026-12-28T03:02:50Z",
   "total": 449,
   "vagas": [
     {
@@ -2277,6 +2277,32 @@
       "expirada": true
     },
     {
+      "id": "440c890f9928860b896c9bf804c34aec2643e947",
+      "titulo": "Desenvolvedor Front Angular",
+      "empresa": "Conquest One",
+      "url": "https://www.adzuna.com.br/details/6023074774?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-27T22:21:52Z",
+      "descricao": "Requisitos mandatórios: Experiência com desenvolvimento em Angular 9; Capacidade de realizar requisições em API’s back-end; Conhecimento em estilização de Componentes Angular CSS / SASS; Vivência com metodologias ágeis. Capacidade de criar códigos limpos e reaproveitáveis; Experiência com testes unitários com jasmine e karma no angular (preferencialmente); Conhecimento de Git. Atuação: 100% remoto.",
+      "score": 55,
+      "skills_match": [
+        "Angular",
+        "CSS",
+        "Git",
+        "Metodologias ágeis"
+      ],
+      "lacunas": [
+        "Sass",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-05T01:01:02Z",
+      "ultima_vista": "2026-12-28",
+      "expirada": false
+    },
+    {
       "id": "0ffb892bfbfdd5d0ac292fca58a307b2f51b2443",
       "titulo": "Pessoa Analista Programadora .NET Core Pleno ou",
       "empresa": "NAVA - Technology for Business",
@@ -3565,32 +3591,6 @@
       "expirada": true
     },
     {
-      "id": "440c890f9928860b896c9bf804c34aec2643e947",
-      "titulo": "Desenvolvedor Front Angular",
-      "empresa": "Conquest One",
-      "url": "https://www.adzuna.com.br/details/5982904333?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-29T22:10:01Z",
-      "descricao": "Requisitos mandatórios: Experiência com desenvolvimento em Angular 9; Capacidade de realizar requisições em API’s back-end; Conhecimento em estilização de Componentes Angular CSS / SASS; Vivência com metodologias ágeis. Capacidade de criar códigos limpos e reaproveitáveis; Experiência com testes unitários com jasmine e karma no angular (preferencialmente); Conhecimento de Git. Atuação: 100% remoto.",
-      "score": 55,
-      "skills_match": [
-        "Angular",
-        "CSS",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Sass",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-05T01:01:02Z",
-      "ultima_vista": "2026-12-01",
-      "expirada": true
-    },
-    {
       "id": "4cd066f4aad262e2fdcbceed6761cb51344bfb9d",
       "titulo": "Desenvolvedor (a) Full Stack (Java / React) - Remoto",
       "empresa": "ICON Solutions do Brasil",
@@ -4730,6 +4730,36 @@
       "expirada": true
     },
     {
+      "id": "15dfb7481279bdbb18f6f443e483e78ead8add0e",
+      "titulo": "Desenvolvedor Full Stack",
+      "empresa": "INEX",
+      "url": "https://www.adzuna.com.br/details/6023074602?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-27T22:21:48Z",
+      "descricao": "Tecnologias: C#;.Net Framework;.Net;.Net Core;.Net 5 ; VB.NET; Asp.Net; Web Forms; Entity Framework; Fluent Migrations; Windows Services; Windows Installer; SOLID; DDD Domain Driven Development; Gerenciamento de IIS básico - > MSSQL; PostgreSQL; DynamoDB; - AWS; SQS; SES; ECS; EC2; - Docker; Jenkins; - AngularJS; Angular; Angular 4; Angular 11 - Adicional - Python e Azure Devops Atuação: Como desenvolvedor em sustentação/ Analista Programador onde realiza manutenção e melhoria de sistemas Legad…",
+      "score": 45,
+      "skills_match": [
+        "Angular",
+        "Clean Code"
+      ],
+      "lacunas": [
+        "Python",
+        "C#",
+        ".NET",
+        "PostgreSQL",
+        "Docker",
+        "AWS",
+        "Azure",
+        "CI/CD"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-05T07:01:05Z",
+      "ultima_vista": "2026-12-28",
+      "expirada": false
+    },
+    {
       "id": "c561c3700ddaf990110c201d3c56afcabe3bd9d4",
       "titulo": "Jr Front End Developer",
       "empresa": "MATH",
@@ -5798,36 +5828,6 @@
       "expirada": true
     },
     {
-      "id": "15dfb7481279bdbb18f6f443e483e78ead8add0e",
-      "titulo": "Desenvolvedor Full Stack",
-      "empresa": "INEX",
-      "url": "https://www.adzuna.com.br/details/5982904135?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-29T22:10:00Z",
-      "descricao": "Tecnologias: C#;.Net Framework;.Net;.Net Core;.Net 5 ; VB.NET; Asp.Net; Web Forms; Entity Framework; Fluent Migrations; Windows Services; Windows Installer; SOLID; DDD Domain Driven Development; Gerenciamento de IIS básico - > MSSQL; PostgreSQL; DynamoDB; - AWS; SQS; SES; ECS; EC2; - Docker; Jenkins; - AngularJS; Angular; Angular 4; Angular 11 - Adicional - Python e Azure Devops Atuação: Como desenvolvedor em sustentação/ Analista Programador onde realiza manutenção e melhoria de sistemas Legad…",
-      "score": 45,
-      "skills_match": [
-        "Angular",
-        "Clean Code"
-      ],
-      "lacunas": [
-        "Python",
-        "C#",
-        ".NET",
-        "PostgreSQL",
-        "Docker",
-        "AWS",
-        "Azure",
-        "CI/CD"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-05T07:01:05Z",
-      "ultima_vista": "2026-12-01",
-      "expirada": true
-    },
-    {
       "id": "ea90e17ed12b0192e8d84d54b6c9858b9936f9e6",
       "titulo": "Desenvolvedor(a) Fullstack Snior | .Net & Angular (Presencial - SP)",
       "empresa": "Avanade Inc.",
@@ -6572,7 +6572,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-25",
+      "ultima_vista": "2026-12-28",
       "expirada": false
     },
     {
