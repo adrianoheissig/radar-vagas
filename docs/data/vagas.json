@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-28T03:02:50Z",
-  "total": 449,
+  "atualizado_em": "2026-12-28T05:02:43Z",
+  "total": 450,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -8661,6 +8661,30 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-26T13:02:05Z",
+      "ultima_vista": "2026-12-28",
+      "expirada": false
+    },
+    {
+      "id": "ed492f488d25f37e23e70100a0ba903e340ee880",
+      "titulo": "Application Engineer - Sap Fieldglass",
+      "empresa": "SAP",
+      "url": "https://www.adzuna.com.br/details/6022755286?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-27T09:57:22Z",
+      "descricao": "Qualifications You have solid coding and debugging skills, with hands-on experience developing Java-based applications and building and operating cloud-based microservices. A solid comprehension of APIs, distributed systems, and CI/CD practices is essential. Experience with AI/LLM workflows, including prompt design, agent-based development, and integrating AI services into applications, is important. You should understand observability, performance optimization, and how to troubleshoot issues i…",
+      "score": 30,
+      "skills_match": [
+        "Java",
+        "Microsserviços",
+        "Clean Code"
+      ],
+      "lacunas": [
+        "CI/CD"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-28T05:00:58Z",
       "ultima_vista": "2026-12-28",
       "expirada": false
     },
