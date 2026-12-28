@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T05:02:43Z",
+  "atualizado_em": "2026-12-28T07:03:11Z",
   "total": 450,
   "vagas": [
     {
@@ -328,12 +328,10 @@
       "score": 75,
       "skills_match": [
         "React",
-        "Angular",
         "TypeScript",
         "JavaScript",
         "Node.js",
         "MySQL",
-        "Firebase",
         "Git",
         "Metodologias ágeis"
       ],
@@ -345,7 +343,7 @@
         "CI/CD",
         "Testes automatizados"
       ],
-      "experiencia_exigida": 5,
+      "experiencia_exigida": null,
       "data_coleta": "2026-09-25T21:01:32Z",
       "ultima_vista": "2026-12-28",
       "expirada": false
@@ -8435,6 +8433,26 @@
       "expirada": true
     },
     {
+      "id": "0e714c21e65ca523e18a0d2391d40d1713ad6c24",
+      "titulo": "Desenvolvedor Back-end Nodejs Junior (Remoto)",
+      "empresa": "JBQ Global",
+      "url": "https://www.adzuna.com.br/details/6023075408?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-27T22:22:02Z",
+      "descricao": "Vamos juntos fazer história! Venha Ser Você Para atuação remota de qualquer lugar do mundo; A JBQ.Global proporciona um ambiente inovador, colaborativo e transformador. Através de uma cultura de liderança horizontal que proporciona empoderamento e voz para todos. Transformamos e desenvolvemos grandes ideias por meio de soluções tecnológicas, que geram valor para os clientes e colaboradores, com qualidade e transparência. Buscamos pessoas que desejam fazer história e fazer a diferença. Que desej…",
+      "score": 35,
+      "skills_match": [
+        "Node.js"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-05T07:01:15Z",
+      "ultima_vista": "2026-12-28",
+      "expirada": false
+    },
+    {
       "id": "5193ce248510eb577d8a4f7f8135ce9dbe762cb2",
       "titulo": "Desenvolvedor Fullstack (agents)",
       "empresa": "Addvisor",
@@ -8606,26 +8624,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-08T03:01:08Z",
       "ultima_vista": "2026-12-04",
-      "expirada": true
-    },
-    {
-      "id": "0e714c21e65ca523e18a0d2391d40d1713ad6c24",
-      "titulo": "Desenvolvedor Back-end Nodejs Junior (Remoto)",
-      "empresa": "JBQ Global",
-      "url": "https://www.adzuna.com.br/details/5982904930?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-29T22:10:06Z",
-      "descricao": "Vamos juntos fazer história! Venha Ser Você Para atuação remota de qualquer lugar do mundo; A JBQ.Global proporciona um ambiente inovador, colaborativo e transformador. Através de uma cultura de liderança horizontal que proporciona empoderamento e voz para todos. Transformamos e desenvolvemos grandes ideias por meio de soluções tecnológicas, que geram valor para os clientes e colaboradores, com qualidade e transparência. Buscamos pessoas que desejam fazer história e fazer a diferença. Que desej…",
-      "score": 35,
-      "skills_match": [
-        "Node.js"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-05T07:01:15Z",
-      "ultima_vista": "2026-12-01",
       "expirada": true
     },
     {
