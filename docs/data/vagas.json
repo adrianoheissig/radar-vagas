@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-28T17:03:04Z",
-  "total": 450,
+  "atualizado_em": "2026-12-29T01:02:07Z",
+  "total": 446,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -60,7 +60,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T11:02:32Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "84da6d98d2b90eaf61d11bf1bed27d36cdbaa987",
@@ -95,41 +95,6 @@
       "data_coleta": "2026-09-14T20:32:28Z",
       "ultima_vista": "2026-12-07",
       "expirada": true
-    },
-    {
-      "id": "f89d91ce5d0c112070758a154532cb9b3eab76a4",
-      "titulo": "Desenvolvedor Java",
-      "empresa": "REPONTO GENTE E GESTÃO",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-java-em-sao-paulo__12278049.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-12-03T06:51:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Uma das principais operadoras de Saúde do Brasil\nLocal de trabalho: Zona Sul São Paulo/SP.\nFormato: Híbrido\nJornada de trabalho: Segunda a quinta das 08:00 às 18:00 e sexta das 08:00 às 17:00.\n Principais atividades:\nDesenvolver, manter e evoluir aplicações e serviços corporativos utilizando Java 17+, Spring Boot 3.x, Spring Data JPA, Spring Security e Maven, garantindo aderência às especificações técnicas, regras de negócio, padrões de arquitetura, qualidade, segurança e performance definidos pela área;\nAtuar na análise, diagnóstico e correção de incidentes relacionados aos sistemas, APIs, integrações e rotinas do ecossistema , contribuindo para o cumprimento dos SLAs e redução da recorrência de falhas;\nAtender requisições técnicas e melhorias de baixa e média complexidade, avaliando impacto, dependências, riscos, esforço, critérios de aceite e necessidade de alinhamento com arquitetura, segurança, infraestrutura ou áreas de negócio;\nParticipar de projetos de evolução tecnológica, regulatória e de negócio, apoiando a construção de APIs REST documentadas com OpenAPI/Swagger, integrações com Angular 17+ e React, rotinas em Oracle PL/SQL, mensageria com RabbitMQ, automações, componentes sistêmicos e artefatos necessários para entrega da solução;\nIdentificar oportunidades de melhoria técnica e operacional nos sistemas, propondo ajustes em código, APIs, integrações, consultas PL/SQL, performance,…",
-      "score": 80,
-      "skills_match": [
-        "React",
-        "Angular",
-        "Node.js",
-        "Java",
-        "APIs REST",
-        "Microsserviços",
-        "SQL",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Spring",
-        "PostgreSQL",
-        "Oracle",
-        "MongoDB",
-        "Azure",
-        "CI/CD"
-      ],
-      "experiencia_exigida": 3,
-      "data_coleta": "2026-12-03T19:01:38Z",
-      "ultima_vista": "2026-12-28",
-      "expirada": false
     },
     {
       "id": "1da293b852d578107de1046528e8fcfaa70c509d",
@@ -349,44 +314,6 @@
       "expirada": false
     },
     {
-      "id": "f87cec86acb64c2273c7ef091c3b6ae4f25533b5",
-      "titulo": "Desenvolvedor – Foco Em Back-End",
-      "empresa": "TELEDINAMICA",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-foco-back-end-em-sao-paulo__11978071.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-09-02T13:48:00Z",
-      "descricao": "Sua adequação\nVisualizar\nTotal de inscritos\nVisualizar\nAtuar na manutenção, correção e evolução da nossa plataforma de atendimento corporativo integrada ao WhatsApp. O profissional será responsável por contribuir para a estabilidade, segurança e desempenho do sistema, além de desenvolver novas funcionalidades e integrações.\r\n\r\nBuscamos um profissional com experiência em desenvolvimento back-end e conhecimento em pelo menos uma das seguintes tecnologias: Node.js/JavaScript, TypeScript, PHP, Python ou Java.\r\n\r\nÉ desejável experiência com frameworks relacionados à linguagem utilizada, como NestJS, Express, Laravel, Django ou Spring, além de conhecimentos em bancos de dados PostgreSQL, MySQL ou MongoDB.\r\n\r\nTambém serão considerados diferenciais:\r\n\r\nExperiência com APIs REST, Webhooks e integrações com plataformas externas;\r\nConhecimento em Git e controle de versões;\r\nNoções de servidores, Linux, Docker e ambientes em nuvem;\r\nExperiência com plataformas SaaS e sistemas de atendimento;\r\nConhecimento básico de front-end;\r\nExperiência com integrações relacionadas ao WhatsApp ou à Meta.\nNúmero de vagas:\n2\nTipo de contrato e Jornada:\nPrestador de Serviços (PJ) - Período Integral\nÁrea Profissional:\nEspecialista em Informática, TI, Telecomunicações - Programador / Desenvolvedor\nExigências\nEscolaridade Mínima:  Curso extra-curricular / Profissionalizante\nValorizado\nExperiência desejada: Menos de 1 ano\nBanco de dados: PostgreSQL\nProgramação: Java, JavaScript, Python\nBenefícios\nBônus por r…",
-      "score": 75,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "Java",
-        "APIs REST",
-        "MySQL",
-        "Git"
-      ],
-      "lacunas": [
-        "Express",
-        "NestJS",
-        "Spring",
-        "Python",
-        "Django",
-        "PHP",
-        "Laravel",
-        "PostgreSQL",
-        "MongoDB",
-        "Docker",
-        "Linux"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T11:23:04Z",
-      "ultima_vista": "2026-10-29",
-      "expirada": true
-    },
-    {
       "id": "0c04839bc02b6adf48b7228a0204d972e70442d3",
       "titulo": "Vaga | Software Developer Fullstack Jr",
       "empresa": "Avantti",
@@ -407,7 +334,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-25T05:01:09Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -429,7 +356,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-25T05:01:01Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -450,7 +377,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-23T21:01:13Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -589,7 +516,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T07:01:12Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "b0d6eb3b9b6090ab6b08c77a05e0b6445fca0d9e",
@@ -619,7 +546,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T09:01:09Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "7849dfd3142cf1ab7fd6b2626bcc57a5187acc0c",
@@ -669,6 +596,33 @@
       "data_coleta": "2026-12-06T18:38:34Z",
       "ultima_vista": "2026-12-10",
       "expirada": true
+    },
+    {
+      "id": "f89d91ce5d0c112070758a154532cb9b3eab76a4",
+      "titulo": "Desenvolvedor Java",
+      "empresa": "REPONTO GENTE E GESTÃO",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-java-em-sao-paulo__12278049.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-03T06:51:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Uma das principais operadoras de Saúde do Brasil\nLocal de trabalho: Zona Sul São Paulo/SP.\nFormato: Híbrido\nJornada de trabalho: Segunda a quinta das 08:00 às 18:00 e sexta das 08:00 às 17:00.\n Principais atividades:\nDesenvolver, manter e evoluir aplicações e serviços corporativos utilizando Java 17+, Spring Boot 3.x, Spring Data JPA, Spring Security e Maven, garantindo aderência às especificações técnicas, regras de negócio, padrões de arquitetura, qualidade, segurança e performance definidos pela área;\nAtuar na análise, diagnóstico e correção de incidentes relacionados aos sistemas, APIs, integrações e rotinas do ecossistema , contribuindo para o cumprimento dos SLAs e redução da recorrência de falhas;\nAtender requisições técnicas e melhorias de baixa e média complexidade, avaliando impacto, dependências, riscos, esforço, critérios de aceite e necessidade de alinhamento com arquitetura, segurança, infraestrutura ou áreas de negócio;\nParticipar de projetos de evolução tecnológica, regulatória e de negócio, apoiando a construção de APIs REST documentadas com OpenAPI/Swagger, integrações com Angular 17+ e React, rotinas em Oracle PL/SQL, mensageria com RabbitMQ, automações, componentes sistêmicos e artefatos necessários para entrega da solução;\nIdentificar oportunidades de melhoria técnica e operacional nos sistemas, propondo ajustes em código, APIs, integrações, consultas PL/SQL, performance,…",
+      "score": 70,
+      "skills_match": [
+        "React",
+        "Angular",
+        "Java",
+        "APIs REST",
+        "SQL"
+      ],
+      "lacunas": [
+        "Spring",
+        "Oracle"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-03T19:01:38Z",
+      "ultima_vista": "2026-12-28",
+      "expirada": false
     },
     {
       "id": "54445c7ebb6a4125983a3cb5bd3d680369ab4e24",
@@ -785,7 +739,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-14T19:00:59Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "31105de6c5d1578d6a92f675cff30060fd3536fc",
@@ -837,38 +791,6 @@
       "expirada": true
     },
     {
-      "id": "693795ba8960829bea858e5ee773edf2ffc3e967",
-      "titulo": "Desenvolvedor(A) Full Stack Pleno (React + Typescript + LLM)",
-      "empresa": "Vettrus Soluções Internacionais",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-full-stack-pleno-react-typescript-llm-em-sao-paulo__12159580.aspx",
-      "fonte": "infojobs",
-      "local": "Santos - SP",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-10-27T14:23:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nEstamos em busca de um(a) Desenvolvedor(a) Full Stack Pleno para atuar no desenvolvimento e evolução de aplicações web modernas, com foco em React, TypeScript e soluções baseadas em Large Language Models (LLMs).\n \nRequisitos\n* Mínimo de 3 anos de experiência como Desenvolvedor(a) Full Stack.\n* Experiência comprovada com React, TypeScript e Node.js.\n* Experiência prática com integração e desenvolvimento de aplicações utilizando LLMs (OpenAI, Anthropic, Gemini ou similares).\n* Conhecimento em Prompt Engineering.\n* Experiência com Function Calling/Tools, Structured Outputs e streaming de respostas.\n* Experiência no desenvolvimento e consumo de APIs REST.\n* Conhecimento em bancos de dados SQL e/ou NoSQL.\n* Domínio de Git.\n* Capacidade de atuar com autonomia em demandas de média complexidade.\n \nDiferenciais (desejáveis)\n* Experiência com deploy e manutenção de aplicações em produção.\n* Experiência com análise de dados, métricas e criação de dashboards.\n* Experiência com RAG (Retrieval-Augmented Generation).\n* Experiência com bancos vetoriais (pgvector, Pinecone, Qdrant, Weaviate ou similares).\n* Conhecimento em LangChain, LangGraph, OpenAI Agents SDK ou Vercel AI SDK.\n* Experiência com Docker.\n* Conhecimento em filas (BullMQ, RabbitMQ ou similares).\n* Experiência com AWS, GCP ou Azure.\n \nO que buscamos\n* Proatividade e senso de responsabilidade.\n* Boa comunicação e trabalho em equipe.\n* Facilidade para aprender no…",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "APIs REST",
-        "SQL",
-        "Git"
-      ],
-      "lacunas": [
-        "Docker",
-        "AWS",
-        "Azure",
-        "Google Cloud"
-      ],
-      "experiencia_exigida": 3,
-      "data_coleta": "2026-10-27T15:01:29Z",
-      "ultima_vista": "2026-12-28",
-      "expirada": false
-    },
-    {
       "id": "1eb3bfe50d7141b3c1c6ba885a1214f803d35379",
       "titulo": "Desenvolvedor(a) de Software Fullstack Pleno (Java Angular)",
       "empresa": "Avantti",
@@ -891,35 +813,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-27T15:49:22Z",
       "ultima_vista": "2026-11-26",
-      "expirada": true
-    },
-    {
-      "id": "602d758bf6eaee3b44f0d27911aa3950c629ef66",
-      "titulo": "Desenvolvedor Web",
-      "empresa": "Empresa confidencial",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-web-em-sao-paulo__12153131.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-10-26T12:06:00Z",
-      "descricao": "Sua adequação\nVisualizar\nTotal de inscritos\nVisualizar\nCriar e manter aplicações web modernas, garantindo interfaces responsivas e sistemas back-end robustos\r\n\r\nImplementar padrões de DDD (Domain-Driven Design), CQRS e garantir que o código seja testável e semântico\r\n\r\nTrabalhar com tecnologias de ponta como .NET 8+ e frameworks front-end líderes (React/Angular)\r\n\r\nOtimizar aplicações para máxima velocidade, colaborando com o time de Growth e SEO\r\n\r\nParticipar de code reviews e compartilhar conhecimentos sobre melhores práticas e novas tendências do mercado\r\n\r\nExperiência sólida em C#, .NET e desenvolvimento de APIs RESTful/GraphQL\r\n\r\nConhecimento em SQL Server e familiaridade com bancos não-relacionais\r\n\r\nExperiência com Scrum ou Kanban e versionamento via Git\nNúmero de vagas:\n1\nTipo de contrato e Jornada:\nEfetivo – CLT - Período Integral\nÁrea Profissional:\nEspecialista em Informática, TI, Telecomunicações - Programador / Desenvolvedor\nExigências\nEscolaridade Mínima:  Curso Técnico\nBenefícios\nAssistência médica\nAssistência odontológica\nVale-alimentação\nVale-refeição",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "APIs REST",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "GraphQL",
-        "SQL Server"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-26T13:02:01Z",
-      "ultima_vista": "2026-10-29",
       "expirada": true
     },
     {
@@ -1222,7 +1115,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-09T03:01:05Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -1483,7 +1376,7 @@
         "PHP",
         "Testes automatizados"
       ],
-      "experiencia_exigida": 1,
+      "experiencia_exigida": null,
       "data_coleta": "2026-12-16T13:01:31Z",
       "ultima_vista": "2026-12-28",
       "expirada": false
@@ -1537,7 +1430,7 @@
         "PHP",
         "Testes automatizados"
       ],
-      "experiencia_exigida": 1,
+      "experiencia_exigida": null,
       "data_coleta": "2026-12-15T15:01:36Z",
       "ultima_vista": "2026-12-28",
       "expirada": false
@@ -1564,7 +1457,7 @@
         "PHP",
         "Testes automatizados"
       ],
-      "experiencia_exigida": 1,
+      "experiencia_exigida": null,
       "data_coleta": "2026-12-15T15:01:36Z",
       "ultima_vista": "2026-12-28",
       "expirada": false
@@ -1649,7 +1542,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "1ed7a387d090cab138cdb08e5a64d228855d4d8f",
@@ -1761,7 +1654,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-03T05:00:48Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -1811,42 +1704,6 @@
       "data_coleta": "2026-11-19T11:00:43Z",
       "ultima_vista": "2026-11-27",
       "expirada": true
-    },
-    {
-      "id": "edcd87e1825ac0be404a24922915917a5c56db62",
-      "titulo": "Analista Desenvolvedor Júnior",
-      "empresa": "REPONTO GENTE E GESTÃO",
-      "url": "https://www.infojobs.com.br/vaga-de-analista-desenvolvedor-junior-em-sao-paulo__12240739.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-23T14:09:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Empresa de tecnologia financeira especializada em soluções para operações de crédito e serviços financeiros.\nLocal de trabalho: Vila Olímpia/SP.\nFormato: Remoto\nJornada de trabalho: Horário comercial.\n Principais atividades:\nDesenvolver e manter aplicações e APIs utilizando Python, com orientação do time técnico. \nImplementar funcionalidades e realizar correções em sistemas existentes. \nApoiar integrações com sistemas internos, parceiros e serviços externos. \nCriar e ajustar consultas e estruturas em bancos de dados relacionais. \nSeguir boas práticas de desenvolvimento, organização de código e padrões definidos pelo time. \nCriar e manter testes automatizados, com apoio de profissionais mais experientes. \nParticipar de revisões de código, recebendo feedbacks e aplicando melhorias. \nApoiar a análise de logs e a investigação de problemas em aplicações. \nUtilizar ferramentas de versionamento e participar do fluxo de desenvolvimento e publicação de aplicações. \nParticipar de refinamentos, estimativas e discussões técnicas com Produto e QA. \nContribuir para a documentação de APIs, funcionalidades e fluxos. \n\nRequisitos:\nConhecimento em Python e fundamentos de programação. \nConhecimento básico de desenvolvimento backend utilizando frameworks como Django, FastAPI ou Flask. \nConhecimento de criação e consumo de APIs REST. \nNoções de programação orientada a objetos, estruturas de dados e boas práticas…",
-      "score": 60,
-      "skills_match": [
-        "Node.js",
-        "Java",
-        "APIs REST",
-        "Microsserviços",
-        "SQL",
-        "MySQL",
-        "Git"
-      ],
-      "lacunas": [
-        "Python",
-        "Django",
-        "PostgreSQL",
-        "Redis",
-        "Docker",
-        "AWS",
-        "CI/CD",
-        "Linux",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": 1,
-      "data_coleta": "2026-11-23T15:01:36Z",
-      "ultima_vista": "2026-12-28",
-      "expirada": false
     },
     {
       "id": "e361f9397200763ae29f9facfa9dc43ee7e50cb5",
@@ -2154,8 +2011,7 @@
         "Node.js",
         "APIs REST",
         "MySQL",
-        "Git",
-        "Metodologias ágeis"
+        "Git"
       ],
       "lacunas": [
         "Vue.js",
@@ -2246,35 +2102,6 @@
       "expirada": true
     },
     {
-      "id": "17ecc779663bfcf3f676cd639651a75c82a4ae00",
-      "titulo": "Desenvolvedor Web",
-      "empresa": "RH Online Expert",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-web-em-sao-paulo__12153375.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-10-26T12:28:00Z",
-      "descricao": "Sua adequação\nVisualizar\nTotal de inscritos\nVisualizar\nCriar e manter aplicações web modernas, garantindo interfaces responsivas e sistemas back-end robustos\r\n\r\nImplementar padrões de DDD (Domain-Driven Design), CQRS e garantir que o código seja testável e semântico\r\n\r\nTrabalhar com tecnologias de ponta como .NET 8+ e frameworks front-end líderes (React/Angular)\r\n\r\nOtimizar aplicações para máxima velocidade, colaborando com o time de Growth e SEO\r\n\r\nParticipar de code reviews e compartilhar conhecimentos sobre melhores práticas e novas tendências do mercado\r\n\r\nExperiência sólida em C#, .NET e desenvolvimento de APIs RESTful/GraphQL\r\n\r\nConhecimento em SQL Server e familiaridade com bancos não-relacionais\r\n\r\nExperiência com Scrum ou Kanban e versionamento via Git\nNúmero de vagas:\n1\nTipo de contrato e Jornada:\nEfetivo – CLT - Período Integral\nÁrea Profissional:\nEspecialista em Informática, TI, Telecomunicações - Programador / Desenvolvedor\nExigências\nEscolaridade Mínima:  Curso Técnico\nBenefícios\nAssistência médica\nAssistência odontológica\nVale-alimentação\nVale-refeição",
-      "score": 60,
-      "skills_match": [
-        "React",
-        "Angular",
-        "APIs REST",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "GraphQL",
-        "SQL Server"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-26T13:02:01Z",
-      "ultima_vista": "2026-10-29",
-      "expirada": true
-    },
-    {
       "id": "440c890f9928860b896c9bf804c34aec2643e947",
       "titulo": "Desenvolvedor Front Angular",
       "empresa": "Conquest One",
@@ -2297,7 +2124,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-05T01:01:02Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -2367,7 +2194,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -2387,7 +2214,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -2701,7 +2528,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:31Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -2979,7 +2806,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "e5ebda8869c924427e47b3ace0561fe6966551ce",
@@ -3052,7 +2879,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-23T13:01:04Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "26b0430424f781b3185ebd4cf220206ce0600441",
@@ -3078,7 +2905,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-19T11:01:20Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "00860a1c9d0861aba790436ff65c5313cc17f5ca",
@@ -3257,7 +3084,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-29T16:50:44Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "6062e0d381ad20eb1866b85373995cba5e900491",
@@ -3338,7 +3165,6 @@
         "C#",
         ".NET",
         "PostgreSQL",
-        "Redis",
         "Docker",
         "Testes automatizados"
       ],
@@ -3540,7 +3366,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-02T19:01:12Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -3915,7 +3741,6 @@
       "lacunas": [
         "Next.js",
         "PHP",
-        "Laravel",
         "PostgreSQL",
         "SQL Server",
         "Docker",
@@ -4016,6 +3841,36 @@
       "data_coleta": "2026-11-02T07:01:05Z",
       "ultima_vista": "2026-11-09",
       "expirada": true
+    },
+    {
+      "id": "693795ba8960829bea858e5ee773edf2ffc3e967",
+      "titulo": "Desenvolvedor(A) Full Stack Pleno (React + Typescript + LLM)",
+      "empresa": "Vettrus Soluções Internacionais",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedora-full-stack-pleno-react-typescript-llm-em-sao-paulo__12159580.aspx",
+      "fonte": "infojobs",
+      "local": "Santos - SP",
+      "modalidade": "presencial",
+      "data_publicacao": "2026-10-27T14:23:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nEstamos em busca de um(a) Desenvolvedor(a) Full Stack Pleno para atuar no desenvolvimento e evolução de aplicações web modernas, com foco em React, TypeScript e soluções baseadas em Large Language Models (LLMs).\n \nRequisitos\n* Mínimo de 3 anos de experiência como Desenvolvedor(a) Full Stack.\n* Experiência comprovada com React, TypeScript e Node.js.\n* Experiência prática com integração e desenvolvimento de aplicações utilizando LLMs (OpenAI, Anthropic, Gemini ou similares).\n* Conhecimento em Prompt Engineering.\n* Experiência com Function Calling/Tools, Structured Outputs e streaming de respostas.\n* Experiência no desenvolvimento e consumo de APIs REST.\n* Conhecimento em bancos de dados SQL e/ou NoSQL.\n* Domínio de Git.\n* Capacidade de atuar com autonomia em demandas de média complexidade.\n \nDiferenciais (desejáveis)\n* Experiência com deploy e manutenção de aplicações em produção.\n* Experiência com análise de dados, métricas e criação de dashboards.\n* Experiência com RAG (Retrieval-Augmented Generation).\n* Experiência com bancos vetoriais (pgvector, Pinecone, Qdrant, Weaviate ou similares).\n* Conhecimento em LangChain, LangGraph, OpenAI Agents SDK ou Vercel AI SDK.\n* Experiência com Docker.\n* Conhecimento em filas (BullMQ, RabbitMQ ou similares).\n* Experiência com AWS, GCP ou Azure.\n \nO que buscamos\n* Proatividade e senso de responsabilidade.\n* Boa comunicação e trabalho em equipe.\n* Facilidade para aprender no…",
+      "score": 55,
+      "skills_match": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "APIs REST",
+        "SQL",
+        "Git"
+      ],
+      "lacunas": [
+        "Docker",
+        "AWS",
+        "Azure",
+        "Google Cloud"
+      ],
+      "experiencia_exigida": 3,
+      "data_coleta": "2026-10-27T15:01:29Z",
+      "ultima_vista": "2026-12-28",
+      "expirada": false
     },
     {
       "id": "c57a946d69b7b164be888c4ee9bb2137635badad",
@@ -4317,7 +4172,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-25T07:00:44Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -4339,7 +4194,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -4360,7 +4215,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:23Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -4431,7 +4286,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "5c66f8bd3ad027b552ac33ae563f39548214edab",
@@ -4455,7 +4310,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "eb284feb2182479fbcd634173f0fc283ff0bb60f",
@@ -4476,7 +4331,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T23:01:13Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "4c27bedf777c8f5d70f3e72de362213f2a0d83c7",
@@ -4500,7 +4355,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T07:00:56Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "a1588889a6345a5d2a9e62564db4236e877fdb7b",
@@ -4522,7 +4377,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T23:00:51Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "ed0a35f875da043c83aed9ed6b23bc5331d8e5b1",
@@ -4616,20 +4471,11 @@
         "TypeScript",
         "Node.js",
         "APIs REST",
-        "Microsserviços",
-        "MySQL",
-        "Git"
+        "MySQL"
       ],
       "lacunas": [
-        "Express",
         "NestJS",
         "PostgreSQL",
-        "Redis",
-        "Docker",
-        "AWS",
-        "Azure",
-        "Google Cloud",
-        "CI/CD",
         "Testes automatizados"
       ],
       "experiencia_exigida": null,
@@ -4754,7 +4600,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-05T07:01:05Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -4829,7 +4675,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -4947,7 +4793,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-17T01:01:00Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -4971,7 +4817,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-19T21:01:06Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -5234,31 +5080,6 @@
       "expirada": false
     },
     {
-      "id": "d20d828e3dd74f03b302c1edf9fd5ca0b8a3c8dc",
-      "titulo": "Desenvolvedor De Sistemas - Inteligência Artificial E Automação",
-      "empresa": "DELPIM AUTOMACAO",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-sistemas-inteligencia-artificial-automacao-em-sao-paulo__12308154.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "presencial",
-      "data_publicacao": "2026-12-14T11:59:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nA Delpim, empresa de tecnologia e automação comercial, busca um profissional apaixonado por tecnologia, inteligência artificial, desenvolvimento de sistemas e inovação.\r\n\r\nBuscamos alguém com raciocínio lógico, pensamento crítico, atenção aos detalhes, curiosidade tecnológica e capacidade de transformar necessidades de negócio em soluções eficientes.\r\n\r\nMais do que simplesmente programar, esperamos um profissional que saiba investigar, questionar, propor soluções e utilizar inteligência artificial como ferramenta central de desenvolvimento.\r\n\r\nPrincipais responsabilidades:\r\n\r\nDesenvolver e evoluir sistemas utilizando ferramentas de inteligência artificial, como ChatGPT e Claude.\r\n\r\nCompreender regras de negócio e transformá-las em funcionalidades.\r\n\r\nDesenvolver novas aplicações, módulos e integrações.\r\n\r\nTrabalhar com bancos de dados, APIs e serviços em nuvem.\r\n\r\nAnalisar e melhorar continuamente a segurança, performance e arquitetura dos sistemas.\r\n\r\nRealizar testes, identificar falhas e validar implementações.\r\n\r\nDocumentar processos, regras de negócio e soluções desenvolvidas.\r\n\r\nPesquisar novas tecnologias e oportunidades de automação.\r\n\r\nAssumir progressivamente a condução de projetos com autonomia.\r\n\r\nRequisitos:\r\n\r\nConhecimento de lógica de programação e desenvolvimento de sistemas.\r\n\r\nConhecimento de bancos de dados relacionais e SQL.\r\n\r\nFamiliaridade com ferramentas de inteligência artificial aplica…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript",
-        "SQL",
-        "Git"
-      ],
-      "lacunas": [
-        "PostgreSQL"
-      ],
-      "experiencia_exigida": 1,
-      "data_coleta": "2026-12-15T01:01:19Z",
-      "ultima_vista": "2026-12-28",
-      "expirada": false
-    },
-    {
       "id": "8bc5f9fb3d92c97c7d85a7eefdd7a46533e8bde9",
       "titulo": "Analista De Sistemas",
       "empresa": "Empresa confidencial",
@@ -5280,7 +5101,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-12-14T13:01:34Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "29fa69fa6197af23b342251e48eb32139f7a08bd",
@@ -5301,7 +5122,7 @@
       "lacunas": [
         "SQL Server"
       ],
-      "experiencia_exigida": 3,
+      "experiencia_exigida": null,
       "data_coleta": "2026-12-14T17:01:41Z",
       "ultima_vista": "2026-12-28",
       "expirada": false
@@ -5343,7 +5164,7 @@
         "APIs REST"
       ],
       "lacunas": [],
-      "experiencia_exigida": 3,
+      "experiencia_exigida": null,
       "data_coleta": "2026-12-15T21:01:48Z",
       "ultima_vista": "2026-12-28",
       "expirada": false
@@ -5371,7 +5192,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-18T18:17:03Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "342247ca713963809d8a0e214be6f14df165b64b",
@@ -5391,7 +5212,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T23:01:02Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "b1d923913b8dc28ea2eb7b9c075028470a0b3987",
@@ -5445,7 +5266,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-12-12T09:00:57Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "8a0a18398fe525aee110bae53fcbc92cf6a924d9",
@@ -5660,7 +5481,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-04T18:53:32Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6045,12 +5866,6 @@
         "Git"
       ],
       "lacunas": [
-        "React Native",
-        "Next.js",
-        "Redux",
-        "Tailwind",
-        "Docker",
-        "CI/CD",
         "Testes automatizados"
       ],
       "experiencia_exigida": null,
@@ -6105,7 +5920,7 @@
         "jQuery",
         "Testes automatizados"
       ],
-      "experiencia_exigida": 3,
+      "experiencia_exigida": null,
       "data_coleta": "2026-11-06T19:01:47Z",
       "ultima_vista": "2026-12-28",
       "expirada": false
@@ -6407,7 +6222,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-25T17:10:14Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6427,7 +6242,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6447,7 +6262,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6475,7 +6290,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6495,7 +6310,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6518,7 +6333,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T23:49:17Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6542,7 +6357,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6570,7 +6385,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6598,7 +6413,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6622,7 +6437,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6750,7 +6565,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-22T09:00:53Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6814,7 +6629,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-20T07:00:56Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6836,7 +6651,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-19T19:00:46Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -6860,7 +6675,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-20T05:00:43Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -7044,42 +6859,6 @@
       "expirada": false
     },
     {
-      "id": "91df5f7b138c820751aecd18d7ef6045fa6235ae",
-      "titulo": "QA - Vaga Afirmativa (Brasil)",
-      "empresa": "NTT DATA Europe & LATAM",
-      "url": "https://www.infojobs.com.br/vaga-de-qa-vaga-afirmativa-brasil-em-__12309577.aspx",
-      "fonte": "infojobs",
-      "local": "Todo Brasil",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-15T14:44:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nDescrição da Vaga\nEstamos em busca de um(a) Engenheiro(a) Sênior de Automação de Testes para apoiar e liderar o design, desenvolvimento e manutenção da nossa infraestrutura de testes automatizados. Este profissional atuará em parceria próxima com as equipes de Desenvolvimento e DevOps para construir frameworks de automação de testes robustos e escaláveis, garantindo ciclos de entrega ágeis e altos padrões de qualidade.\nTrata-se de uma posição prática (hands-on), ideal para alguém que assume a responsabilidade pela estratégia de qualidade do produto e também apoia o desenvolvimento técnico da equipe por meio de mentoria.\nResponsabilidades\nProjetar, desenvolver e manter frameworks de testes automatizados para aplicações Web, APIs e/ou Mobile.\nApoiar e liderar a estratégia de automação de testes, incluindo decisões sobre ferramentas e definição de prioridades de cobertura de testes.\nIntegrar testes automatizados aos pipelines de CI/CD para viabilizar entregas rápidas e confiáveis.\nIdentificar lacunas na cobertura de testes e propor soluções proativas para mitigá-las.\nInvestigar e analisar falhas em testes automatizados, diferenciando defeitos reais de testes instáveis (flaky tests).\nColaborar com desenvolvedores para melhorar a testabilidade do código.\nMonitorar a saúde da suíte de testes, tempo de execução e métricas de confiabilidade.\nContribuir com iniciativas de testes de performance, carga e segurança quand…",
-      "score": 40,
-      "skills_match": [
-        "TypeScript",
-        "JavaScript",
-        "Java",
-        "APIs REST",
-        "Git",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "Python",
-        "C#",
-        "GraphQL",
-        "Docker",
-        "Kubernetes",
-        "AWS",
-        "Azure",
-        "Google Cloud",
-        "CI/CD",
-        "Testes automatizados"
-      ],
-      "experiencia_exigida": 5,
-      "data_coleta": "2026-12-15T15:01:45Z",
-      "ultima_vista": "2026-12-28",
-      "expirada": false
-    },
-    {
       "id": "b25a75a471e1099313b29dca8c9c5c63bc6f7c55",
       "titulo": "Desenvolvedor Front End Jr - Superior Completo",
       "empresa": "",
@@ -7182,7 +6961,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-15T09:01:02Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -7206,7 +6985,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T23:00:51Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "99fb9ad1cebf4faa4f577f8db5c0f127abfe2ab3",
@@ -7232,7 +7011,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T23:00:51Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "cc797f2c17d05f5aed2900fe73495d9d838385f9",
@@ -7254,7 +7033,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-20T23:00:56Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "c60ba7af336c3a524a72a59582aceb05d1ac5f87",
@@ -7275,7 +7054,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-12-11T19:00:55Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "ca48ba2c5b6acde817152d2c69e4e349d051af55",
@@ -7453,7 +7232,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-08T07:01:07Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -7497,7 +7276,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-08T03:00:51Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -7759,38 +7538,6 @@
       "data_coleta": "2026-12-03T21:01:36Z",
       "ultima_vista": "2026-12-10",
       "expirada": true
-    },
-    {
-      "id": "d3a5def5c5d54c3afe2bf6031b60ed1ad0a0b668",
-      "titulo": "Desenvolvedor .NET",
-      "empresa": "REPONTO GENTE E GESTÃO",
-      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-net-em-sao-paulo__12277986.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-12-03T06:40:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Uma das principais operadoras de Saúde do Brasil\nLocal de trabalho: Zona Sul São Paulo/SP.\nFormato: Híbrido\nJornada de trabalho: Horário Comercial\n Principais atividades:\nDesenvolver, manter e evoluir funcionalidades dos sistemas SisAmil e aplicações relacionadas, garantindo aderência às especificações técnicas, regras de negócio, padrões de arquitetura e requisitos de qualidade definidos pela área;\nAtuar na análise, diagnóstico e correção de incidentes relacionados aos sistemas, APIs, integrações e rotinas do ecossistema SisAmil, contribuindo para o cumprimento dos SLAs e redução da recorrência de falhas;\nAtender requisições técnicas e melhorias de baixa e média complexidade, avaliando impacto, dependências, riscos, esforço, critérios de aceite e necessidade de alinhamento com arquitetura, segurança, infraestrutura ou áreas de negócio;\nParticipar de projetos de evolução tecnológica, regulatória e de negócio, apoiando a construção de APIs, workers, integrações, componentes sistêmicos, consultas, procedures, automações e demais artefatos necessários para a entrega da solução;\nIdentificar oportunidades de melhoria técnica e operacional nos sistemas, propondo ajustes em código, integrações, consultas, performance, rastreabilidade, automação, segurança e experiência do usuário, sempre com foco em eficiência e redução de riscos;\nDocumentar soluções, apoiar o compartilhamento de conhecimento técnic…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "APIs REST",
-        "SQL",
-        "Metodologias ágeis"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "PostgreSQL",
-        "Oracle",
-        "MongoDB",
-        "Kubernetes",
-        "CI/CD"
-      ],
-      "experiencia_exigida": 3,
-      "data_coleta": "2026-12-03T19:01:38Z",
-      "ultima_vista": "2026-12-28",
-      "expirada": false
     },
     {
       "id": "70445b206a013c57e82d0a2e567c2689c1625bd5",
@@ -8449,7 +8196,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-05T07:01:15Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -8471,7 +8218,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-25T01:12:19Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -8576,7 +8323,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:37Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "313c4c146003ec84a14de63f0135776303a8bf8c",
@@ -8683,7 +8430,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-28T05:00:58Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -8768,7 +8515,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -8789,7 +8536,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -8812,7 +8559,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -8835,7 +8582,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:31Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -8856,7 +8603,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:36Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -8898,7 +8645,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:23Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -9341,7 +9088,7 @@
       "experiencia_exigida": 2,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "057161f3e294b821f8b4869e1db8315a3f70dc8d",
@@ -9369,7 +9116,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "b81178ad2465254962a68c9af6d999a6c5b601b0",
@@ -9391,7 +9138,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:01:04Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "87ef3a25d32156f220815f8208c0fa6e850e2ac0",
@@ -9413,7 +9160,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T07:00:54Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "44601b5539c999889cbfa6825eabac21c0cddbd6",
@@ -9458,7 +9205,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T07:00:56Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "d5a4b1e0d17d7b2081878c78ef15e2c4babcb2ce",
@@ -9478,7 +9225,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T07:00:43Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "d2ccd096839d706c12d5c401448d38f8318a40a3",
@@ -9540,7 +9287,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-12-11T19:00:55Z",
       "ultima_vista": "2026-12-14",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "b7bd017e7e37e04084d862d975ebcebe0bf1046d",
@@ -9662,7 +9409,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-10T09:00:44Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -9945,7 +9692,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-02T19:00:51Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -10523,29 +10270,6 @@
       "expirada": true
     },
     {
-      "id": "de3d1575581cdbf8044b932a4e07bf4611509639",
-      "titulo": "AI Engineer / Forward Deployed Engineer (FDE)",
-      "empresa": "Huntin",
-      "url": "https://www.infojobs.com.br/vaga-de-ai-engineer-forward-deployed-engineer-fde-em-sao-paulo__12176355.aspx",
-      "fonte": "infojobs",
-      "local": "São Paulo - SP",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-01T11:34:00Z",
-      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nBuscamos profissionais de engenharia que gostam de colocar soluções de IA para funcionar no mundo real: entender o problema de cada empresa, construir integrações, agentes e fluxos com modelos de linguagem e levá-los até a produção com qualidade, custo e confiabilidade. A vaga abrange AI Engineers, no time de produto, e Forward Deployed Engineers, lado a lado com os clientes.\r\n\r\nAs oportunidades são em empresas que atendemos: startups em altíssimo crescimento, com IA no centro do negócio, de machine learning e deep learning a IA generativa e agentes em produção.\r\n\r\nNão exigimos tempo mínimo de experiência nem nível específico: cada pessoa é avaliada pelas suas competências e pelo que já construiu. As empresas costumam buscar perfis mais seniores, mas profissionais em início de carreira com entregas consistentes também têm espaço.\r\n\r\nO perfil que buscamos\r\n Transformar problemas de clientes e usuários em soluções de IA viáveis, com escopo e critérios de sucesso claros.\r\n Construir agentes e aplicações com modelos de linguagem: uso de ferramentas, integrações com APIs e sistemas, RAG e revisão humana.\r\n Criar avaliações de qualidade, falhas, tempo de resposta e custo, e decidir quando a solução está pronta para produção.\r\n Operar em produção com observabilidade e segurança, diagnosticando se a falha está nos dados, no modelo, nas instruções ou na integração.\r\n Comunicar com clareza o que a solução entrega e seu…",
-      "score": 30,
-      "skills_match": [
-        "TypeScript"
-      ],
-      "lacunas": [
-        "Python",
-        "CI/CD"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-11-01T13:01:38Z",
-      "ultima_vista": "2026-12-28",
-      "expirada": false
-    },
-    {
       "id": "b8f04d090bbffcd802cf7c66438d21131f51eb76",
       "titulo": "Desenvolvedor .NET – Foco em Mercado Financeiro/ Meios de Pagamento",
       "empresa": "IEBT Innovation",
@@ -10617,28 +10341,6 @@
       "expirada": true
     },
     {
-      "id": "8e211a33ee3941aa360c02604aa98730565c6e54",
-      "titulo": "Desenvolvedor Full Stack java - Pleno",
-      "empresa": "FCamara",
-      "url": "https://www.adzuna.com.br/details/5933416542?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-10-18T12:14:37Z",
-      "descricao": "Description A FCamara está procurando um Desenvolvedor Fullstack Java Pleno. Responsibilities Responsabilidades e atribuições: - Do refinamento ao deploy: participar ativamente das sessões de refinamento técnico, transformando ideias abstratas de produto em escopos bem detalhados e prontos para desenvolvimento no Jira. - Desenvolvimento de APIs e microsserviços: desenvolver novas features seguindo padrões de clean code e garantir alta cobertura de testes. - Monitoramento ativo: instrumentar o c…",
-      "score": 30,
-      "skills_match": [
-        "Java",
-        "Microsserviços",
-        "Clean Code"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-19T05:00:41Z",
-      "ultima_vista": "2026-10-29",
-      "expirada": true
-    },
-    {
       "id": "e96e489062a6397fdb606ffef85b527a0f295516",
       "titulo": "Analista de Tecnologia - Desenvolvedor(a) Mobile React Native",
       "empresa": "Algar",
@@ -10659,6 +10361,73 @@
       "data_coleta": "2026-10-01T16:58:41Z",
       "ultima_vista": "2026-10-31",
       "expirada": true
+    },
+    {
+      "id": "91df5f7b138c820751aecd18d7ef6045fa6235ae",
+      "titulo": "QA - Vaga Afirmativa (Brasil)",
+      "empresa": "NTT DATA Europe & LATAM",
+      "url": "https://www.infojobs.com.br/vaga-de-qa-vaga-afirmativa-brasil-em-__12309577.aspx",
+      "fonte": "infojobs",
+      "local": "Todo Brasil",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-15T14:44:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nDescrição da Vaga\nEstamos em busca de um(a) Engenheiro(a) Sênior de Automação de Testes para apoiar e liderar o design, desenvolvimento e manutenção da nossa infraestrutura de testes automatizados. Este profissional atuará em parceria próxima com as equipes de Desenvolvimento e DevOps para construir frameworks de automação de testes robustos e escaláveis, garantindo ciclos de entrega ágeis e altos padrões de qualidade.\nTrata-se de uma posição prática (hands-on), ideal para alguém que assume a responsabilidade pela estratégia de qualidade do produto e também apoia o desenvolvimento técnico da equipe por meio de mentoria.\nResponsabilidades\nProjetar, desenvolver e manter frameworks de testes automatizados para aplicações Web, APIs e/ou Mobile.\nApoiar e liderar a estratégia de automação de testes, incluindo decisões sobre ferramentas e definição de prioridades de cobertura de testes.\nIntegrar testes automatizados aos pipelines de CI/CD para viabilizar entregas rápidas e confiáveis.\nIdentificar lacunas na cobertura de testes e propor soluções proativas para mitigá-las.\nInvestigar e analisar falhas em testes automatizados, diferenciando defeitos reais de testes instáveis (flaky tests).\nColaborar com desenvolvedores para melhorar a testabilidade do código.\nMonitorar a saúde da suíte de testes, tempo de execução e métricas de confiabilidade.\nContribuir com iniciativas de testes de performance, carga e segurança quand…",
+      "score": 25,
+      "skills_match": [
+        "Metodologias ágeis"
+      ],
+      "lacunas": [
+        "CI/CD",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-15T15:01:45Z",
+      "ultima_vista": "2026-12-28",
+      "expirada": false
+    },
+    {
+      "id": "d3a5def5c5d54c3afe2bf6031b60ed1ad0a0b668",
+      "titulo": "Desenvolvedor .NET",
+      "empresa": "REPONTO GENTE E GESTÃO",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-net-em-sao-paulo__12277986.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-03T06:40:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Uma das principais operadoras de Saúde do Brasil\nLocal de trabalho: Zona Sul São Paulo/SP.\nFormato: Híbrido\nJornada de trabalho: Horário Comercial\n Principais atividades:\nDesenvolver, manter e evoluir funcionalidades dos sistemas SisAmil e aplicações relacionadas, garantindo aderência às especificações técnicas, regras de negócio, padrões de arquitetura e requisitos de qualidade definidos pela área;\nAtuar na análise, diagnóstico e correção de incidentes relacionados aos sistemas, APIs, integrações e rotinas do ecossistema SisAmil, contribuindo para o cumprimento dos SLAs e redução da recorrência de falhas;\nAtender requisições técnicas e melhorias de baixa e média complexidade, avaliando impacto, dependências, riscos, esforço, critérios de aceite e necessidade de alinhamento com arquitetura, segurança, infraestrutura ou áreas de negócio;\nParticipar de projetos de evolução tecnológica, regulatória e de negócio, apoiando a construção de APIs, workers, integrações, componentes sistêmicos, consultas, procedures, automações e demais artefatos necessários para a entrega da solução;\nIdentificar oportunidades de melhoria técnica e operacional nos sistemas, propondo ajustes em código, integrações, consultas, performance, rastreabilidade, automação, segurança e experiência do usuário, sempre com foco em eficiência e redução de riscos;\nDocumentar soluções, apoiar o compartilhamento de conhecimento técnic…",
+      "score": 25,
+      "skills_match": [],
+      "lacunas": [
+        ".NET"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-03T19:01:38Z",
+      "ultima_vista": "2026-12-28",
+      "expirada": false
+    },
+    {
+      "id": "edcd87e1825ac0be404a24922915917a5c56db62",
+      "titulo": "Analista Desenvolvedor Júnior",
+      "empresa": "REPONTO GENTE E GESTÃO",
+      "url": "https://www.infojobs.com.br/vaga-de-analista-desenvolvedor-junior-em-sao-paulo__12240739.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-11-23T14:09:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nRamo da empresa: Empresa de tecnologia financeira especializada em soluções para operações de crédito e serviços financeiros.\nLocal de trabalho: Vila Olímpia/SP.\nFormato: Remoto\nJornada de trabalho: Horário comercial.\n Principais atividades:\nDesenvolver e manter aplicações e APIs utilizando Python, com orientação do time técnico. \nImplementar funcionalidades e realizar correções em sistemas existentes. \nApoiar integrações com sistemas internos, parceiros e serviços externos. \nCriar e ajustar consultas e estruturas em bancos de dados relacionais. \nSeguir boas práticas de desenvolvimento, organização de código e padrões definidos pelo time. \nCriar e manter testes automatizados, com apoio de profissionais mais experientes. \nParticipar de revisões de código, recebendo feedbacks e aplicando melhorias. \nApoiar a análise de logs e a investigação de problemas em aplicações. \nUtilizar ferramentas de versionamento e participar do fluxo de desenvolvimento e publicação de aplicações. \nParticipar de refinamentos, estimativas e discussões técnicas com Produto e QA. \nContribuir para a documentação de APIs, funcionalidades e fluxos. \n\nRequisitos:\nConhecimento em Python e fundamentos de programação. \nConhecimento básico de desenvolvimento backend utilizando frameworks como Django, FastAPI ou Flask. \nConhecimento de criação e consumo de APIs REST. \nNoções de programação orientada a objetos, estruturas de dados e boas práticas…",
+      "score": 25,
+      "skills_match": [
+        "APIs REST"
+      ],
+      "lacunas": [
+        "Python",
+        "Django",
+        "Testes automatizados"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-23T15:01:36Z",
+      "ultima_vista": "2026-12-28",
+      "expirada": false
     },
     {
       "id": "58a25fd279de307759c7ece31dcccc02e29978c8",
@@ -10706,6 +10475,26 @@
       "expirada": true
     },
     {
+      "id": "d20d828e3dd74f03b302c1edf9fd5ca0b8a3c8dc",
+      "titulo": "Desenvolvedor De Sistemas - Inteligência Artificial E Automação",
+      "empresa": "DELPIM AUTOMACAO",
+      "url": "https://www.infojobs.com.br/vaga-de-desenvolvedor-sistemas-inteligencia-artificial-automacao-em-sao-paulo__12308154.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "presencial",
+      "data_publicacao": "2026-12-14T11:59:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nA Delpim, empresa de tecnologia e automação comercial, busca um profissional apaixonado por tecnologia, inteligência artificial, desenvolvimento de sistemas e inovação.\r\n\r\nBuscamos alguém com raciocínio lógico, pensamento crítico, atenção aos detalhes, curiosidade tecnológica e capacidade de transformar necessidades de negócio em soluções eficientes.\r\n\r\nMais do que simplesmente programar, esperamos um profissional que saiba investigar, questionar, propor soluções e utilizar inteligência artificial como ferramenta central de desenvolvimento.\r\n\r\nPrincipais responsabilidades:\r\n\r\nDesenvolver e evoluir sistemas utilizando ferramentas de inteligência artificial, como ChatGPT e Claude.\r\n\r\nCompreender regras de negócio e transformá-las em funcionalidades.\r\n\r\nDesenvolver novas aplicações, módulos e integrações.\r\n\r\nTrabalhar com bancos de dados, APIs e serviços em nuvem.\r\n\r\nAnalisar e melhorar continuamente a segurança, performance e arquitetura dos sistemas.\r\n\r\nRealizar testes, identificar falhas e validar implementações.\r\n\r\nDocumentar processos, regras de negócio e soluções desenvolvidas.\r\n\r\nPesquisar novas tecnologias e oportunidades de automação.\r\n\r\nAssumir progressivamente a condução de projetos com autonomia.\r\n\r\nRequisitos:\r\n\r\nConhecimento de lógica de programação e desenvolvimento de sistemas.\r\n\r\nConhecimento de bancos de dados relacionais e SQL.\r\n\r\nFamiliaridade com ferramentas de inteligência artificial aplica…",
+      "score": 15,
+      "skills_match": [
+        "SQL"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-15T01:01:19Z",
+      "ultima_vista": "2026-12-28",
+      "expirada": false
+    },
+    {
       "id": "25edb5cdf445a17fb395891f440c68d0d2e8b81f",
       "titulo": "DESENVOLVEDOR FULL STACK JR NÍVEL II",
       "empresa": "Empresa confidencial",
@@ -10743,6 +10532,24 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T13:01:43Z",
       "ultima_vista": "2026-12-14",
+      "expirada": true
+    },
+    {
+      "id": "de3d1575581cdbf8044b932a4e07bf4611509639",
+      "titulo": "AI Engineer / Forward Deployed Engineer (FDE)",
+      "empresa": "Huntin",
+      "url": "https://www.infojobs.com.br/vaga-de-ai-engineer-forward-deployed-engineer-fde-em-sao-paulo__12176355.aspx",
+      "fonte": "infojobs",
+      "local": "São Paulo - SP",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-11-01T11:34:00Z",
+      "descricao": "Veja se esta vaga combina com você\nSaiba quantos já se inscreveram\nBuscamos profissionais de engenharia que gostam de colocar soluções de IA para funcionar no mundo real: entender o problema de cada empresa, construir integrações, agentes e fluxos com modelos de linguagem e levá-los até a produção com qualidade, custo e confiabilidade. A vaga abrange AI Engineers, no time de produto, e Forward Deployed Engineers, lado a lado com os clientes.\r\n\r\nAs oportunidades são em empresas que atendemos: startups em altíssimo crescimento, com IA no centro do negócio, de machine learning e deep learning a IA generativa e agentes em produção.\r\n\r\nNão exigimos tempo mínimo de experiência nem nível específico: cada pessoa é avaliada pelas suas competências e pelo que já construiu. As empresas costumam buscar perfis mais seniores, mas profissionais em início de carreira com entregas consistentes também têm espaço.\r\n\r\nO perfil que buscamos\r\n Transformar problemas de clientes e usuários em soluções de IA viáveis, com escopo e critérios de sucesso claros.\r\n Construir agentes e aplicações com modelos de linguagem: uso de ferramentas, integrações com APIs e sistemas, RAG e revisão humana.\r\n Criar avaliações de qualidade, falhas, tempo de resposta e custo, e decidir quando a solução está pronta para produção.\r\n Operar em produção com observabilidade e segurança, diagnosticando se a falha está nos dados, no modelo, nas instruções ou na integração.\r\n Comunicar com clareza o que a solução entrega e seu…",
+      "score": 15,
+      "skills_match": [],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-11-01T13:01:38Z",
+      "ultima_vista": "2026-12-28",
       "expirada": false
     },
     {
