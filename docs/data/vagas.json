@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T07:03:02Z",
+  "atualizado_em": "2026-12-29T11:02:58Z",
   "total": 447,
   "vagas": [
     {
@@ -8567,6 +8567,27 @@
       "expirada": false
     },
     {
+      "id": "2fc491a7833e4575c053dacd231c99eebc79aaf0",
+      "titulo": "Desenvolvedor Javascript Fullstack",
+      "empresa": "Innolevels",
+      "url": "https://www.adzuna.com.br/details/6024065935?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-28T22:23:11Z",
+      "descricao": "Estamos contratando Desenvolvedor JavaScript Fullstack para projetos de transformação digital, desenvolvendo ferramentas inovadoras para entregar a melhor experiência para os usuários da plataforma de uma grande empresa. Entendemos que para essa evolução, é necessário o conhecimento em: - Desenvolver aplicações em Java usando SpringBoot e J2EE; - Criar aplicações consultando APIs desenvolvidas em Java; - Montar ambiente de integração com legados; - Conhecimento em WSDL para consumo de dados; - …",
+      "score": 30,
+      "skills_match": [
+        "JavaScript",
+        "Java"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-06T09:00:41Z",
+      "ultima_vista": "2026-12-29",
+      "expirada": false
+    },
+    {
       "id": "486725198fd713755ea9a712f7e86720ccdde4e5",
       "titulo": "Desenvolvedor Front-end",
       "empresa": "Futura Sistemas",
@@ -10011,27 +10032,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-07T01:01:01Z",
       "ultima_vista": "2026-12-03",
-      "expirada": true
-    },
-    {
-      "id": "2fc491a7833e4575c053dacd231c99eebc79aaf0",
-      "titulo": "Desenvolvedor Javascript Fullstack",
-      "empresa": "Innolevels",
-      "url": "https://www.adzuna.com.br/details/5983723413?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-30T22:13:32Z",
-      "descricao": "Estamos contratando Desenvolvedor JavaScript Fullstack para projetos de transformação digital, desenvolvendo ferramentas inovadoras para entregar a melhor experiência para os usuários da plataforma de uma grande empresa. Entendemos que para essa evolução, é necessário o conhecimento em: - Desenvolver aplicações em Java usando SpringBoot e J2EE; - Criar aplicações consultando APIs desenvolvidas em Java; - Montar ambiente de integração com legados; - Conhecimento em WSDL para consumo de dados; - …",
-      "score": 30,
-      "skills_match": [
-        "JavaScript",
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-06T09:00:41Z",
-      "ultima_vista": "2026-12-02",
       "expirada": true
     },
     {
