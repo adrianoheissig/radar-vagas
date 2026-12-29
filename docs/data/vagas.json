@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-29T03:02:42Z",
-  "total": 446,
+  "atualizado_em": "2026-12-29T03:35:57Z",
+  "total": 447,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -349,6 +349,34 @@
       "expirada": false
     },
     {
+      "id": "391637c26c32eb11855415c2ad925f3fb2194cc9",
+      "titulo": "Desenvolvedor PHP",
+      "empresa": "Peak One Dev",
+      "url": "https://www.adzuna.com.br/details/6024063164?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-28T22:22:51Z",
+      "descricao": "Welcome to Peak One In this role, you’ll be collaborating with a growthing international startup, so excellent English communication skills are a must, as the client values direct communication with our developers. Responsibilities - Utilize extensive experience in PHP to develop robust backend systems. - Convert Figma designs into pixel-perfect HTML/CSS/JS code, adhering to design specifications. - Implement frontend functionality using React, Angular, or Vue.js, contributing to a smooth user …",
+      "score": 70,
+      "skills_match": [
+        "React",
+        "Angular",
+        "HTML",
+        "CSS",
+        "Figma"
+      ],
+      "lacunas": [
+        "Vue.js",
+        "PHP",
+        "Inglês"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-06T01:00:49Z",
+      "ultima_vista": "2026-12-29",
+      "expirada": false
+    },
+    {
       "id": "0c04839bc02b6adf48b7228a0204d972e70442d3",
       "titulo": "Vaga | Software Developer Fullstack Jr",
       "empresa": "Avantti",
@@ -651,34 +679,6 @@
         "CSS"
       ],
       "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-06T01:00:49Z",
-      "ultima_vista": "2026-12-02",
-      "expirada": true
-    },
-    {
-      "id": "391637c26c32eb11855415c2ad925f3fb2194cc9",
-      "titulo": "Desenvolvedor PHP",
-      "empresa": "Peak One Dev",
-      "url": "https://www.adzuna.com.br/details/5983720604?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-30T22:13:10Z",
-      "descricao": "Welcome to Peak One In this role, you’ll be collaborating with a growthing international startup, so excellent English communication skills are a must, as the client values direct communication with our developers. Responsibilities - Utilize extensive experience in PHP to develop robust backend systems. - Convert Figma designs into pixel-perfect HTML/CSS/JS code, adhering to design specifications. - Implement frontend functionality using React, Angular, or Vue.js, contributing to a smooth user …",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "HTML",
-        "CSS",
-        "Figma"
-      ],
-      "lacunas": [
-        "Vue.js",
-        "PHP",
-        "Inglês"
-      ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T01:00:49Z",
       "ultima_vista": "2026-12-02",
@@ -1181,7 +1181,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T01:00:59Z",
-      "ultima_vista": "2026-12-25",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -1295,7 +1295,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-05T07:01:05Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -2395,7 +2395,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-13T15:01:07Z",
-      "ultima_vista": "2026-12-25",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -4632,6 +4632,30 @@
       "expirada": true
     },
     {
+      "id": "f2f848f9158bdcf2bf47c6121e453010d7c6fcf5",
+      "titulo": "Desenvolvedor(a) Full Stack Júnior / Pleno (Angular C# .NET SQL)",
+      "empresa": "GOL Linhas Aéreas",
+      "url": "https://www.adzuna.com.br/details/6024054924?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-28T22:21:49Z",
+      "descricao": "Para esta vaga, estamos em busca de profissionais com experiência como desenvolvedor. Em seu plano de voo, está prevista uma interação com P.O.s (Product Owner de TI) que atendem projetos e demandas das áreas de Backoffice (Recursos Humanos, Auditoria Interna, Compliance, Financeiro, Revenue, Faturamento e Jurídico). Responsabilidades e atribuições: - Os desafios que aguardam por você no próximo destino são: - Realizar o planejamento e execução dos cards nas sprints; - Garantir o escopo solicit…",
+      "score": 45,
+      "skills_match": [
+        "Angular",
+        "SQL"
+      ],
+      "lacunas": [
+        "C#",
+        ".NET"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-06T09:01:09Z",
+      "ultima_vista": "2026-12-29",
+      "expirada": false
+    },
+    {
       "id": "15dfb7481279bdbb18f6f443e483e78ead8add0e",
       "titulo": "Desenvolvedor Full Stack",
       "empresa": "INEX",
@@ -4990,7 +5014,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-20T19:01:11Z",
-      "ultima_vista": "2026-12-24",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -5702,30 +5726,6 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T09:00:57Z",
-      "ultima_vista": "2026-12-02",
-      "expirada": true
-    },
-    {
-      "id": "f2f848f9158bdcf2bf47c6121e453010d7c6fcf5",
-      "titulo": "Desenvolvedor(a) Full Stack Júnior / Pleno (Angular C# .NET SQL)",
-      "empresa": "GOL Linhas Aéreas",
-      "url": "https://www.adzuna.com.br/details/5983710665?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-30T22:12:03Z",
-      "descricao": "Para esta vaga, estamos em busca de profissionais com experiência como desenvolvedor. Em seu plano de voo, está prevista uma interação com P.O.s (Product Owner de TI) que atendem projetos e demandas das áreas de Backoffice (Recursos Humanos, Auditoria Interna, Compliance, Financeiro, Revenue, Faturamento e Jurídico). Responsabilidades e atribuições: - Os desafios que aguardam por você no próximo destino são: - Realizar o planejamento e execução dos cards nas sprints; - Garantir o escopo solicit…",
-      "score": 45,
-      "skills_match": [
-        "Angular",
-        "SQL"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-06T09:01:09Z",
       "ultima_vista": "2026-12-02",
       "expirada": true
     },
@@ -8393,7 +8393,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-23T07:01:11Z",
-      "ultima_vista": "2026-12-28",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -8563,6 +8563,32 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-26T13:02:05Z",
+      "ultima_vista": "2026-12-29",
+      "expirada": false
+    },
+    {
+      "id": "486725198fd713755ea9a712f7e86720ccdde4e5",
+      "titulo": "Desenvolvedor Front-end",
+      "empresa": "Futura Sistemas",
+      "url": "https://www.adzuna.com.br/details/6024065634?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-28T22:23:08Z",
+      "descricao": "Responsabilidades: Desenvolvimento e manutenção de aplicações web; Realizar a manutenção e criação de novas funcionalidades; Desenvolvimento de funcionalidades no Front-End; Desenvolvimento de APIs de integração. Requisitos: Ter 4 anos de experiência React.js, React Hooks, javascript, html, css, git. Diferenciais: - Conhecimentos em conceitos S.O.L.I.D; - Conhecimentos em Vanilla JS (es6); - Gerenciamento de estado com Redux e Context API; - Otimização de desempenho de componentes React; - Cons…",
+      "score": 30,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "lacunas": [
+        "Redux"
+      ],
+      "experiencia_exigida": 4,
+      "data_coleta": "2026-10-06T09:00:57Z",
       "ultima_vista": "2026-12-29",
       "expirada": false
     },
@@ -8935,7 +8961,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-02T19:01:07Z",
-      "ultima_vista": "2026-12-25",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -8976,6 +9002,26 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-27T23:44:39Z",
       "ultima_vista": "2026-12-22",
+      "expirada": false
+    },
+    {
+      "id": "44f79c0dd039083d59054da25e63ffd21893e240",
+      "titulo": "217 - Desenvolvedor(a) Front End | React Native - Android e IOS",
+      "empresa": "Develcode Informatica",
+      "url": "https://www.adzuna.com.br/details/6012627914?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Piqueri, Zona Norte",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-20T14:03:24Z",
+      "descricao": "Muito prazer, nós somos as pessoas da Develcode! Somos uma empresa de tecnologia com mais de uma década de história, reconhecida como GPTW (Great Place to Work), e movida por um propósito: entregar soluções de software inovadoras que transformam negócios e pessoas . Aqui, valorizamos a inovação , a colaboração e o comprometimento , cultivando um ambiente de trabalho seguro, desafiador e humano , que incentiva o crescimento contínuo dos nossos colaboradores e valoriza a autenticidade de cada pes…",
+      "score": 30,
+      "skills_match": [],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-12-29T03:34:07Z",
+      "ultima_vista": "2026-12-29",
       "expirada": false
     },
     {
@@ -9985,32 +10031,6 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-06T09:00:41Z",
-      "ultima_vista": "2026-12-02",
-      "expirada": true
-    },
-    {
-      "id": "486725198fd713755ea9a712f7e86720ccdde4e5",
-      "titulo": "Desenvolvedor Front-end",
-      "empresa": "Futura Sistemas",
-      "url": "https://www.adzuna.com.br/details/5983723111?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-30T22:13:30Z",
-      "descricao": "Responsabilidades: Desenvolvimento e manutenção de aplicações web; Realizar a manutenção e criação de novas funcionalidades; Desenvolvimento de funcionalidades no Front-End; Desenvolvimento de APIs de integração. Requisitos: Ter 4 anos de experiência React.js, React Hooks, javascript, html, css, git. Diferenciais: - Conhecimentos em conceitos S.O.L.I.D; - Conhecimentos em Vanilla JS (es6); - Gerenciamento de estado com Redux e Context API; - Otimização de desempenho de componentes React; - Cons…",
-      "score": 30,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Git"
-      ],
-      "lacunas": [
-        "Redux"
-      ],
-      "experiencia_exigida": 4,
-      "data_coleta": "2026-10-06T09:00:57Z",
       "ultima_vista": "2026-12-02",
       "expirada": true
     },
