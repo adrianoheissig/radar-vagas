@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T03:35:57Z",
+  "atualizado_em": "2026-12-29T07:03:02Z",
   "total": 447,
   "vagas": [
     {
@@ -349,6 +349,30 @@
       "expirada": false
     },
     {
+      "id": "54445c7ebb6a4125983a3cb5bd3d680369ab4e24",
+      "titulo": "Desenvolvedor Front-end Pleno",
+      "empresa": "Innolevels",
+      "url": "https://www.adzuna.com.br/details/6024064149?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-28T22:22:58Z",
+      "descricao": "Estamos contratando Desenvolvedor Front-end Pleno para projetos de transformação digital, desenvolvendo ferramentas inovadoras para entregar a melhor experiência para os usuários da plataforma de uma grande empresa. Entendemos que para essa evolução, é necessário o conhecimento em: - Angular e/ou React; - HTML; - CSS; - Javascript. Atuação 100% remota. Tem interesse? “Grandes coisas em termos de negócios nunca são feitas por uma pessoa. São feitas por uma equipe de pessoas” Tipo de vaga: Tempo …",
+      "score": 70,
+      "skills_match": [
+        "React",
+        "Angular",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-06T01:00:49Z",
+      "ultima_vista": "2026-12-29",
+      "expirada": false
+    },
+    {
       "id": "391637c26c32eb11855415c2ad925f3fb2194cc9",
       "titulo": "Desenvolvedor PHP",
       "empresa": "Peak One Dev",
@@ -658,30 +682,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-12-06T18:38:34Z",
       "ultima_vista": "2026-12-10",
-      "expirada": true
-    },
-    {
-      "id": "54445c7ebb6a4125983a3cb5bd3d680369ab4e24",
-      "titulo": "Desenvolvedor Front-end Pleno",
-      "empresa": "Innolevels",
-      "url": "https://www.adzuna.com.br/details/5983721570?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-11-30T22:13:18Z",
-      "descricao": "Estamos contratando Desenvolvedor Front-end Pleno para projetos de transformação digital, desenvolvendo ferramentas inovadoras para entregar a melhor experiência para os usuários da plataforma de uma grande empresa. Entendemos que para essa evolução, é necessário o conhecimento em: - Angular e/ou React; - HTML; - CSS; - Javascript. Atuação 100% remota. Tem interesse? “Grandes coisas em termos de negócios nunca são feitas por uma pessoa. São feitas por uma equipe de pessoas” Tipo de vaga: Tempo …",
-      "score": 70,
-      "skills_match": [
-        "React",
-        "Angular",
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-06T01:00:49Z",
-      "ultima_vista": "2026-12-02",
       "expirada": true
     },
     {
@@ -4632,6 +4632,26 @@
       "expirada": true
     },
     {
+      "id": "dae9851889c6aaf5d67b9220a6c9b268bc0df49a",
+      "titulo": "Desenvolvedor Front End - Angular",
+      "empresa": "Itaú",
+      "url": "https://www.adzuna.com.br/details/6024066031?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-28T22:23:11Z",
+      "descricao": "Vem construir a área de tecnologia Itaú_ Somos o Maior banco da América Latina, a marca mais valiosa do Brasil e a segunda melhor empresa para trabalhar segundo o ranking da Great Place to Work US 2021, estamos presentes em 18 países impactando diariamente mais de 55 milhões de clientes através dos nossos produtos e soluções. Queremos ser uma empresa onde pessoas de todos os gêneros, raça, idade, orientação sexual e com deficiência escolham para se desenvolver, com diversidade em clientes, tecn…",
+      "score": 45,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-06T09:00:57Z",
+      "ultima_vista": "2026-12-29",
+      "expirada": false
+    },
+    {
       "id": "f2f848f9158bdcf2bf47c6121e453010d7c6fcf5",
       "titulo": "Desenvolvedor(a) Full Stack Júnior / Pleno (Angular C# .NET SQL)",
       "empresa": "GOL Linhas Aéreas",
@@ -5706,26 +5726,6 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T21:01:14Z",
-      "ultima_vista": "2026-12-02",
-      "expirada": true
-    },
-    {
-      "id": "dae9851889c6aaf5d67b9220a6c9b268bc0df49a",
-      "titulo": "Desenvolvedor Front End - Angular",
-      "empresa": "Itaú",
-      "url": "https://www.adzuna.com.br/details/5983723508?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-11-30T22:13:33Z",
-      "descricao": "Vem construir a área de tecnologia Itaú_ Somos o Maior banco da América Latina, a marca mais valiosa do Brasil e a segunda melhor empresa para trabalhar segundo o ranking da Great Place to Work US 2021, estamos presentes em 18 países impactando diariamente mais de 55 milhões de clientes através dos nossos produtos e soluções. Queremos ser uma empresa onde pessoas de todos os gêneros, raça, idade, orientação sexual e com deficiência escolham para se desenvolver, com diversidade em clientes, tecn…",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-06T09:00:57Z",
       "ultima_vista": "2026-12-02",
       "expirada": true
     },
