@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T17:35:38Z",
+  "atualizado_em": "2026-12-30T19:02:53Z",
   "total": 446,
   "vagas": [
     {
@@ -4611,6 +4611,26 @@
       "expirada": true
     },
     {
+      "id": "b6a2f82fba4e3663d1576fe36829165dd8e81551",
+      "titulo": "Pessoa Desenvolvedora Front-end (Angular)",
+      "empresa": "Mjv Innovation",
+      "url": "https://www.adzuna.com.br/details/6025824344?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-30T14:28:20Z",
+      "descricao": "Sobre a MJV Ser MJVer é estar em um dos melhores lugares para trabalhar. Acreditamos que a evolução começa de dentro para fora — por isso, promovemos um ambiente colaborativo, acolhedor, plural e com forte senso de pertencimento. Aqui, conquistas e crescimento acontecem em conjunto, com autonomia, criatividade e inovação. Somos MJV! Sobre o Projeto Você atuará em um projeto estratégico para uma instituição financeira de grande porte e referência no mercado nacional e internacional. A solução…",
+      "score": 45,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-22T23:01:00Z",
+      "ultima_vista": "2026-12-30",
+      "expirada": false
+    },
+    {
       "id": "a91551db45deeee53791a26136102135d6979fec",
       "titulo": "Developer Fullstack.Net Angular",
       "empresa": "",
@@ -5138,26 +5158,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-21T03:01:06Z",
       "ultima_vista": "2026-12-17",
-      "expirada": false
-    },
-    {
-      "id": "b6a2f82fba4e3663d1576fe36829165dd8e81551",
-      "titulo": "Pessoa Desenvolvedora Front-end (Angular)",
-      "empresa": "MJV Innovation",
-      "url": "https://www.adzuna.com.br/details/6004395294?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-14T22:16:35Z",
-      "descricao": "Sobre a MJV Ser MJVer é estar em um dos melhores lugares para trabalhar. Acreditamos que a evolução começa de dentro para fora — por isso, promovemos um ambiente colaborativo, acolhedor, plural e com forte senso de pertencimento. Aqui, conquistas e crescimento acontecem em conjunto, com autonomia, criatividade e inovação. Somos MJV! Sobre o Projeto Sobre a Área A área é responsável pelo desenvolvimento e sustentação de aplicações corporativas que apoiam produtos financeiros, serviços digitais e…",
-      "score": 45,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-22T23:01:00Z",
-      "ultima_vista": "2026-12-16",
       "expirada": false
     },
     {
