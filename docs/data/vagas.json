@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T01:03:01Z",
+  "atualizado_em": "2026-12-31T01:38:03Z",
   "total": 443,
   "vagas": [
     {
@@ -2150,6 +2150,46 @@
       "expirada": true
     },
     {
+      "id": "0b655f628448ffd5824ad7cfaf8efc25f4685983",
+      "titulo": "Angular Developer / Rd - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/6025990852?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Nova Iguaçu, Estado do Rio de Janeiro",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-30T22:25:29Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. We are looking for outstanding Angular Developers to join BairesDev’s Research & Development Team (R&D). Our R&D team is the essential part of our technology solutions tha…",
+      "score": 55,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-08T03:00:59Z",
+      "ultima_vista": "2026-12-31",
+      "expirada": false
+    },
+    {
+      "id": "9b071cce343b7e4767b7c203aa632acf20b4aa05",
+      "titulo": "Junior Angular Developer / Rd - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/6025990866?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Nova Iguaçu, Estado do Rio de Janeiro",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-30T22:25:29Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. We are looking for outstanding Junior Angular Developers to join BairesDev’s Research & Development Team (R&D). Our R&D team is the essential part of our technology soluti…",
+      "score": 55,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-08T03:00:59Z",
+      "ultima_vista": "2026-12-31",
+      "expirada": false
+    },
+    {
       "id": "f024511a8469dac79f5dfcaff7cdae79561f05e6",
       "titulo": "Analista Desenvolvedor Java Pl",
       "empresa": "",
@@ -2167,7 +2207,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -3379,46 +3419,6 @@
       "expirada": true
     },
     {
-      "id": "0b655f628448ffd5824ad7cfaf8efc25f4685983",
-      "titulo": "Angular Developer / Rd - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5986990054?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Nova Iguaçu, Estado do Rio de Janeiro",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-02T22:14:23Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. We are looking for outstanding Angular Developers to join BairesDev’s Research & Development Team (R&D). Our R&D team is the essential part of our technology solutions tha…",
-      "score": 55,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-08T03:00:59Z",
-      "ultima_vista": "2026-12-04",
-      "expirada": true
-    },
-    {
-      "id": "9b071cce343b7e4767b7c203aa632acf20b4aa05",
-      "titulo": "Junior Angular Developer / Rd - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5986989992?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Nova Iguaçu, Estado do Rio de Janeiro",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-02T22:14:23Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. We are looking for outstanding Junior Angular Developers to join BairesDev’s Research & Development Team (R&D). Our R&D team is the essential part of our technology soluti…",
-      "score": 55,
-      "skills_match": [
-        "Angular"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-08T03:00:59Z",
-      "ultima_vista": "2026-12-04",
-      "expirada": true
-    },
-    {
       "id": "f12b75bd18203ab658901d827549dcdca33ad5bb",
       "titulo": "Desenvolvedor de Sistemas Fullstack Java e React | Crédito 2 | CSC (remoto)",
       "empresa": "Cresol",
@@ -3436,7 +3436,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-02T19:01:12Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -4137,7 +4137,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -4185,7 +4185,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-25T07:00:44Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -4551,6 +4551,31 @@
       "data_coleta": "2026-09-14T20:32:40Z",
       "ultima_vista": "2026-12-04",
       "expirada": true
+    },
+    {
+      "id": "7675ba2ad5efad076ebeddf6c930faa4fbe4f1bb",
+      "titulo": "Desenvolvedor(a) Full Stack",
+      "empresa": "Avanade",
+      "url": "https://www.adzuna.com.br/details/6025997057?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-30T22:26:49Z",
+      "descricao": "Job Description Estamos em busca de um(a) Desenvolvedor(a) Full Stack, com experiência em.Net e React. Aqui, você terá a oportunidade de aprimorar suas habilidades com C#,.NET, React, TypeScript e Azure DevOps, além de trabalhar em um ambiente colaborativo e inovador. Bem-vindo ao universo do desenvolvimento FullStack! Aqui você construirá e automatizará funcionalidades empresariais, modelando soluções complexas e potencializando sistemas de grande escala. Você será parte essencial no desenvolv…",
+      "score": 45,
+      "skills_match": [
+        "React",
+        "TypeScript"
+      ],
+      "lacunas": [
+        "C#",
+        ".NET",
+        "Azure"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-08T03:01:08Z",
+      "ultima_vista": "2026-12-31",
+      "expirada": false
     },
     {
       "id": "b6a2f82fba4e3663d1576fe36829165dd8e81551",
@@ -5579,31 +5604,6 @@
       "expirada": true
     },
     {
-      "id": "7675ba2ad5efad076ebeddf6c930faa4fbe4f1bb",
-      "titulo": "Desenvolvedor(a) Full Stack",
-      "empresa": "Avanade",
-      "url": "https://www.adzuna.com.br/details/5986997960?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-02T22:15:35Z",
-      "descricao": "Job Description Estamos em busca de um(a) Desenvolvedor(a) Full Stack, com experiência em.Net e React. Aqui, você terá a oportunidade de aprimorar suas habilidades com C#,.NET, React, TypeScript e Azure DevOps, além de trabalhar em um ambiente colaborativo e inovador. Bem-vindo ao universo do desenvolvimento FullStack! Aqui você construirá e automatizará funcionalidades empresariais, modelando soluções complexas e potencializando sistemas de grande escala. Você será parte essencial no desenvolv…",
-      "score": 45,
-      "skills_match": [
-        "React",
-        "TypeScript"
-      ],
-      "lacunas": [
-        "C#",
-        ".NET",
-        "Azure"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-08T03:01:08Z",
-      "ultima_vista": "2026-12-04",
-      "expirada": true
-    },
-    {
       "id": "c99d26ce759136e6e33c92522593da1fa1cdadb3",
       "titulo": "Desenvolvedor Fullstack - SP",
       "empresa": "Innolevels",
@@ -6105,6 +6105,138 @@
       "expirada": true
     },
     {
+      "id": "70445b206a013c57e82d0a2e567c2689c1625bd5",
+      "titulo": "Desenvolvedor(a) Web Full Stack",
+      "empresa": "YO Digital Midia",
+      "url": "https://www.adzuna.com.br/details/6026001039?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-30T22:27:21Z",
+      "descricao": "Construção de plataformas web no geral, podendo ou não ter integração com APIs externas. Construção de APIs próprias. Construção de LPs estáticas e dinâmicas. Requisitos Conhecimento com PHP, Laravel, React, Javascript, Style Component, AWS, Git, Npm, MySQL, HTML e CSS. Desejável Inglês Benefícios Férias Remuneradas Dayoff",
+      "score": 40,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "MySQL",
+        "Git"
+      ],
+      "lacunas": [
+        "PHP",
+        "Laravel",
+        "AWS",
+        "Inglês"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-08T05:00:50Z",
+      "ultima_vista": "2026-12-31",
+      "expirada": false
+    },
+    {
+      "id": "47146ca74bcc5a7a06dae3264b56e768f80920aa",
+      "titulo": "Desenvolvedor Frontend React Jr",
+      "empresa": "FASTERS SOLUCOES EM TI LTDA",
+      "url": "https://www.adzuna.com.br/details/6026000718?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-30T22:27:19Z",
+      "descricao": "A Fasters está procurando gente talentosa para formar um time que irá atuar no time de Desenvolvimento. Irá fazer parte de um ambiente voltado para inovação e irá participar ativamente no crescimento do projeto. Buscamos um profissional com boa comunicação, que tenha facilidade de se relacionar com pessoas e que esteja constantemente se atualizando em busca de novos conhecimentos da área. Essa vaga se destina para todo o Brasil :) - 100% Home Office Conhecimento necessario: Javascript, html5, C…",
+      "score": 40,
+      "skills_match": [
+        "React",
+        "JavaScript",
+        "HTML"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-08T05:00:50Z",
+      "ultima_vista": "2026-12-31",
+      "expirada": false
+    },
+    {
+      "id": "0e6864270fc6d2e998dae980bcf93002ee7ada65",
+      "titulo": "React Native Developer - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/6025990856?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Nova Iguaçu, Estado do Rio de Janeiro",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-30T22:25:29Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. React Native Developer at BairesDev Being a React Native Developer in our Development Team is just like being a full-time problem solver. We expect your abilities to be a …",
+      "score": 40,
+      "skills_match": [],
+      "lacunas": [
+        "React Native"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-24T01:00:55Z",
+      "ultima_vista": "2026-12-31",
+      "expirada": false
+    },
+    {
+      "id": "7fa3346baa2c8a35da705749c08cbf75a91b8190",
+      "titulo": "Junior/midlevel React Developer - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/6025990744?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Teresina, Piaui",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-30T22:25:27Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. Being a Junior/MidLevel React Developer in our Development Team is just like being a full-time problem solver. We expect your abilities to be a combination of experience, …",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-14T23:49:20Z",
+      "ultima_vista": "2026-12-31",
+      "expirada": false
+    },
+    {
+      "id": "336d63ee842f8123b99bcbcef8a0a438854cb7d9",
+      "titulo": "React Developer - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/6025990707?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Salvador, Bahia",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-30T22:25:26Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. React Developer at BairesDev Being a React Senior Developer in our Development Team is just like being a full-time problem solver. We expect your abilities to be a combina…",
+      "score": 40,
+      "skills_match": [
+        "React"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-08T05:00:56Z",
+      "ultima_vista": "2026-12-31",
+      "expirada": false
+    },
+    {
+      "id": "2006ddcd3bccec17740d48e1e5c2df4532c733b5",
+      "titulo": "Typescript Developer - Remote Work",
+      "empresa": "BairesDev",
+      "url": "https://www.adzuna.com.br/details/6025990127?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "Ribeirão Preto, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-30T22:25:16Z",
+      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. We are looking for TypeScript Developers to join our Development team and participate in different projects made up of multicultural teams distributed throughout the world…",
+      "score": 40,
+      "skills_match": [
+        "TypeScript"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-09-16T23:37:08Z",
+      "ultima_vista": "2026-12-31",
+      "expirada": false
+    },
+    {
       "id": "990f84524f9b1888c2f051d7227c8d8b943e29c2",
       "titulo": "Desenvolvedores .Net/React",
       "empresa": "",
@@ -6129,7 +6261,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -6152,7 +6284,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T23:49:17Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -6248,7 +6380,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -6316,7 +6448,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -6421,26 +6553,6 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-10-07T03:00:54Z",
       "ultima_vista": "2026-12-30",
-      "expirada": false
-    },
-    {
-      "id": "2006ddcd3bccec17740d48e1e5c2df4532c733b5",
-      "titulo": "Typescript Developer - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/6024893291?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Curitiba, Paraná",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-29T22:22:22Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. We are looking for TypeScript Developers to join our Development team and participate in different projects made up of multicultural teams distributed throughout the world…",
-      "score": 40,
-      "skills_match": [
-        "TypeScript"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-16T23:37:08Z",
-      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -6575,26 +6687,6 @@
       "expirada": false
     },
     {
-      "id": "7fa3346baa2c8a35da705749c08cbf75a91b8190",
-      "titulo": "Junior/midlevel React Developer - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/6019233223?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Salvador, Bahia",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-23T22:23:48Z",
-      "descricao": "Who We are BairesDev is proud to be the fastest-growing company in America. With people in five continents and world-class clients, we are only as strong as the multicultural teams at the heart of our business. To consistently deliver the highest quality solutions to our clients, we only hire the Top 1% of the best talents and nurture their professional growth on exciting projects. Junior/MidLevel React Developer at BairesDev Being a Junior/MidLevel React Developer in our Development Team is li…",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-14T23:49:20Z",
-      "ultima_vista": "2026-12-25",
-      "expirada": false
-    },
-    {
       "id": "01acac7bf620f843f2b1742f72e710ad1933e1e3",
       "titulo": "Junior React Native Developer - Remote Work",
       "empresa": "BairesDev",
@@ -6658,26 +6750,6 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2026-12-24",
-      "expirada": false
-    },
-    {
-      "id": "0e6864270fc6d2e998dae980bcf93002ee7ada65",
-      "titulo": "React Native Developer - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/6017647557?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Jaboatão dos Guararapes, Pernambuco",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-22T22:20:11Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. React Native Developer at BairesDev Being a React Native Developer in our Development Team is just like being a full-time problem solver. We expect your abilities to be a …",
-      "score": 40,
-      "skills_match": [],
-      "lacunas": [
-        "React Native"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-09-24T01:00:55Z",
       "ultima_vista": "2026-12-24",
       "expirada": false
     },
@@ -6785,7 +6857,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-19T19:00:46Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -6809,7 +6881,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-20T05:00:43Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -7131,7 +7203,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-15T09:01:02Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -7722,78 +7794,6 @@
       "expirada": false
     },
     {
-      "id": "70445b206a013c57e82d0a2e567c2689c1625bd5",
-      "titulo": "Desenvolvedor(a) Web Full Stack",
-      "empresa": "YO Digital Midia",
-      "url": "https://www.adzuna.com.br/details/5987002082?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-02T22:16:08Z",
-      "descricao": "Construção de plataformas web no geral, podendo ou não ter integração com APIs externas. Construção de APIs próprias. Construção de LPs estáticas e dinâmicas. Requisitos Conhecimento com PHP, Laravel, React, Javascript, Style Component, AWS, Git, Npm, MySQL, HTML e CSS. Desejável Inglês Benefícios Férias Remuneradas Dayoff",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "MySQL",
-        "Git"
-      ],
-      "lacunas": [
-        "PHP",
-        "Laravel",
-        "AWS",
-        "Inglês"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-08T05:00:50Z",
-      "ultima_vista": "2026-12-04",
-      "expirada": true
-    },
-    {
-      "id": "47146ca74bcc5a7a06dae3264b56e768f80920aa",
-      "titulo": "Desenvolvedor Frontend React Jr",
-      "empresa": "FASTERS SOLUCOES EM TI LTDA",
-      "url": "https://www.adzuna.com.br/details/5987001734?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-02T22:16:06Z",
-      "descricao": "A Fasters está procurando gente talentosa para formar um time que irá atuar no time de Desenvolvimento. Irá fazer parte de um ambiente voltado para inovação e irá participar ativamente no crescimento do projeto. Buscamos um profissional com boa comunicação, que tenha facilidade de se relacionar com pessoas e que esteja constantemente se atualizando em busca de novos conhecimentos da área. Essa vaga se destina para todo o Brasil :) - 100% Home Office Conhecimento necessario: Javascript, html5, C…",
-      "score": 40,
-      "skills_match": [
-        "React",
-        "JavaScript",
-        "HTML"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-08T05:00:50Z",
-      "ultima_vista": "2026-12-04",
-      "expirada": true
-    },
-    {
-      "id": "336d63ee842f8123b99bcbcef8a0a438854cb7d9",
-      "titulo": "React Developer - Remote Work",
-      "empresa": "BairesDev",
-      "url": "https://www.adzuna.com.br/details/5986989746?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "Salvador, Bahia",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-02T22:14:21Z",
-      "descricao": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000 team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. React Developer at BairesDev Being a React Senior Developer in our Development Team is just like being a full-time problem solver. We expect your abilities to be a combina…",
-      "score": 40,
-      "skills_match": [
-        "React"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-08T05:00:56Z",
-      "ultima_vista": "2026-12-04",
-      "expirada": true
-    },
-    {
       "id": "1e4f870912918c1436b491e561aebf33de14d1ce",
       "titulo": "Golang React Developer - Remote, Latin America",
       "empresa": "Bluelight Consulting",
@@ -7812,7 +7812,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-05T18:44:10Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -8258,6 +8258,32 @@
       "expirada": true
     },
     {
+      "id": "c37a70cb195c5a74e6d0a1b7275b0b417f8daf5f",
+      "titulo": "Desenvolvedor Web - Sao Paulo",
+      "empresa": "OEmprego - Vagas Brasil",
+      "url": "https://www.adzuna.com.br/details/6025998249?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "remoto",
+      "data_publicacao": "2026-12-30T22:27:00Z",
+      "descricao": "Estamos em busca de Desenvolvedor(a) Web para se juntar ao time! Responsabilidades: - Atuar na área de web, para realizar desenvolvimento de novos projetos/ferramentas e manutenção nos existentes; - Desenvolver funcionalidades em sites e lojas virtuais (plataformas: loja integrada e nuvem shop). Horário de trabalho: De segunda a sexta das 09:00 às 18:00. Formato: Home Office (Remoto) Requisitos: - É necessário ter conhecimento intermediário/avançado em PHP, MySQL, GIT, HTML5, CSS3, Javascript, …",
+      "score": 35,
+      "skills_match": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "MySQL",
+        "Git"
+      ],
+      "lacunas": [
+        "PHP"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-08T03:01:08Z",
+      "ultima_vista": "2026-12-31",
+      "expirada": false
+    },
+    {
       "id": "0e714c21e65ca523e18a0d2391d40d1713ad6c24",
       "titulo": "Desenvolvedor Back-end Nodejs Junior (Remoto)",
       "empresa": "JBQ Global",
@@ -8296,7 +8322,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-25T01:12:19Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -8426,32 +8452,6 @@
       "expirada": true
     },
     {
-      "id": "c37a70cb195c5a74e6d0a1b7275b0b417f8daf5f",
-      "titulo": "Desenvolvedor Web - Sao Paulo",
-      "empresa": "OEmprego - Vagas Brasil",
-      "url": "https://www.adzuna.com.br/details/5986999177?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "remoto",
-      "data_publicacao": "2026-12-02T22:15:45Z",
-      "descricao": "Estamos em busca de Desenvolvedor(a) Web para se juntar ao time! Responsabilidades: - Atuar na área de web, para realizar desenvolvimento de novos projetos/ferramentas e manutenção nos existentes; - Desenvolver funcionalidades em sites e lojas virtuais (plataformas: loja integrada e nuvem shop). Horário de trabalho: De segunda a sexta das 09:00 às 18:00. Formato: Home Office (Remoto) Requisitos: - É necessário ter conhecimento intermediário/avançado em PHP, MySQL, GIT, HTML5, CSS3, Javascript, …",
-      "score": 35,
-      "skills_match": [
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "MySQL",
-        "Git"
-      ],
-      "lacunas": [
-        "PHP"
-      ],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-08T03:01:08Z",
-      "ultima_vista": "2026-12-04",
-      "expirada": true
-    },
-    {
       "id": "0136fec71485c436d83262d791bf1cdbdcd5c5cc",
       "titulo": "Dobrador - AÇO INOX",
       "empresa": "A INOX INDUSTRIA E COMERCIO LTDA",
@@ -8552,7 +8552,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -8618,7 +8618,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
@@ -8641,7 +8641,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2026-12-30",
+      "ultima_vista": "2026-12-31",
       "expirada": false
     },
     {
