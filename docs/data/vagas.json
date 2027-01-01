@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2027-01-01T01:52:39Z",
-  "total": 442,
+  "atualizado_em": "2027-01-01T05:02:41Z",
+  "total": 443,
   "vagas": [
     {
       "id": "178a792c231db2dc9af805af1976427ea879419a",
@@ -2129,6 +2129,27 @@
       "expirada": true
     },
     {
+      "id": "b07923dea13a5a873cd918edd2a0e1fd505ae1b7",
+      "titulo": "Desenvolvedor(a) Fullstack Pleno - Java & React (Híbrido)",
+      "empresa": "Beyond",
+      "url": "https://www.adzuna.com.br/details/6026705894?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "hibrido",
+      "data_publicacao": "2026-12-31T14:39:51Z",
+      "descricao": "Descrição Na Beyond Soluções, acreditamos que pessoas são o centro de toda grande transformação.Não enxergamos talentos como simples recursos, mas como profissionais reais, com histórias, ambições e potencial para ir além. Atuamos há mais de 8 anos no mercado, oferecendo Outsourcing 2.0, consultoria tech e squads de alta performance, com forte presença no setor financeiro. Somos movidos por inovação, qualidade e um compromisso genuíno com quem veste a camisa junto com a gente. Nosso compromisso…",
+      "score": 55,
+      "skills_match": [
+        "React",
+        "Java"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-15T17:00:44Z",
+      "ultima_vista": "2027-01-01",
+      "expirada": false
+    },
+    {
       "id": "bcb0d61271dff343602f51fd9661041c34a7db7e",
       "titulo": "Pessoa Desenvolvedora Front End Iii Remoto",
       "empresa": "NAVA - Technology for Business",
@@ -3377,27 +3398,6 @@
       "expirada": true
     },
     {
-      "id": "b07923dea13a5a873cd918edd2a0e1fd505ae1b7",
-      "titulo": "Desenvolvedor(a) Fullstack Pleno - Java & React (Híbrido)",
-      "empresa": "Beyond",
-      "url": "https://www.adzuna.com.br/details/5988307676?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "hibrido",
-      "data_publicacao": "2026-12-03T14:12:15Z",
-      "descricao": "Descrição Na Beyond Soluções, acreditamos que pessoas são o centro de toda grande transformação.Não enxergamos talentos como simples recursos, mas como profissionais reais, com histórias, ambições e potencial para ir além. Atuamos há mais de 8 anos no mercado, oferecendo Outsourcing 2.0, consultoria tech e squads de alta performance, com forte presença no setor financeiro. Somos movidos por inovação, qualidade e um compromisso genuíno com quem veste a camisa junto com a gente. Nosso compromisso…",
-      "score": 55,
-      "skills_match": [
-        "React",
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-15T17:00:44Z",
-      "ultima_vista": "2026-12-18",
-      "expirada": false
-    },
-    {
       "id": "f12b75bd18203ab658901d827549dcdca33ad5bb",
       "titulo": "Desenvolvedor de Sistemas Fullstack Java e React | Crédito 2 | CSC (remoto)",
       "empresa": "Cresol",
@@ -4534,6 +4534,29 @@
       "data_coleta": "2026-09-14T20:32:40Z",
       "ultima_vista": "2026-12-04",
       "expirada": true
+    },
+    {
+      "id": "4ca7768f257dda88bc67fdc9c4042550c9cc5259",
+      "titulo": "Desenvolvedor(A) Fullstack (.Net Angular) Pleno",
+      "empresa": "Nava",
+      "url": "https://www.adzuna.com.br/details/6026507446?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-31T09:58:26Z",
+      "descricao": "A Nava está buscando Pessoa Desenvolvedor(a) Fullstack (.NET Angular) Pleno previsão para Janeiro e Fevereiro de Nesta posição, você terá o desafio de desenvolver e evoluir aplicações web e APIs robustas, garantindo performance, escalabilidade e qualidade das entregas. Atuará na construção de soluções utilizando Angular e . NET (C#), participando de todo o ciclo de desenvolvimento e contribuindo para a modernização de sistemas em um ambiente que exige segurança, confiabilidade e eficiência, e…",
+      "score": 45,
+      "skills_match": [
+        "Angular"
+      ],
+      "lacunas": [
+        "C#",
+        ".NET"
+      ],
+      "experiencia_exigida": null,
+      "data_coleta": "2027-01-01T05:00:38Z",
+      "ultima_vista": "2027-01-01",
+      "expirada": false
     },
     {
       "id": "7675ba2ad5efad076ebeddf6c930faa4fbe4f1bb",
@@ -8471,6 +8494,26 @@
       "expirada": false
     },
     {
+      "id": "0eae0ac6156ebebbf2ddebd4d0c606d7ce08dd21",
+      "titulo": "Desenvolvedor(a) Java",
+      "empresa": "IBM",
+      "url": "https://www.adzuna.com.br/details/6027028962?utm_medium=api&utm_source=267e525f",
+      "fonte": "adzuna",
+      "local": "São Paulo, Estado de São Paulo",
+      "modalidade": "indefinido",
+      "data_publicacao": "2026-12-31T22:25:10Z",
+      "descricao": "Introduction Have you ever thought about making history in the customer service area of the world's largest technology consulting company? Diversity is not just a strategic priority, it is part of our set of values. We believe that valuing diversity allows us to see differences as an opportunity instead of barriers, ensuring conditions for the full development of our professionals and, also, for society. Your Role and Responsibilities Nesta função, você trabalhará em nosso IBM Client Innovation…",
+      "score": 30,
+      "skills_match": [
+        "Java"
+      ],
+      "lacunas": [],
+      "experiencia_exigida": null,
+      "data_coleta": "2026-10-09T09:01:07Z",
+      "ultima_vista": "2027-01-01",
+      "expirada": false
+    },
+    {
       "id": "50a3b770ff0f5603072a5313d8944b609a4a25c7",
       "titulo": "Desenvolvedor Back End Pleno (Java)",
       "empresa": "GREEN NET INSTITUICAO DE PAGAMENTO LTDA",
@@ -9827,26 +9870,6 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-09T07:00:56Z",
-      "ultima_vista": "2026-12-05",
-      "expirada": true
-    },
-    {
-      "id": "0eae0ac6156ebebbf2ddebd4d0c606d7ce08dd21",
-      "titulo": "Desenvolvedor(a) Java",
-      "empresa": "IBM",
-      "url": "https://www.adzuna.com.br/details/5988848249?utm_medium=api&utm_source=267e525f",
-      "fonte": "adzuna",
-      "local": "São Paulo, Estado de São Paulo",
-      "modalidade": "indefinido",
-      "data_publicacao": "2026-12-03T22:16:22Z",
-      "descricao": "Introduction Have you ever thought about making history in the customer service area of the world's largest technology consulting company? Diversity is not just a strategic priority, it is part of our set of values. We believe that valuing diversity allows us to see differences as an opportunity instead of barriers, ensuring conditions for the full development of our professionals and, also, for society. Your Role and Responsibilities Nesta função, você trabalhará em nosso IBM Client Innovation…",
-      "score": 30,
-      "skills_match": [
-        "Java"
-      ],
-      "lacunas": [],
-      "experiencia_exigida": null,
-      "data_coleta": "2026-10-09T09:01:07Z",
       "ultima_vista": "2026-12-05",
       "expirada": true
     },
