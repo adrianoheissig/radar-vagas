@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T19:03:01Z",
+  "atualizado_em": "2027-01-02T01:02:42Z",
   "total": 445,
   "vagas": [
     {
@@ -128,7 +128,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-03T19:01:38Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -179,7 +179,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-09T01:01:11Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -827,7 +827,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-10-27T15:01:29Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -918,7 +918,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-10-08T15:01:36Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -1056,7 +1056,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-17T19:01:39Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -1126,7 +1126,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-09T01:01:11Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -1392,7 +1392,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T01:00:59Z",
       "ultima_vista": "2026-12-18",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "b3432f8acad06ef63063374c7f22975423237ef9",
@@ -1418,7 +1418,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-12-16T13:01:31Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -1472,7 +1472,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-12-15T15:01:36Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -1499,7 +1499,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-12-15T15:01:36Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -1757,7 +1757,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-11-23T15:01:36Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -1900,7 +1900,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-19T13:01:34Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -2083,7 +2083,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-11T19:01:31Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -2254,7 +2254,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -2691,7 +2691,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T01:00:59Z",
       "ultima_vista": "2026-12-18",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "f52b54e1b1d3e334886127ad7ca1883545ff332f",
@@ -2764,7 +2764,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T11:01:03Z",
       "ultima_vista": "2026-12-18",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "d7bf499e2f4a1ea016b9b9c20d7f7961340fb36b",
@@ -3307,7 +3307,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-07T21:01:52Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -3777,7 +3777,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-13T15:01:44Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -4077,7 +4077,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-09T01:01:19Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -4123,7 +4123,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:23Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -4193,7 +4193,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-25T07:00:44Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -4218,7 +4218,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-19T09:00:56Z",
       "ultima_vista": "2026-12-18",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "ea372eae402898341607ec2b0a7b1f648f4aaf95",
@@ -4442,7 +4442,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T21:01:35Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -4555,7 +4555,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2027-01-01T05:00:38Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -4600,7 +4600,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-22T23:01:00Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -4624,7 +4624,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:34Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -5155,7 +5155,7 @@
       ],
       "experiencia_exigida": 1,
       "data_coleta": "2026-12-15T01:01:19Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -5203,7 +5203,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-14T17:01:41Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -5245,7 +5245,7 @@
       "lacunas": [],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-15T21:01:48Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -5319,7 +5319,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-12T13:01:37Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -5886,7 +5886,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-13T19:01:34Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -5938,7 +5938,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-11-06T19:01:47Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -6333,7 +6333,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -6353,7 +6353,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:25Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -6429,7 +6429,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-14T20:32:32Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -6886,7 +6886,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-19T19:00:46Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -6910,7 +6910,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-20T05:00:43Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -6981,7 +6981,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T07:01:12Z",
       "ultima_vista": "2026-12-18",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "ce4bb666155d9c1d17a2409465d7476a59f3e0eb",
@@ -7001,7 +7001,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-24T01:00:50Z",
       "ultima_vista": "2026-12-18",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "e7e1abaef5430e3e351295c7bebcab34bbaae2e7",
@@ -7021,7 +7021,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-19T09:00:56Z",
       "ultima_vista": "2026-12-18",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "1e6b70a5c7e8140f1b47149aabbe3aae8e4a220c",
@@ -7126,7 +7126,7 @@
       ],
       "experiencia_exigida": 5,
       "data_coleta": "2026-12-15T15:01:45Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -7819,7 +7819,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-03T19:01:38Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -8167,7 +8167,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-30T19:01:36Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -8351,7 +8351,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-12-25T01:12:19Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -8495,7 +8495,7 @@
       "lacunas": [],
       "experiencia_exigida": 1,
       "data_coleta": "2026-11-09T15:01:45Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -8513,7 +8513,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-26T13:02:05Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -8556,7 +8556,7 @@
       "lacunas": [],
       "experiencia_exigida": null,
       "data_coleta": "2026-10-09T09:01:07Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -8669,7 +8669,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-09-16T11:22:31Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -9349,7 +9349,7 @@
       ],
       "experiencia_exigida": 3,
       "data_coleta": "2026-12-19T01:01:32Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -9673,7 +9673,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-09T13:01:21Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -10437,7 +10437,7 @@
       ],
       "experiencia_exigida": null,
       "data_coleta": "2026-11-01T13:01:38Z",
-      "ultima_vista": "2027-01-01",
+      "ultima_vista": "2027-01-02",
       "expirada": false
     },
     {
@@ -10630,7 +10630,7 @@
       "experiencia_exigida": null,
       "data_coleta": "2026-09-21T21:01:30Z",
       "ultima_vista": "2026-12-18",
-      "expirada": false
+      "expirada": true
     },
     {
       "id": "1d6b886a63093f429da93060b7d460c9be8841c4",
